@@ -187,21 +187,23 @@ export default function Dictionary() {
             </DialogTitle>
           </DialogHeader>
 
-          {/* Added Language Tabs */}
-          <div className="flex items-center gap-2 overflow-x-auto pb-2 mt-2 custom-scrollbar">
-            {(Object.keys(LANG_NAMES) as LangCode[]).map((l) => (
-              <button
-                key={l}
-                onClick={() => setLang(l)}
-                className={`px-3 py-1.5 text-sm rounded-full whitespace-nowrap transition-colors border cursor-pointer ${
-                  lang === l
-                    ? "bg-foreground text-background border-foreground font-inter-semibold shadow-sm"
-                    : "bg-transparent text-muted-foreground border-border hover:bg-muted font-inter-medium"
-                }`}
-              >
-                {LANG_NAMES[l]}
-              </button>
-            ))}
+          {/* Language Dropdown */}
+          <div className="flex items-center gap-3 mt-2">
+            <label htmlFor="lang-select" className="text-sm font-inter-medium text-muted-foreground">
+              Translate to:
+            </label>
+            <select
+              id="lang-select"
+              value={lang}
+              onChange={(e) => setLang(e.target.value as LangCode)}
+              className="px-3 py-1.5 text-sm rounded-lg border border-border bg-background text-foreground font-inter-medium focus:outline-none focus:ring-2 focus:ring-foreground/20 cursor-pointer"
+            >
+              {(Object.keys(LANG_NAMES) as LangCode[]).map((l) => (
+                <option key={l} value={l}>
+                  {LANG_NAMES[l]}
+                </option>
+              ))}
+            </select>
           </div>
 
           <DialogDescription className="font-inter-regular text-lg text-foreground mt-2">
