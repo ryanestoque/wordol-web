@@ -9,8 +9,18 @@ import SuggestWord from "@/components/common/SuggestWord";
 import words from "../../words.json";
 import definitionsData from "../../word_definitions.json";
 
+type LangCode = "en" | "tl" | "es" | "ja" | "zh";
+const LANG_NAMES: Record<LangCode, string> = {
+  en: "English",
+  tl: "Tagalog",
+  es: "Español",
+  ja: "日本語",
+  zh: "中文"
+};
+
+type WordDefinition = string | Record<string, string>;
 const allWords = (words as string[]).map((w) => w.toLowerCase()).sort();
-const definitions = definitionsData as Record<string, string>;
+const definitions = definitionsData as Record<string, WordDefinition>;
 
 /** Group a sorted word list by first letter */
 function groupByLetter(wordList: string[]): Record<string, string[]> {
@@ -26,6 +36,7 @@ function groupByLetter(wordList: string[]): Record<string, string[]> {
 export default function Dictionary() {
   const [search, setSearch] = useState("");
   const [selectedWord, setSelectedWord] = useState<string | null>(null);
+  const [lang, setLang] = useState<LangCode>("en");
 
   const filtered = useMemo(() => {
     if (!search.trim()) return allWords;
@@ -175,10 +186,31 @@ export default function Dictionary() {
               {selectedWord}
             </DialogTitle>
           </DialogHeader>
+
+          {/* Added Language Tabs */}
+          <div className="flex items-center gap-2 overflow-x-auto pb-2 mt-2 custom-scrollbar">
+            {(Object.keys(LANG_NAMES) as LangCode[]).map((l) => (
+              <button
+                key={l}
+                onClick={() => setLang(l)}
+                className={`px-3 py-1.5 text-sm rounded-full whitespace-nowrap transition-colors border cursor-pointer ${
+                  lang === l
+                    ? "bg-foreground text-background border-foreground font-inter-semibold shadow-sm"
+                    : "bg-transparent text-muted-foreground border-border hover:bg-muted font-inter-medium"
+                }`}
+              >
+                {LANG_NAMES[l]}
+              </button>
+            ))}
+          </div>
+
           <DialogDescription className="font-inter-regular text-lg text-foreground mt-2">
-            {selectedWord && definitions[selectedWord] 
-              ? definitions[selectedWord] 
-              : "Definition not available yet."}
+            {(() => {
+              if (!selectedWord || !definitions[selectedWord]) return "Definition not available yet.";
+              const wordDef = definitions[selectedWord];
+              if (typeof wordDef === "string") return wordDef; // Backwards compatible check
+              return wordDef[lang] || wordDef.en || "Definition not available yet.";
+            })()}
           </DialogDescription>
         </DialogContent>
       </Dialog>
