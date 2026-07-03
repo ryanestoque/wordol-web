@@ -2,12 +2,15 @@ import { useState, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Search, X } from "lucide-react";
 import { Input } from "@/components/ui/input";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { motion, type Variants } from "framer-motion";
 import PageLayout from "@/components/common/PageLayout";
 import SuggestWord from "@/components/common/SuggestWord";
 import words from "../../words.json";
+import definitionsData from "../../word_definitions.json";
 
 const allWords = (words as string[]).map((w) => w.toLowerCase()).sort();
+const definitions = definitionsData as Record<string, string>;
 
 /** Group a sorted word list by first letter */
 function groupByLetter(wordList: string[]): Record<string, string[]> {
@@ -22,6 +25,7 @@ function groupByLetter(wordList: string[]): Record<string, string[]> {
 
 export default function Dictionary() {
   const [search, setSearch] = useState("");
+  const [selectedWord, setSelectedWord] = useState<string | null>(null);
 
   const filtered = useMemo(() => {
     if (!search.trim()) return allWords;
@@ -131,14 +135,15 @@ export default function Dictionary() {
                   {/* Words in group — more cols on wider screens */}
                   <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-1.5 -mx-3">
                     {grouped[letter].map((word) => (
-                      <div
+                      <button
                         key={word}
-                        className="px-3 py-2.5 rounded-xl hover:bg-muted transition-colors cursor-default group"
+                        onClick={() => setSelectedWord(word)}
+                        className="px-3 py-2.5 rounded-xl hover:bg-muted transition-colors cursor-pointer group text-left"
                       >
                         <span className="font-martires-semibold text-base uppercase tracking-wider text-foreground group-hover:text-foreground/80 transition-colors">
                           {word}
                         </span>
-                      </div>
+                      </button>
                     ))}
                   </div>
                 </motion.section>
@@ -161,8 +166,22 @@ export default function Dictionary() {
             </motion.div>
           )}
         </div>
-
       </div>
+
+      <Dialog open={!!selectedWord} onOpenChange={(open) => !open && setSelectedWord(null)}>
+        <DialogContent className="sm:max-w-md bg-background border-border">
+          <DialogHeader>
+            <DialogTitle className="text-2xl font-martires-black tracking-wide uppercase">
+              {selectedWord}
+            </DialogTitle>
+          </DialogHeader>
+          <DialogDescription className="font-inter-regular text-lg text-foreground mt-2">
+            {selectedWord && definitions[selectedWord] 
+              ? definitions[selectedWord] 
+              : "Definition not available yet."}
+          </DialogDescription>
+        </DialogContent>
+      </Dialog>
     </PageLayout>
   );
 }
