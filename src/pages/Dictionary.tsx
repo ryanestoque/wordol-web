@@ -12,7 +12,7 @@ import definitionsData from "../../word_definitions.json";
 type LangCode = "en" | "tl" | "es" | "ja" | "zh";
 const LANG_NAMES: Record<LangCode, string> = {
   en: "English",
-  tl: "Tagalog",
+  tl: "Filipino",
   es: "Español",
   ja: "日本語",
   zh: "中文"
@@ -182,13 +182,24 @@ export default function Dictionary() {
       <Dialog open={!!selectedWord} onOpenChange={(open) => !open && setSelectedWord(null)}>
         <DialogContent className="sm:max-w-md bg-background border-border">
           <DialogHeader>
-            <DialogTitle className="text-2xl font-martires-black tracking-wide uppercase">
+            <DialogTitle className="text-3xl font-martires-black tracking-wide uppercase">
               {selectedWord}
             </DialogTitle>
           </DialogHeader>
 
           {/* Language Dropdown */}
-          <div className="flex items-center gap-3 mt-2">
+
+
+          <DialogDescription className="font-inter-regular text-lg text-foreground mt-2">
+            {(() => {
+              if (!selectedWord || !definitions[selectedWord]) return "Definition not available yet.";
+              const wordDef = definitions[selectedWord];
+              if (typeof wordDef === "string") return wordDef; // Backwards compatible check
+              return wordDef[lang] || wordDef.en || "Definition not available yet.";
+            })()}
+          </DialogDescription>
+
+                    <div className="flex items-center gap-3 mt-2">
             <label htmlFor="lang-select" className="text-sm font-inter-medium text-muted-foreground">
               Translate to:
             </label>
@@ -205,15 +216,6 @@ export default function Dictionary() {
               ))}
             </select>
           </div>
-
-          <DialogDescription className="font-inter-regular text-lg text-foreground mt-2">
-            {(() => {
-              if (!selectedWord || !definitions[selectedWord]) return "Definition not available yet.";
-              const wordDef = definitions[selectedWord];
-              if (typeof wordDef === "string") return wordDef; // Backwards compatible check
-              return wordDef[lang] || wordDef.en || "Definition not available yet.";
-            })()}
-          </DialogDescription>
         </DialogContent>
       </Dialog>
     </PageLayout>

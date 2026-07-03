@@ -9,7 +9,7 @@ async function translate(word, enDef) {
   if (MOCK) {
     return {
       en: enDef,
-      tl: `[MOCK Tagalog] ${enDef}`,
+      tl: `[MOCK Filipino] ${enDef}`,
       es: `[MOCK Spanish] ${enDef}`,
       ja: `[MOCK Japanese] ${enDef}`,
       zh: `[MOCK Chinese] ${enDef}`,
@@ -18,7 +18,7 @@ async function translate(word, enDef) {
 
   if (!API_KEY) throw new Error("GEMINI_API_KEY not set in environment");
 
-  const prompt = `Translate the following English definition of the Cebuano word "${word}" into Tagalog, Spanish, Japanese, and Chinese.
+  const prompt = `Translate the following English definition of the Cebuano word "${word}" into Filipino, Spanish, Japanese, and Chinese.
 English definition: "${enDef}"
 Return ONLY a JSON object with keys: "tl", "es", "ja", "zh" and string values.`;
 
