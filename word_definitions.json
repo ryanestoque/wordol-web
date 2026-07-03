@@ -1,0 +1,1262 @@
+{
+  "sakit": {
+    "en": "Pain or illness.",
+    "tl": "[MOCK Tagalog] Pain or illness.",
+    "es": "[MOCK Spanish] Pain or illness.",
+    "ja": "[MOCK Japanese] Pain or illness.",
+    "zh": "[MOCK Chinese] Pain or illness."
+  },
+  "buang": {
+    "en": "Crazy or insane.",
+    "tl": "[MOCK Tagalog] Crazy or insane.",
+    "es": "[MOCK Spanish] Crazy or insane.",
+    "ja": "[MOCK Japanese] Crazy or insane.",
+    "zh": "[MOCK Chinese] Crazy or insane."
+  },
+  "pikas": {
+    "en": "The other half or side.",
+    "tl": "[MOCK Tagalog] The other half or side.",
+    "es": "[MOCK Spanish] The other half or side.",
+    "ja": "[MOCK Japanese] The other half or side.",
+    "zh": "[MOCK Chinese] The other half or side."
+  },
+  "bulad": {
+    "en": "Dried fish.",
+    "tl": "[MOCK Tagalog] Dried fish.",
+    "es": "[MOCK Spanish] Dried fish.",
+    "ja": "[MOCK Japanese] Dried fish.",
+    "zh": "[MOCK Chinese] Dried fish."
+  },
+  "tiyan": {
+    "en": "Stomach or belly.",
+    "tl": "[MOCK Tagalog] Stomach or belly.",
+    "es": "[MOCK Spanish] Stomach or belly.",
+    "ja": "[MOCK Japanese] Stomach or belly.",
+    "zh": "[MOCK Chinese] Stomach or belly."
+  },
+  "hanas": {
+    "en": "Skilled or expert.",
+    "tl": "[MOCK Tagalog] Skilled or expert.",
+    "es": "[MOCK Spanish] Skilled or expert.",
+    "ja": "[MOCK Japanese] Skilled or expert.",
+    "zh": "[MOCK Chinese] Skilled or expert."
+  },
+  "sabaw": {
+    "en": "Soup or broth.",
+    "tl": "[MOCK Tagalog] Soup or broth.",
+    "es": "[MOCK Spanish] Soup or broth.",
+    "ja": "[MOCK Japanese] Soup or broth.",
+    "zh": "[MOCK Chinese] Soup or broth."
+  },
+  "hurot": {
+    "en": "All gone or entirely consumed.",
+    "tl": "[MOCK Tagalog] All gone or entirely consumed.",
+    "es": "[MOCK Spanish] All gone or entirely consumed.",
+    "ja": "[MOCK Japanese] All gone or entirely consumed.",
+    "zh": "[MOCK Chinese] All gone or entirely consumed."
+  },
+  "pirmi": {
+    "en": "Always or constantly.",
+    "tl": "[MOCK Tagalog] Always or constantly.",
+    "es": "[MOCK Spanish] Always or constantly.",
+    "ja": "[MOCK Japanese] Always or constantly.",
+    "zh": "[MOCK Chinese] Always or constantly."
+  },
+  "grabe": {
+    "en": "Severe or intense.",
+    "tl": "[MOCK Tagalog] Severe or intense.",
+    "es": "[MOCK Spanish] Severe or intense.",
+    "ja": "[MOCK Japanese] Severe or intense.",
+    "zh": "[MOCK Chinese] Severe or intense."
+  },
+  "balay": {
+    "en": "House.",
+    "tl": "[MOCK Tagalog] House.",
+    "es": "[MOCK Spanish] House.",
+    "ja": "[MOCK Japanese] House.",
+    "zh": "[MOCK Chinese] House."
+  },
+  "katre": {
+    "en": "Bed.",
+    "tl": "[MOCK Tagalog] Bed.",
+    "es": "[MOCK Spanish] Bed.",
+    "ja": "[MOCK Japanese] Bed.",
+    "zh": "[MOCK Chinese] Bed."
+  },
+  "palaw": {
+    "en": "To be fed up or tired of something.",
+    "tl": "[MOCK Tagalog] To be fed up or tired of something.",
+    "es": "[MOCK Spanish] To be fed up or tired of something.",
+    "ja": "[MOCK Japanese] To be fed up or tired of something.",
+    "zh": "[MOCK Chinese] To be fed up or tired of something."
+  },
+  "ginoo": {
+    "en": "God or Lord.",
+    "tl": "[MOCK Tagalog] God or Lord.",
+    "es": "[MOCK Spanish] God or Lord.",
+    "ja": "[MOCK Japanese] God or Lord.",
+    "zh": "[MOCK Chinese] God or Lord."
+  },
+  "basin": {
+    "en": "Maybe or perhaps.",
+    "tl": "[MOCK Tagalog] Maybe or perhaps.",
+    "es": "[MOCK Spanish] Maybe or perhaps.",
+    "ja": "[MOCK Japanese] Maybe or perhaps.",
+    "zh": "[MOCK Chinese] Maybe or perhaps."
+  },
+  "murag": {
+    "en": "Seems like or similar to.",
+    "tl": "[MOCK Tagalog] Seems like or similar to.",
+    "es": "[MOCK Spanish] Seems like or similar to.",
+    "ja": "[MOCK Japanese] Seems like or similar to.",
+    "zh": "[MOCK Chinese] Seems like or similar to."
+  },
+  "ambot": {
+    "en": "I don't know.",
+    "tl": "[MOCK Tagalog] I don't know.",
+    "es": "[MOCK Spanish] I don't know.",
+    "ja": "[MOCK Japanese] I don't know.",
+    "zh": "[MOCK Chinese] I don't know."
+  },
+  "dagat": {
+    "en": "Sea or ocean.",
+    "tl": "[MOCK Tagalog] Sea or ocean.",
+    "es": "[MOCK Spanish] Sea or ocean.",
+    "ja": "[MOCK Japanese] Sea or ocean.",
+    "zh": "[MOCK Chinese] Sea or ocean."
+  },
+  "lalom": {
+    "en": "Deep.",
+    "tl": "[MOCK Tagalog] Deep.",
+    "es": "[MOCK Spanish] Deep.",
+    "ja": "[MOCK Japanese] Deep.",
+    "zh": "[MOCK Chinese] Deep."
+  },
+  "salog": {
+    "en": "Floor.",
+    "tl": "[MOCK Tagalog] Floor.",
+    "es": "[MOCK Spanish] Floor.",
+    "ja": "[MOCK Japanese] Floor.",
+    "zh": "[MOCK Chinese] Floor."
+  },
+  "kamot": {
+    "en": "Hand.",
+    "tl": "[MOCK Tagalog] Hand.",
+    "es": "[MOCK Spanish] Hand.",
+    "ja": "[MOCK Japanese] Hand.",
+    "zh": "[MOCK Chinese] Hand."
+  },
+  "abaga": {
+    "en": "Shoulder.",
+    "tl": "[MOCK Tagalog] Shoulder.",
+    "es": "[MOCK Spanish] Shoulder.",
+    "ja": "[MOCK Japanese] Shoulder.",
+    "zh": "[MOCK Chinese] Shoulder."
+  },
+  "tuhod": {
+    "en": "Knee.",
+    "tl": "[MOCK Tagalog] Knee.",
+    "es": "[MOCK Spanish] Knee.",
+    "ja": "[MOCK Japanese] Knee.",
+    "zh": "[MOCK Chinese] Knee."
+  },
+  "bukog": {
+    "en": "Bone.",
+    "tl": "[MOCK Tagalog] Bone.",
+    "es": "[MOCK Spanish] Bone.",
+    "ja": "[MOCK Japanese] Bone.",
+    "zh": "[MOCK Chinese] Bone."
+  },
+  "pilok": {
+    "en": "Eyelash.",
+    "tl": "[MOCK Tagalog] Eyelash.",
+    "es": "[MOCK Spanish] Eyelash.",
+    "ja": "[MOCK Japanese] Eyelash.",
+    "zh": "[MOCK Chinese] Eyelash."
+  },
+  "buhok": {
+    "en": "Hair.",
+    "tl": "[MOCK Tagalog] Hair.",
+    "es": "[MOCK Spanish] Hair.",
+    "ja": "[MOCK Japanese] Hair.",
+    "zh": "[MOCK Chinese] Hair."
+  },
+  "hugaw": {
+    "en": "Dirty or dirt.",
+    "tl": "[MOCK Tagalog] Dirty or dirt.",
+    "es": "[MOCK Spanish] Dirty or dirt.",
+    "ja": "[MOCK Japanese] Dirty or dirt.",
+    "zh": "[MOCK Chinese] Dirty or dirt."
+  },
+  "bisan": {
+    "en": "Even if or although.",
+    "tl": "[MOCK Tagalog] Even if or although.",
+    "es": "[MOCK Spanish] Even if or although.",
+    "ja": "[MOCK Japanese] Even if or although.",
+    "zh": "[MOCK Chinese] Even if or although."
+  },
+  "busog": {
+    "en": "Full from eating.",
+    "tl": "[MOCK Tagalog] Full from eating.",
+    "es": "[MOCK Spanish] Full from eating.",
+    "ja": "[MOCK Japanese] Full from eating.",
+    "zh": "[MOCK Chinese] Full from eating."
+  },
+  "sinaw": {
+    "en": "Shiny or glossy.",
+    "tl": "[MOCK Tagalog] Shiny or glossy.",
+    "es": "[MOCK Spanish] Shiny or glossy.",
+    "ja": "[MOCK Japanese] Shiny or glossy.",
+    "zh": "[MOCK Chinese] Shiny or glossy."
+  },
+  "katol": {
+    "en": "Itchiness or the sensation of itching.",
+    "tl": "[MOCK Tagalog] Itchiness or the sensation of itching.",
+    "es": "[MOCK Spanish] Itchiness or the sensation of itching.",
+    "ja": "[MOCK Japanese] Itchiness or the sensation of itching.",
+    "zh": "[MOCK Chinese] Itchiness or the sensation of itching."
+  },
+  "lumot": {
+    "en": "Moss or algae, typically found in damp places.",
+    "tl": "[MOCK Tagalog] Moss or algae, typically found in damp places.",
+    "es": "[MOCK Spanish] Moss or algae, typically found in damp places.",
+    "ja": "[MOCK Japanese] Moss or algae, typically found in damp places.",
+    "zh": "[MOCK Chinese] Moss or algae, typically found in damp places."
+  },
+  "lamok": {
+    "en": "A mosquito, an insect known for biting.",
+    "tl": "[MOCK Tagalog] A mosquito, an insect known for biting.",
+    "es": "[MOCK Spanish] A mosquito, an insect known for biting.",
+    "ja": "[MOCK Japanese] A mosquito, an insect known for biting.",
+    "zh": "[MOCK Chinese] A mosquito, an insect known for biting."
+  },
+  "bahaw": {
+    "en": "Leftover cooked rice, usually from the previous day.",
+    "tl": "[MOCK Tagalog] Leftover cooked rice, usually from the previous day.",
+    "es": "[MOCK Spanish] Leftover cooked rice, usually from the previous day.",
+    "ja": "[MOCK Japanese] Leftover cooked rice, usually from the previous day.",
+    "zh": "[MOCK Chinese] Leftover cooked rice, usually from the previous day."
+  },
+  "plato": {
+    "en": "A flat dish used for serving food.",
+    "tl": "[MOCK Tagalog] A flat dish used for serving food.",
+    "es": "[MOCK Spanish] A flat dish used for serving food.",
+    "ja": "[MOCK Japanese] A flat dish used for serving food.",
+    "zh": "[MOCK Chinese] A flat dish used for serving food."
+  },
+  "bilib": {
+    "en": "To be impressed or amazed by someone or something.",
+    "tl": "[MOCK Tagalog] To be impressed or amazed by someone or something.",
+    "es": "[MOCK Spanish] To be impressed or amazed by someone or something.",
+    "ja": "[MOCK Japanese] To be impressed or amazed by someone or something.",
+    "zh": "[MOCK Chinese] To be impressed or amazed by someone or something."
+  },
+  "simba": {
+    "en": "To go to church or to worship.",
+    "tl": "[MOCK Tagalog] To go to church or to worship.",
+    "es": "[MOCK Spanish] To go to church or to worship.",
+    "ja": "[MOCK Japanese] To go to church or to worship.",
+    "zh": "[MOCK Chinese] To go to church or to worship."
+  },
+  "hapon": {
+    "en": "The afternoon part of the day.",
+    "tl": "[MOCK Tagalog] The afternoon part of the day.",
+    "es": "[MOCK Spanish] The afternoon part of the day.",
+    "ja": "[MOCK Japanese] The afternoon part of the day.",
+    "zh": "[MOCK Chinese] The afternoon part of the day."
+  },
+  "sulti": {
+    "en": "To speak or to talk.",
+    "tl": "[MOCK Tagalog] To speak or to talk.",
+    "es": "[MOCK Spanish] To speak or to talk.",
+    "ja": "[MOCK Japanese] To speak or to talk.",
+    "zh": "[MOCK Chinese] To speak or to talk."
+  },
+  "lukot": {
+    "en": "To crumple or wrinkle something.",
+    "tl": "[MOCK Tagalog] To crumple or wrinkle something.",
+    "es": "[MOCK Spanish] To crumple or wrinkle something.",
+    "ja": "[MOCK Japanese] To crumple or wrinkle something.",
+    "zh": "[MOCK Chinese] To crumple or wrinkle something."
+  },
+  "dumot": {
+    "en": "Resentment or a deep-seated grudge.",
+    "tl": "[MOCK Tagalog] Resentment or a deep-seated grudge.",
+    "es": "[MOCK Spanish] Resentment or a deep-seated grudge.",
+    "ja": "[MOCK Japanese] Resentment or a deep-seated grudge.",
+    "zh": "[MOCK Chinese] Resentment or a deep-seated grudge."
+  },
+  "kulob": {
+    "en": "To be face down or upside down.",
+    "tl": "[MOCK Tagalog] To be face down or upside down.",
+    "es": "[MOCK Spanish] To be face down or upside down.",
+    "ja": "[MOCK Japanese] To be face down or upside down.",
+    "zh": "[MOCK Chinese] To be face down or upside down."
+  },
+  "bulok": {
+    "en": "Color or hue.",
+    "tl": "[MOCK Tagalog] Color or hue.",
+    "es": "[MOCK Spanish] Color or hue.",
+    "ja": "[MOCK Japanese] Color or hue.",
+    "zh": "[MOCK Chinese] Color or hue."
+  },
+  "buros": {
+    "en": "Pregnant, referring to a female carrying a fetus.",
+    "tl": "[MOCK Tagalog] Pregnant, referring to a female carrying a fetus.",
+    "es": "[MOCK Spanish] Pregnant, referring to a female carrying a fetus.",
+    "ja": "[MOCK Japanese] Pregnant, referring to a female carrying a fetus.",
+    "zh": "[MOCK Chinese] Pregnant, referring to a female carrying a fetus."
+  },
+  "kulot": {
+    "en": "Curly, typically referring to hair.",
+    "tl": "[MOCK Tagalog] Curly, typically referring to hair.",
+    "es": "[MOCK Spanish] Curly, typically referring to hair.",
+    "ja": "[MOCK Japanese] Curly, typically referring to hair.",
+    "zh": "[MOCK Chinese] Curly, typically referring to hair."
+  },
+  "kurog": {
+    "en": "To shiver or tremble, usually from cold or fear.",
+    "tl": "[MOCK Tagalog] To shiver or tremble, usually from cold or fear.",
+    "es": "[MOCK Spanish] To shiver or tremble, usually from cold or fear.",
+    "ja": "[MOCK Japanese] To shiver or tremble, usually from cold or fear.",
+    "zh": "[MOCK Chinese] To shiver or tremble, usually from cold or fear."
+  },
+  "katok": {
+    "en": "To knock, as on a door.",
+    "tl": "[MOCK Tagalog] To knock, as on a door.",
+    "es": "[MOCK Spanish] To knock, as on a door.",
+    "ja": "[MOCK Japanese] To knock, as on a door.",
+    "zh": "[MOCK Chinese] To knock, as on a door."
+  },
+  "hunas": {
+    "en": "Low tide, when the sea level is at its lowest.",
+    "tl": "[MOCK Tagalog] Low tide, when the sea level is at its lowest.",
+    "es": "[MOCK Spanish] Low tide, when the sea level is at its lowest.",
+    "ja": "[MOCK Japanese] Low tide, when the sea level is at its lowest.",
+    "zh": "[MOCK Chinese] Low tide, when the sea level is at its lowest."
+  },
+  "hawod": {
+    "en": "Skilled, expert, or very good at something.",
+    "tl": "[MOCK Tagalog] Skilled, expert, or very good at something.",
+    "es": "[MOCK Spanish] Skilled, expert, or very good at something.",
+    "ja": "[MOCK Japanese] Skilled, expert, or very good at something.",
+    "zh": "[MOCK Chinese] Skilled, expert, or very good at something."
+  },
+  "panit": {
+    "en": "Skin, the outer covering of a body or fruit.",
+    "tl": "[MOCK Tagalog] Skin, the outer covering of a body or fruit.",
+    "es": "[MOCK Spanish] Skin, the outer covering of a body or fruit.",
+    "ja": "[MOCK Japanese] Skin, the outer covering of a body or fruit.",
+    "zh": "[MOCK Chinese] Skin, the outer covering of a body or fruit."
+  },
+  "gamit": {
+    "en": "To use or utilize something.",
+    "tl": "[MOCK Tagalog] To use or utilize something.",
+    "es": "[MOCK Spanish] To use or utilize something.",
+    "ja": "[MOCK Japanese] To use or utilize something.",
+    "zh": "[MOCK Chinese] To use or utilize something."
+  },
+  "tulog": {
+    "en": "To sleep or be asleep.",
+    "tl": "[MOCK Tagalog] To sleep or be asleep.",
+    "es": "[MOCK Spanish] To sleep or be asleep.",
+    "ja": "[MOCK Japanese] To sleep or be asleep.",
+    "zh": "[MOCK Chinese] To sleep or be asleep."
+  },
+  "adlaw": {
+    "en": "The sun or a day.",
+    "tl": "[MOCK Tagalog] The sun or a day.",
+    "es": "[MOCK Spanish] The sun or a day.",
+    "ja": "[MOCK Japanese] The sun or a day.",
+    "zh": "[MOCK Chinese] The sun or a day."
+  },
+  "hubas": {
+    "en": "To dry up or recede, often referring to water.",
+    "tl": "[MOCK Tagalog] To dry up or recede, often referring to water.",
+    "es": "[MOCK Spanish] To dry up or recede, often referring to water.",
+    "ja": "[MOCK Japanese] To dry up or recede, often referring to water.",
+    "zh": "[MOCK Chinese] To dry up or recede, often referring to water."
+  },
+  "bulan": {
+    "en": "The moon or a month.",
+    "tl": "[MOCK Tagalog] The moon or a month.",
+    "es": "[MOCK Spanish] The moon or a month.",
+    "ja": "[MOCK Japanese] The moon or a month.",
+    "zh": "[MOCK Chinese] The moon or a month."
+  },
+  "kaona": {
+    "en": "Eat it (an imperative command).",
+    "tl": "[MOCK Tagalog] Eat it (an imperative command).",
+    "es": "[MOCK Spanish] Eat it (an imperative command).",
+    "ja": "[MOCK Japanese] Eat it (an imperative command).",
+    "zh": "[MOCK Chinese] Eat it (an imperative command)."
+  },
+  "kaoni": {
+    "en": "Eat this (an imperative command for something nearby).",
+    "tl": "[MOCK Tagalog] Eat this (an imperative command for something nearby).",
+    "es": "[MOCK Spanish] Eat this (an imperative command for something nearby).",
+    "ja": "[MOCK Japanese] Eat this (an imperative command for something nearby).",
+    "zh": "[MOCK Chinese] Eat this (an imperative command for something nearby)."
+  },
+  "lihok": {
+    "en": "To move or make a movement.",
+    "tl": "[MOCK Tagalog] To move or make a movement.",
+    "es": "[MOCK Spanish] To move or make a movement.",
+    "ja": "[MOCK Japanese] To move or make a movement.",
+    "zh": "[MOCK Chinese] To move or make a movement."
+  },
+  "dulaa": {
+    "en": "Play it (an imperative command).",
+    "tl": "[MOCK Tagalog] Play it (an imperative command).",
+    "es": "[MOCK Spanish] Play it (an imperative command).",
+    "ja": "[MOCK Japanese] Play it (an imperative command).",
+    "zh": "[MOCK Chinese] Play it (an imperative command)."
+  },
+  "langi": {
+    "en": "To deny or refuse to admit something.",
+    "tl": "[MOCK Tagalog] To deny or refuse to admit something.",
+    "es": "[MOCK Spanish] To deny or refuse to admit something.",
+    "ja": "[MOCK Japanese] To deny or refuse to admit something.",
+    "zh": "[MOCK Chinese] To deny or refuse to admit something."
+  },
+  "ilaga": {
+    "en": "A small rodent, a mouse or rat.",
+    "tl": "[MOCK Tagalog] A small rodent, a mouse or rat.",
+    "es": "[MOCK Spanish] A small rodent, a mouse or rat.",
+    "ja": "[MOCK Japanese] A small rodent, a mouse or rat.",
+    "zh": "[MOCK Chinese] A small rodent, a mouse or rat."
+  },
+  "hilak": {
+    "en": "To shed tears, to cry.",
+    "tl": "[MOCK Tagalog] To shed tears, to cry.",
+    "es": "[MOCK Spanish] To shed tears, to cry.",
+    "ja": "[MOCK Japanese] To shed tears, to cry.",
+    "zh": "[MOCK Chinese] To shed tears, to cry."
+  },
+  "hugas": {
+    "en": "To clean with water, to wash.",
+    "tl": "[MOCK Tagalog] To clean with water, to wash.",
+    "es": "[MOCK Spanish] To clean with water, to wash.",
+    "ja": "[MOCK Japanese] To clean with water, to wash.",
+    "zh": "[MOCK Chinese] To clean with water, to wash."
+  },
+  "ilhan": {
+    "en": "To recognize or identify someone or something.",
+    "tl": "[MOCK Tagalog] To recognize or identify someone or something.",
+    "es": "[MOCK Spanish] To recognize or identify someone or something.",
+    "ja": "[MOCK Japanese] To recognize or identify someone or something.",
+    "zh": "[MOCK Chinese] To recognize or identify someone or something."
+  },
+  "lipay": {
+    "en": "To feel or express joy, to be happy.",
+    "tl": "[MOCK Tagalog] To feel or express joy, to be happy.",
+    "es": "[MOCK Spanish] To feel or express joy, to be happy.",
+    "ja": "[MOCK Japanese] To feel or express joy, to be happy.",
+    "zh": "[MOCK Chinese] To feel or express joy, to be happy."
+  },
+  "huyop": {
+    "en": "To expel air from the mouth, to blow.",
+    "tl": "[MOCK Tagalog] To expel air from the mouth, to blow.",
+    "es": "[MOCK Spanish] To expel air from the mouth, to blow.",
+    "ja": "[MOCK Japanese] To expel air from the mouth, to blow.",
+    "zh": "[MOCK Chinese] To expel air from the mouth, to blow."
+  },
+  "gamay": {
+    "en": "Small in size or quantity.",
+    "tl": "[MOCK Tagalog] Small in size or quantity.",
+    "es": "[MOCK Spanish] Small in size or quantity.",
+    "ja": "[MOCK Japanese] Small in size or quantity.",
+    "zh": "[MOCK Chinese] Small in size or quantity."
+  },
+  "gikan": {
+    "en": "To originate or come from a place.",
+    "tl": "[MOCK Tagalog] To originate or come from a place.",
+    "es": "[MOCK Spanish] To originate or come from a place.",
+    "ja": "[MOCK Japanese] To originate or come from a place.",
+    "zh": "[MOCK Chinese] To originate or come from a place."
+  },
+  "ligid": {
+    "en": "To move by turning over and over, to roll.",
+    "tl": "[MOCK Tagalog] To move by turning over and over, to roll.",
+    "es": "[MOCK Spanish] To move by turning over and over, to roll.",
+    "ja": "[MOCK Japanese] To move by turning over and over, to roll.",
+    "zh": "[MOCK Chinese] To move by turning over and over, to roll."
+  },
+  "ingon": {
+    "en": "To utter words, to say.",
+    "tl": "[MOCK Tagalog] To utter words, to say.",
+    "es": "[MOCK Spanish] To utter words, to say.",
+    "ja": "[MOCK Japanese] To utter words, to say.",
+    "zh": "[MOCK Chinese] To utter words, to say."
+  },
+  "lansa": {
+    "en": "A strong, unpleasant fishy smell.",
+    "tl": "[MOCK Tagalog] A strong, unpleasant fishy smell.",
+    "es": "[MOCK Spanish] A strong, unpleasant fishy smell.",
+    "ja": "[MOCK Japanese] A strong, unpleasant fishy smell.",
+    "zh": "[MOCK Chinese] A strong, unpleasant fishy smell."
+  },
+  "sobra": {
+    "en": "More than what is needed, excessive.",
+    "tl": "[MOCK Tagalog] More than what is needed, excessive.",
+    "es": "[MOCK Spanish] More than what is needed, excessive.",
+    "ja": "[MOCK Japanese] More than what is needed, excessive.",
+    "zh": "[MOCK Chinese] More than what is needed, excessive."
+  },
+  "hubag": {
+    "en": "To become enlarged due to inflammation, to swell.",
+    "tl": "[MOCK Tagalog] To become enlarged due to inflammation, to swell.",
+    "es": "[MOCK Spanish] To become enlarged due to inflammation, to swell.",
+    "ja": "[MOCK Japanese] To become enlarged due to inflammation, to swell.",
+    "zh": "[MOCK Chinese] To become enlarged due to inflammation, to swell."
+  },
+  "lapok": {
+    "en": "Soft, wet earth, mud.",
+    "tl": "[MOCK Tagalog] Soft, wet earth, mud.",
+    "es": "[MOCK Spanish] Soft, wet earth, mud.",
+    "ja": "[MOCK Japanese] Soft, wet earth, mud.",
+    "zh": "[MOCK Chinese] Soft, wet earth, mud."
+  },
+  "ilaha": {
+    "en": "Belonging to them.",
+    "tl": "[MOCK Tagalog] Belonging to them.",
+    "es": "[MOCK Spanish] Belonging to them.",
+    "ja": "[MOCK Japanese] Belonging to them.",
+    "zh": "[MOCK Chinese] Belonging to them."
+  },
+  "pukaw": {
+    "en": "To rouse from sleep, to wake up.",
+    "tl": "[MOCK Tagalog] To rouse from sleep, to wake up.",
+    "es": "[MOCK Spanish] To rouse from sleep, to wake up.",
+    "ja": "[MOCK Japanese] To rouse from sleep, to wake up.",
+    "zh": "[MOCK Chinese] To rouse from sleep, to wake up."
+  },
+  "sayon": {
+    "en": "Not difficult, easy.",
+    "tl": "[MOCK Tagalog] Not difficult, easy.",
+    "es": "[MOCK Spanish] Not difficult, easy.",
+    "ja": "[MOCK Japanese] Not difficult, easy.",
+    "zh": "[MOCK Chinese] Not difficult, easy."
+  },
+  "bilar": {
+    "en": "To stay awake late into the night.",
+    "tl": "[MOCK Tagalog] To stay awake late into the night.",
+    "es": "[MOCK Spanish] To stay awake late into the night.",
+    "ja": "[MOCK Japanese] To stay awake late into the night.",
+    "zh": "[MOCK Chinese] To stay awake late into the night."
+  },
+  "lisod": {
+    "en": "Requiring great effort or skill, difficult.",
+    "tl": "[MOCK Tagalog] Requiring great effort or skill, difficult.",
+    "es": "[MOCK Spanish] Requiring great effort or skill, difficult.",
+    "ja": "[MOCK Japanese] Requiring great effort or skill, difficult.",
+    "zh": "[MOCK Chinese] Requiring great effort or skill, difficult."
+  },
+  "liwat": {
+    "en": "To resemble or take after someone in appearance or character.",
+    "tl": "[MOCK Tagalog] To resemble or take after someone in appearance or character.",
+    "es": "[MOCK Spanish] To resemble or take after someone in appearance or character.",
+    "ja": "[MOCK Japanese] To resemble or take after someone in appearance or character.",
+    "zh": "[MOCK Chinese] To resemble or take after someone in appearance or character."
+  },
+  "ngano": {
+    "en": "For what reason or purpose, why.",
+    "tl": "[MOCK Tagalog] For what reason or purpose, why.",
+    "es": "[MOCK Spanish] For what reason or purpose, why.",
+    "ja": "[MOCK Japanese] For what reason or purpose, why.",
+    "zh": "[MOCK Chinese] For what reason or purpose, why."
+  },
+  "ngisi": {
+    "en": "To form one's features into a pleased, kind, or amused expression, to smile.",
+    "tl": "[MOCK Tagalog] To form one's features into a pleased, kind, or amused expression, to smile.",
+    "es": "[MOCK Spanish] To form one's features into a pleased, kind, or amused expression, to smile.",
+    "ja": "[MOCK Japanese] To form one's features into a pleased, kind, or amused expression, to smile.",
+    "zh": "[MOCK Chinese] To form one's features into a pleased, kind, or amused expression, to smile."
+  },
+  "kalit": {
+    "en": "Happening quickly and unexpectedly, sudden.",
+    "tl": "[MOCK Tagalog] Happening quickly and unexpectedly, sudden.",
+    "es": "[MOCK Spanish] Happening quickly and unexpectedly, sudden.",
+    "ja": "[MOCK Japanese] Happening quickly and unexpectedly, sudden.",
+    "zh": "[MOCK Chinese] Happening quickly and unexpectedly, sudden."
+  },
+  "balos": {
+    "en": "To give a response or answer, to reply.",
+    "tl": "[MOCK Tagalog] To give a response or answer, to reply.",
+    "es": "[MOCK Spanish] To give a response or answer, to reply.",
+    "ja": "[MOCK Japanese] To give a response or answer, to reply.",
+    "zh": "[MOCK Chinese] To give a response or answer, to reply."
+  },
+  "samok": {
+    "en": "Causing annoyance or disturbance, bothersome.",
+    "tl": "[MOCK Tagalog] Causing annoyance or disturbance, bothersome.",
+    "es": "[MOCK Spanish] Causing annoyance or disturbance, bothersome.",
+    "ja": "[MOCK Japanese] Causing annoyance or disturbance, bothersome.",
+    "zh": "[MOCK Chinese] Causing annoyance or disturbance, bothersome."
+  },
+  "gutom": {
+    "en": "Feeling a need or desire to eat, hungry.",
+    "tl": "[MOCK Tagalog] Feeling a need or desire to eat, hungry.",
+    "es": "[MOCK Spanish] Feeling a need or desire to eat, hungry.",
+    "ja": "[MOCK Japanese] Feeling a need or desire to eat, hungry.",
+    "zh": "[MOCK Chinese] Feeling a need or desire to eat, hungry."
+  },
+  "tuyom": {
+    "en": "A marine invertebrate with a spiny shell, a sea urchin.",
+    "tl": "[MOCK Tagalog] A marine invertebrate with a spiny shell, a sea urchin.",
+    "es": "[MOCK Spanish] A marine invertebrate with a spiny shell, a sea urchin.",
+    "ja": "[MOCK Japanese] A marine invertebrate with a spiny shell, a sea urchin.",
+    "zh": "[MOCK Chinese] A marine invertebrate with a spiny shell, a sea urchin."
+  },
+  "bugok": {
+    "en": "Lacking intelligence, stupid.",
+    "tl": "[MOCK Tagalog] Lacking intelligence, stupid.",
+    "es": "[MOCK Spanish] Lacking intelligence, stupid.",
+    "ja": "[MOCK Japanese] Lacking intelligence, stupid.",
+    "zh": "[MOCK Chinese] Lacking intelligence, stupid."
+  },
+  "paloy": {
+    "en": "To droop or become limp, typically from heat or lack of water, to wilt.",
+    "tl": "[MOCK Tagalog] To droop or become limp, typically from heat or lack of water, to wilt.",
+    "es": "[MOCK Spanish] To droop or become limp, typically from heat or lack of water, to wilt.",
+    "ja": "[MOCK Japanese] To droop or become limp, typically from heat or lack of water, to wilt.",
+    "zh": "[MOCK Chinese] To droop or become limp, typically from heat or lack of water, to wilt."
+  },
+  "pisot": {
+    "en": "Not having undergone circumcision, uncircumcised.",
+    "tl": "[MOCK Tagalog] Not having undergone circumcision, uncircumcised.",
+    "es": "[MOCK Spanish] Not having undergone circumcision, uncircumcised.",
+    "ja": "[MOCK Japanese] Not having undergone circumcision, uncircumcised.",
+    "zh": "[MOCK Chinese] Not having undergone circumcision, uncircumcised."
+  },
+  "lubot": {
+    "en": "The rear end or buttock of a person or animal.",
+    "tl": "[MOCK Tagalog] The rear end or buttock of a person or animal.",
+    "es": "[MOCK Spanish] The rear end or buttock of a person or animal.",
+    "ja": "[MOCK Japanese] The rear end or buttock of a person or animal.",
+    "zh": "[MOCK Chinese] The rear end or buttock of a person or animal."
+  },
+  "kilid": {
+    "en": "The side or edge of an object or area.",
+    "tl": "[MOCK Tagalog] The side or edge of an object or area.",
+    "es": "[MOCK Spanish] The side or edge of an object or area.",
+    "ja": "[MOCK Japanese] The side or edge of an object or area.",
+    "zh": "[MOCK Chinese] The side or edge of an object or area."
+  },
+  "bilin": {
+    "en": "To leave something behind or to leave a message.",
+    "tl": "[MOCK Tagalog] To leave something behind or to leave a message.",
+    "es": "[MOCK Spanish] To leave something behind or to leave a message.",
+    "ja": "[MOCK Japanese] To leave something behind or to leave a message.",
+    "zh": "[MOCK Chinese] To leave something behind or to leave a message."
+  },
+  "kalag": {
+    "en": "The soul or spirit of a person.",
+    "tl": "[MOCK Tagalog] The soul or spirit of a person.",
+    "es": "[MOCK Spanish] The soul or spirit of a person.",
+    "ja": "[MOCK Japanese] The soul or spirit of a person.",
+    "zh": "[MOCK Chinese] The soul or spirit of a person."
+  },
+  "tusok": {
+    "en": "To poke, pierce, or stab something with a pointed object.",
+    "tl": "[MOCK Tagalog] To poke, pierce, or stab something with a pointed object.",
+    "es": "[MOCK Spanish] To poke, pierce, or stab something with a pointed object.",
+    "ja": "[MOCK Japanese] To poke, pierce, or stab something with a pointed object.",
+    "zh": "[MOCK Chinese] To poke, pierce, or stab something with a pointed object."
+  },
+  "tunaw": {
+    "en": "To melt or dissolve something.",
+    "tl": "[MOCK Tagalog] To melt or dissolve something.",
+    "es": "[MOCK Spanish] To melt or dissolve something.",
+    "ja": "[MOCK Japanese] To melt or dissolve something.",
+    "zh": "[MOCK Chinese] To melt or dissolve something."
+  },
+  "taras": {
+    "en": "A person's characteristic behavior or attitude, often implying a negative trait.",
+    "tl": "[MOCK Tagalog] A person's characteristic behavior or attitude, often implying a negative trait.",
+    "es": "[MOCK Spanish] A person's characteristic behavior or attitude, often implying a negative trait.",
+    "ja": "[MOCK Japanese] A person's characteristic behavior or attitude, often implying a negative trait.",
+    "zh": "[MOCK Chinese] A person's characteristic behavior or attitude, often implying a negative trait."
+  },
+  "gugma": {
+    "en": "A deep feeling of affection or love.",
+    "tl": "[MOCK Tagalog] A deep feeling of affection or love.",
+    "es": "[MOCK Spanish] A deep feeling of affection or love.",
+    "ja": "[MOCK Japanese] A deep feeling of affection or love.",
+    "zh": "[MOCK Chinese] A deep feeling of affection or love."
+  },
+  "gusto": {
+    "en": "To like or want something.",
+    "tl": "[MOCK Tagalog] To like or want something.",
+    "es": "[MOCK Spanish] To like or want something.",
+    "ja": "[MOCK Japanese] To like or want something.",
+    "zh": "[MOCK Chinese] To like or want something."
+  },
+  "tudlo": {
+    "en": "To point at something or to teach someone.",
+    "tl": "[MOCK Tagalog] To point at something or to teach someone.",
+    "es": "[MOCK Spanish] To point at something or to teach someone.",
+    "ja": "[MOCK Japanese] To point at something or to teach someone.",
+    "zh": "[MOCK Chinese] To point at something or to teach someone."
+  },
+  "bulto": {
+    "en": "A large quantity or bulk of something.",
+    "tl": "[MOCK Tagalog] A large quantity or bulk of something.",
+    "es": "[MOCK Spanish] A large quantity or bulk of something.",
+    "ja": "[MOCK Japanese] A large quantity or bulk of something.",
+    "zh": "[MOCK Chinese] A large quantity or bulk of something."
+  },
+  "tunga": {
+    "en": "The middle or half of something.",
+    "tl": "[MOCK Tagalog] The middle or half of something.",
+    "es": "[MOCK Spanish] The middle or half of something.",
+    "ja": "[MOCK Japanese] The middle or half of something.",
+    "zh": "[MOCK Chinese] The middle or half of something."
+  },
+  "dagan": {
+    "en": "To run or move quickly on foot.",
+    "tl": "[MOCK Tagalog] To run or move quickly on foot.",
+    "es": "[MOCK Spanish] To run or move quickly on foot.",
+    "ja": "[MOCK Japanese] To run or move quickly on foot.",
+    "zh": "[MOCK Chinese] To run or move quickly on foot."
+  },
+  "baylo": {
+    "en": "To exchange or trade one thing for another.",
+    "tl": "[MOCK Tagalog] To exchange or trade one thing for another.",
+    "es": "[MOCK Spanish] To exchange or trade one thing for another.",
+    "ja": "[MOCK Japanese] To exchange or trade one thing for another.",
+    "zh": "[MOCK Chinese] To exchange or trade one thing for another."
+  },
+  "ligon": {
+    "en": "Strong, sturdy, or firm.",
+    "tl": "[MOCK Tagalog] Strong, sturdy, or firm.",
+    "es": "[MOCK Spanish] Strong, sturdy, or firm.",
+    "ja": "[MOCK Japanese] Strong, sturdy, or firm.",
+    "zh": "[MOCK Chinese] Strong, sturdy, or firm."
+  },
+  "tamis": {
+    "en": "Having a sweet taste.",
+    "tl": "[MOCK Tagalog] Having a sweet taste.",
+    "es": "[MOCK Spanish] Having a sweet taste.",
+    "ja": "[MOCK Japanese] Having a sweet taste.",
+    "zh": "[MOCK Chinese] Having a sweet taste."
+  },
+  "paita": {
+    "en": "Having a bitter taste.",
+    "tl": "[MOCK Tagalog] Having a bitter taste.",
+    "es": "[MOCK Spanish] Having a bitter taste.",
+    "ja": "[MOCK Japanese] Having a bitter taste.",
+    "zh": "[MOCK Chinese] Having a bitter taste."
+  },
+  "aslom": {
+    "en": "Having a sour or acidic taste.",
+    "tl": "[MOCK Tagalog] Having a sour or acidic taste.",
+    "es": "[MOCK Spanish] Having a sour or acidic taste.",
+    "ja": "[MOCK Japanese] Having a sour or acidic taste.",
+    "zh": "[MOCK Chinese] Having a sour or acidic taste."
+  },
+  "parat": {
+    "en": "Having a salty taste.",
+    "tl": "[MOCK Tagalog] Having a salty taste.",
+    "es": "[MOCK Spanish] Having a salty taste.",
+    "ja": "[MOCK Japanese] Having a salty taste.",
+    "zh": "[MOCK Chinese] Having a salty taste."
+  },
+  "pirti": {
+    "en": "An intensifier meaning very or extremely.",
+    "tl": "[MOCK Tagalog] An intensifier meaning very or extremely.",
+    "es": "[MOCK Spanish] An intensifier meaning very or extremely.",
+    "ja": "[MOCK Japanese] An intensifier meaning very or extremely.",
+    "zh": "[MOCK Chinese] An intensifier meaning very or extremely."
+  },
+  "tubag": {
+    "en": "To answer or reply to a question or statement.",
+    "tl": "[MOCK Tagalog] To answer or reply to a question or statement.",
+    "es": "[MOCK Spanish] To answer or reply to a question or statement.",
+    "ja": "[MOCK Japanese] To answer or reply to a question or statement.",
+    "zh": "[MOCK Chinese] To answer or reply to a question or statement."
+  },
+  "tapok": {
+    "en": "To gather or assemble in a group.",
+    "tl": "[MOCK Tagalog] To gather or assemble in a group.",
+    "es": "[MOCK Spanish] To gather or assemble in a group.",
+    "ja": "[MOCK Japanese] To gather or assemble in a group.",
+    "zh": "[MOCK Chinese] To gather or assemble in a group."
+  },
+  "hinay": {
+    "en": "Slow in movement or soft in sound.",
+    "tl": "[MOCK Tagalog] Slow in movement or soft in sound.",
+    "es": "[MOCK Spanish] Slow in movement or soft in sound.",
+    "ja": "[MOCK Japanese] Slow in movement or soft in sound.",
+    "zh": "[MOCK Chinese] Slow in movement or soft in sound."
+  },
+  "maayo": {
+    "en": "Good, well, or fine.",
+    "tl": "[MOCK Tagalog] Good, well, or fine.",
+    "es": "[MOCK Spanish] Good, well, or fine.",
+    "ja": "[MOCK Japanese] Good, well, or fine.",
+    "zh": "[MOCK Chinese] Good, well, or fine."
+  },
+  "kanusa": {
+    "en": "An interrogative word asking 'when'.",
+    "tl": "[MOCK Tagalog] An interrogative word asking 'when'.",
+    "es": "[MOCK Spanish] An interrogative word asking 'when'.",
+    "ja": "[MOCK Japanese] An interrogative word asking 'when'.",
+    "zh": "[MOCK Chinese] An interrogative word asking 'when'."
+  },
+  "tagay": {
+    "en": "To pour a drink, especially an alcoholic one, for someone.",
+    "tl": "[MOCK Tagalog] To pour a drink, especially an alcoholic one, for someone.",
+    "es": "[MOCK Spanish] To pour a drink, especially an alcoholic one, for someone.",
+    "ja": "[MOCK Japanese] To pour a drink, especially an alcoholic one, for someone.",
+    "zh": "[MOCK Chinese] To pour a drink, especially an alcoholic one, for someone."
+  },
+  "tugpa": {
+    "en": "To land, as a bird or an aircraft.",
+    "tl": "[MOCK Tagalog] To land, as a bird or an aircraft.",
+    "es": "[MOCK Spanish] To land, as a bird or an aircraft.",
+    "ja": "[MOCK Japanese] To land, as a bird or an aircraft.",
+    "zh": "[MOCK Chinese] To land, as a bird or an aircraft."
+  },
+  "bawod": {
+    "en": "A wave, typically of water.",
+    "tl": "[MOCK Tagalog] A wave, typically of water.",
+    "es": "[MOCK Spanish] A wave, typically of water.",
+    "ja": "[MOCK Japanese] A wave, typically of water.",
+    "zh": "[MOCK Chinese] A wave, typically of water."
+  },
+  "dulom": {
+    "en": "Dark or characterized by darkness.",
+    "tl": "[MOCK Tagalog] Dark or characterized by darkness.",
+    "es": "[MOCK Spanish] Dark or characterized by darkness.",
+    "ja": "[MOCK Japanese] Dark or characterized by darkness.",
+    "zh": "[MOCK Chinese] Dark or characterized by darkness."
+  },
+  "bugal": {
+    "en": "To mock, tease, or make fun of someone.",
+    "tl": "[MOCK Tagalog] To mock, tease, or make fun of someone.",
+    "es": "[MOCK Spanish] To mock, tease, or make fun of someone.",
+    "ja": "[MOCK Japanese] To mock, tease, or make fun of someone.",
+    "zh": "[MOCK Chinese] To mock, tease, or make fun of someone."
+  },
+  "kural": {
+    "en": "A structure, typically made of posts and wire or wood, used to enclose an area.",
+    "tl": "[MOCK Tagalog] A structure, typically made of posts and wire or wood, used to enclose an area.",
+    "es": "[MOCK Spanish] A structure, typically made of posts and wire or wood, used to enclose an area.",
+    "ja": "[MOCK Japanese] A structure, typically made of posts and wire or wood, used to enclose an area.",
+    "zh": "[MOCK Chinese] A structure, typically made of posts and wire or wood, used to enclose an area."
+  },
+  "buhat": {
+    "en": "An action or activity performed by someone.",
+    "tl": "[MOCK Tagalog] An action or activity performed by someone.",
+    "es": "[MOCK Spanish] An action or activity performed by someone.",
+    "ja": "[MOCK Japanese] An action or activity performed by someone.",
+    "zh": "[MOCK Chinese] An action or activity performed by someone."
+  },
+  "lukat": {
+    "en": "To retrieve something by paying a fee or fulfilling a condition.",
+    "tl": "[MOCK Tagalog] To retrieve something by paying a fee or fulfilling a condition.",
+    "es": "[MOCK Spanish] To retrieve something by paying a fee or fulfilling a condition.",
+    "ja": "[MOCK Japanese] To retrieve something by paying a fee or fulfilling a condition.",
+    "zh": "[MOCK Chinese] To retrieve something by paying a fee or fulfilling a condition."
+  },
+  "hapit": {
+    "en": "To pass by or visit a place briefly.",
+    "tl": "[MOCK Tagalog] To pass by or visit a place briefly.",
+    "es": "[MOCK Spanish] To pass by or visit a place briefly.",
+    "ja": "[MOCK Japanese] To pass by or visit a place briefly.",
+    "zh": "[MOCK Chinese] To pass by or visit a place briefly."
+  },
+  "hikap": {
+    "en": "To make physical contact with something.",
+    "tl": "[MOCK Tagalog] To make physical contact with something.",
+    "es": "[MOCK Spanish] To make physical contact with something.",
+    "ja": "[MOCK Japanese] To make physical contact with something.",
+    "zh": "[MOCK Chinese] To make physical contact with something."
+  },
+  "labot": {
+    "en": "To be involved or concerned with something.",
+    "tl": "[MOCK Tagalog] To be involved or concerned with something.",
+    "es": "[MOCK Spanish] To be involved or concerned with something.",
+    "ja": "[MOCK Japanese] To be involved or concerned with something.",
+    "zh": "[MOCK Chinese] To be involved or concerned with something."
+  },
+  "likay": {
+    "en": "To stay away from or prevent something from happening.",
+    "tl": "[MOCK Tagalog] To stay away from or prevent something from happening.",
+    "es": "[MOCK Spanish] To stay away from or prevent something from happening.",
+    "ja": "[MOCK Japanese] To stay away from or prevent something from happening.",
+    "zh": "[MOCK Chinese] To stay away from or prevent something from happening."
+  },
+  "tikas": {
+    "en": "To act dishonestly to gain an advantage.",
+    "tl": "[MOCK Tagalog] To act dishonestly to gain an advantage.",
+    "es": "[MOCK Spanish] To act dishonestly to gain an advantage.",
+    "ja": "[MOCK Japanese] To act dishonestly to gain an advantage.",
+    "zh": "[MOCK Chinese] To act dishonestly to gain an advantage."
+  },
+  "labay": {
+    "en": "To propel something through the air with force.",
+    "tl": "[MOCK Tagalog] To propel something through the air with force.",
+    "es": "[MOCK Spanish] To propel something through the air with force.",
+    "ja": "[MOCK Japanese] To propel something through the air with force.",
+    "zh": "[MOCK Chinese] To propel something through the air with force."
+  },
+  "sabay": {
+    "en": "To go along with someone or something.",
+    "tl": "[MOCK Tagalog] To go along with someone or something.",
+    "es": "[MOCK Spanish] To go along with someone or something.",
+    "ja": "[MOCK Japanese] To go along with someone or something.",
+    "zh": "[MOCK Chinese] To go along with someone or something."
+  },
+  "tanaw": {
+    "en": "To perceive with the eyes.",
+    "tl": "[MOCK Tagalog] To perceive with the eyes.",
+    "es": "[MOCK Spanish] To perceive with the eyes.",
+    "ja": "[MOCK Japanese] To perceive with the eyes.",
+    "zh": "[MOCK Chinese] To perceive with the eyes."
+  },
+  "pisik": {
+    "en": "To scatter small drops of liquid.",
+    "tl": "[MOCK Tagalog] To scatter small drops of liquid.",
+    "es": "[MOCK Spanish] To scatter small drops of liquid.",
+    "ja": "[MOCK Japanese] To scatter small drops of liquid.",
+    "zh": "[MOCK Chinese] To scatter small drops of liquid."
+  },
+  "lubog": {
+    "en": "Not clear or transparent, often referring to liquid.",
+    "tl": "[MOCK Tagalog] Not clear or transparent, often referring to liquid.",
+    "es": "[MOCK Spanish] Not clear or transparent, often referring to liquid.",
+    "ja": "[MOCK Japanese] Not clear or transparent, often referring to liquid.",
+    "zh": "[MOCK Chinese] Not clear or transparent, often referring to liquid."
+  },
+  "tunok": {
+    "en": "A sharp, pointed projection on a plant.",
+    "tl": "[MOCK Tagalog] A sharp, pointed projection on a plant.",
+    "es": "[MOCK Spanish] A sharp, pointed projection on a plant.",
+    "ja": "[MOCK Japanese] A sharp, pointed projection on a plant.",
+    "zh": "[MOCK Chinese] A sharp, pointed projection on a plant."
+  },
+  "kunot": {
+    "en": "A small ridge or fold in a smooth surface, especially skin.",
+    "tl": "[MOCK Tagalog] A small ridge or fold in a smooth surface, especially skin.",
+    "es": "[MOCK Spanish] A small ridge or fold in a smooth surface, especially skin.",
+    "ja": "[MOCK Japanese] A small ridge or fold in a smooth surface, especially skin.",
+    "zh": "[MOCK Chinese] A small ridge or fold in a smooth surface, especially skin."
+  },
+  "patay": {
+    "en": "No longer living.",
+    "tl": "[MOCK Tagalog] No longer living.",
+    "es": "[MOCK Spanish] No longer living.",
+    "ja": "[MOCK Japanese] No longer living.",
+    "zh": "[MOCK Chinese] No longer living."
+  },
+  "hawid": {
+    "en": "To keep or retain something in one's hand or possession.",
+    "tl": "[MOCK Tagalog] To keep or retain something in one's hand or possession.",
+    "es": "[MOCK Spanish] To keep or retain something in one's hand or possession.",
+    "ja": "[MOCK Japanese] To keep or retain something in one's hand or possession.",
+    "zh": "[MOCK Chinese] To keep or retain something in one's hand or possession."
+  },
+  "hawig": {
+    "en": "To bear a resemblance or likeness to something or someone.",
+    "tl": "[MOCK Tagalog] To bear a resemblance or likeness to something or someone.",
+    "es": "[MOCK Spanish] To bear a resemblance or likeness to something or someone.",
+    "ja": "[MOCK Japanese] To bear a resemblance or likeness to something or someone.",
+    "zh": "[MOCK Chinese] To bear a resemblance or likeness to something or someone."
+  },
+  "iring": {
+    "en": "A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws.",
+    "tl": "[MOCK Tagalog] A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws.",
+    "es": "[MOCK Spanish] A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws.",
+    "ja": "[MOCK Japanese] A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws.",
+    "zh": "[MOCK Chinese] A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws."
+  },
+  "bitin": {
+    "en": "A legless reptile with a long, scaly body.",
+    "tl": "[MOCK Tagalog] A legless reptile with a long, scaly body.",
+    "es": "[MOCK Spanish] A legless reptile with a long, scaly body.",
+    "ja": "[MOCK Japanese] A legless reptile with a long, scaly body.",
+    "zh": "[MOCK Chinese] A legless reptile with a long, scaly body."
+  },
+  "gitik": {
+    "en": "To lightly touch or stroke a part of the body in a way that causes a tingling sensation and often laughter.",
+    "tl": "[MOCK Tagalog] To lightly touch or stroke a part of the body in a way that causes a tingling sensation and often laughter.",
+    "es": "[MOCK Spanish] To lightly touch or stroke a part of the body in a way that causes a tingling sensation and often laughter.",
+    "ja": "[MOCK Japanese] To lightly touch or stroke a part of the body in a way that causes a tingling sensation and often laughter.",
+    "zh": "[MOCK Chinese] To lightly touch or stroke a part of the body in a way that causes a tingling sensation and often laughter."
+  },
+  "hagok": {
+    "en": "To make a rough, hoarse sound while sleeping.",
+    "tl": "[MOCK Tagalog] To make a rough, hoarse sound while sleeping.",
+    "es": "[MOCK Spanish] To make a rough, hoarse sound while sleeping.",
+    "ja": "[MOCK Japanese] To make a rough, hoarse sound while sleeping.",
+    "zh": "[MOCK Chinese] To make a rough, hoarse sound while sleeping."
+  },
+  "tagok": {
+    "en": "The fluid that circulates in vascular plants, carrying nutrients.",
+    "tl": "[MOCK Tagalog] The fluid that circulates in vascular plants, carrying nutrients.",
+    "es": "[MOCK Spanish] The fluid that circulates in vascular plants, carrying nutrients.",
+    "ja": "[MOCK Japanese] The fluid that circulates in vascular plants, carrying nutrients.",
+    "zh": "[MOCK Chinese] The fluid that circulates in vascular plants, carrying nutrients."
+  },
+  "bagok": {
+    "en": "To strike someone's head with a blunt object.",
+    "tl": "[MOCK Tagalog] To strike someone's head with a blunt object.",
+    "es": "[MOCK Spanish] To strike someone's head with a blunt object.",
+    "ja": "[MOCK Japanese] To strike someone's head with a blunt object.",
+    "zh": "[MOCK Chinese] To strike someone's head with a blunt object."
+  },
+  "tunob": {
+    "en": "To place one's foot on something.",
+    "tl": "[MOCK Tagalog] To place one's foot on something.",
+    "es": "[MOCK Spanish] To place one's foot on something.",
+    "ja": "[MOCK Japanese] To place one's foot on something.",
+    "zh": "[MOCK Chinese] To place one's foot on something."
+  },
+  "bunot": {
+    "en": "To pull something out, often referring to a coconut husk.",
+    "tl": "[MOCK Tagalog] To pull something out, often referring to a coconut husk.",
+    "es": "[MOCK Spanish] To pull something out, often referring to a coconut husk.",
+    "ja": "[MOCK Japanese] To pull something out, often referring to a coconut husk.",
+    "zh": "[MOCK Chinese] To pull something out, often referring to a coconut husk."
+  },
+  "butod": {
+    "en": "Swollen or distended, often due to gas or fluid.",
+    "tl": "[MOCK Tagalog] Swollen or distended, often due to gas or fluid.",
+    "es": "[MOCK Spanish] Swollen or distended, often due to gas or fluid.",
+    "ja": "[MOCK Japanese] Swollen or distended, often due to gas or fluid.",
+    "zh": "[MOCK Chinese] Swollen or distended, often due to gas or fluid."
+  },
+  "pusit": {
+    "en": "A marine cephalopod with a long, tapered body, eight arms, and two longer tentacles.",
+    "tl": "[MOCK Tagalog] A marine cephalopod with a long, tapered body, eight arms, and two longer tentacles.",
+    "es": "[MOCK Spanish] A marine cephalopod with a long, tapered body, eight arms, and two longer tentacles.",
+    "ja": "[MOCK Japanese] A marine cephalopod with a long, tapered body, eight arms, and two longer tentacles.",
+    "zh": "[MOCK Chinese] A marine cephalopod with a long, tapered body, eight arms, and two longer tentacles."
+  },
+  "ilong": {
+    "en": "The part of the face or head through which an animal or human breathes and smells.",
+    "tl": "[MOCK Tagalog] The part of the face or head through which an animal or human breathes and smells.",
+    "es": "[MOCK Spanish] The part of the face or head through which an animal or human breathes and smells.",
+    "ja": "[MOCK Japanese] The part of the face or head through which an animal or human breathes and smells.",
+    "zh": "[MOCK Chinese] The part of the face or head through which an animal or human breathes and smells."
+  },
+  "kilay": {
+    "en": "The strip of hair growing on the ridge above a person's eye.",
+    "tl": "[MOCK Tagalog] The strip of hair growing on the ridge above a person's eye.",
+    "es": "[MOCK Spanish] The strip of hair growing on the ridge above a person's eye.",
+    "ja": "[MOCK Japanese] The strip of hair growing on the ridge above a person's eye.",
+    "zh": "[MOCK Chinese] The strip of hair growing on the ridge above a person's eye."
+  },
+  "putol": {
+    "en": "To cut off.",
+    "tl": "[MOCK Tagalog] To cut off.",
+    "es": "[MOCK Spanish] To cut off.",
+    "ja": "[MOCK Japanese] To cut off.",
+    "zh": "[MOCK Chinese] To cut off."
+  },
+  "sagad": {
+    "en": "Common or usual.",
+    "tl": "[MOCK Tagalog] Common or usual.",
+    "es": "[MOCK Spanish] Common or usual.",
+    "ja": "[MOCK Japanese] Common or usual.",
+    "zh": "[MOCK Chinese] Common or usual."
+  },
+  "kumot": {
+    "en": "A blanket.",
+    "tl": "[MOCK Tagalog] A blanket.",
+    "es": "[MOCK Spanish] A blanket.",
+    "ja": "[MOCK Japanese] A blanket.",
+    "zh": "[MOCK Chinese] A blanket."
+  },
+  "sakay": {
+    "en": "To ride a vehicle.",
+    "tl": "[MOCK Tagalog] To ride a vehicle.",
+    "es": "[MOCK Spanish] To ride a vehicle.",
+    "ja": "[MOCK Japanese] To ride a vehicle.",
+    "zh": "[MOCK Chinese] To ride a vehicle."
+  },
+  "tinaw": {
+    "en": "To clarify.",
+    "tl": "[MOCK Tagalog] To clarify.",
+    "es": "[MOCK Spanish] To clarify.",
+    "ja": "[MOCK Japanese] To clarify.",
+    "zh": "[MOCK Chinese] To clarify."
+  },
+  "kusog": {
+    "en": "Strong or fast.",
+    "tl": "[MOCK Tagalog] Strong or fast.",
+    "es": "[MOCK Spanish] Strong or fast.",
+    "ja": "[MOCK Japanese] Strong or fast.",
+    "zh": "[MOCK Chinese] Strong or fast."
+  },
+  "layoa": {
+    "en": "Far or distant.",
+    "tl": "[MOCK Tagalog] Far or distant.",
+    "es": "[MOCK Spanish] Far or distant.",
+    "ja": "[MOCK Japanese] Far or distant.",
+    "zh": "[MOCK Chinese] Far or distant."
+  },
+  "hamis": {
+    "en": "Smooth.",
+    "tl": "[MOCK Tagalog] Smooth.",
+    "es": "[MOCK Spanish] Smooth.",
+    "ja": "[MOCK Japanese] Smooth.",
+    "zh": "[MOCK Chinese] Smooth."
+  },
+  "pahid": {
+    "en": "To wipe.",
+    "tl": "[MOCK Tagalog] To wipe.",
+    "es": "[MOCK Spanish] To wipe.",
+    "ja": "[MOCK Japanese] To wipe.",
+    "zh": "[MOCK Chinese] To wipe."
+  },
+  "buaka": {
+    "en": "To break something.",
+    "tl": "[MOCK Tagalog] To break something.",
+    "es": "[MOCK Spanish] To break something.",
+    "ja": "[MOCK Japanese] To break something.",
+    "zh": "[MOCK Chinese] To break something."
+  },
+  "burak": {
+    "en": "A flower.",
+    "tl": "[MOCK Tagalog] A flower.",
+    "es": "[MOCK Spanish] A flower.",
+    "ja": "[MOCK Japanese] A flower.",
+    "zh": "[MOCK Chinese] A flower."
+  },
+  "ambak": {
+    "en": "To jump.",
+    "tl": "[MOCK Tagalog] To jump.",
+    "es": "[MOCK Spanish] To jump.",
+    "ja": "[MOCK Japanese] To jump.",
+    "zh": "[MOCK Chinese] To jump."
+  },
+  "lukso": {
+    "en": "To leap.",
+    "tl": "[MOCK Tagalog] To leap.",
+    "es": "[MOCK Spanish] To leap.",
+    "ja": "[MOCK Japanese] To leap.",
+    "zh": "[MOCK Chinese] To leap."
+  },
+  "burot": {
+    "en": "Bloated or swollen.",
+    "tl": "[MOCK Tagalog] Bloated or swollen.",
+    "es": "[MOCK Spanish] Bloated or swollen.",
+    "ja": "[MOCK Japanese] Bloated or swollen.",
+    "zh": "[MOCK Chinese] Bloated or swollen."
+  },
+  "kuyos": {
+    "en": "To shrink or shrivel.",
+    "tl": "[MOCK Tagalog] To shrink or shrivel.",
+    "es": "[MOCK Spanish] To shrink or shrivel.",
+    "ja": "[MOCK Japanese] To shrink or shrivel.",
+    "zh": "[MOCK Chinese] To shrink or shrivel."
+  },
+  "huyos": {
+    "en": "To deflate or subside.",
+    "tl": "[MOCK Tagalog] To deflate or subside.",
+    "es": "[MOCK Spanish] To deflate or subside.",
+    "ja": "[MOCK Japanese] To deflate or subside.",
+    "zh": "[MOCK Chinese] To deflate or subside."
+  },
+  "tubos": {
+    "en": "To redeem or pay off.",
+    "tl": "[MOCK Tagalog] To redeem or pay off.",
+    "es": "[MOCK Spanish] To redeem or pay off.",
+    "ja": "[MOCK Japanese] To redeem or pay off.",
+    "zh": "[MOCK Chinese] To redeem or pay off."
+  },
+  "tubig": {
+    "en": "Water.",
+    "tl": "[MOCK Tagalog] Water.",
+    "es": "[MOCK Spanish] Water.",
+    "ja": "[MOCK Japanese] Water.",
+    "zh": "[MOCK Chinese] Water."
+  },
+  "putos": {
+    "en": "To wrap.",
+    "tl": "[MOCK Tagalog] To wrap.",
+    "es": "[MOCK Spanish] To wrap.",
+    "ja": "[MOCK Japanese] To wrap.",
+    "zh": "[MOCK Chinese] To wrap."
+  },
+  "sabak": {
+    "en": "A lap, as in a person's lap.",
+    "tl": "[MOCK Tagalog] A lap, as in a person's lap.",
+    "es": "[MOCK Spanish] A lap, as in a person's lap.",
+    "ja": "[MOCK Japanese] A lap, as in a person's lap.",
+    "zh": "[MOCK Chinese] A lap, as in a person's lap."
+  },
+  "balik": {
+    "en": "To return or go back.",
+    "tl": "[MOCK Tagalog] To return or go back.",
+    "es": "[MOCK Spanish] To return or go back.",
+    "ja": "[MOCK Japanese] To return or go back.",
+    "zh": "[MOCK Chinese] To return or go back."
+  },
+  "tabok": {
+    "en": "To cross a path or street.",
+    "tl": "[MOCK Tagalog] To cross a path or street.",
+    "es": "[MOCK Spanish] To cross a path or street.",
+    "ja": "[MOCK Japanese] To cross a path or street.",
+    "zh": "[MOCK Chinese] To cross a path or street."
+  },
+  "kulto": {
+    "en": "A cult.",
+    "tl": "[MOCK Tagalog] A cult.",
+    "es": "[MOCK Spanish] A cult.",
+    "ja": "[MOCK Japanese] A cult.",
+    "zh": "[MOCK Chinese] A cult."
+  },
+  "hatag": {
+    "en": "To give.",
+    "tl": "[MOCK Tagalog] To give.",
+    "es": "[MOCK Spanish] To give.",
+    "ja": "[MOCK Japanese] To give.",
+    "zh": "[MOCK Chinese] To give."
+  },
+  "panos": {
+    "en": "Stale or spoiled, usually referring to food.",
+    "tl": "[MOCK Tagalog] Stale or spoiled, usually referring to food.",
+    "es": "[MOCK Spanish] Stale or spoiled, usually referring to food.",
+    "ja": "[MOCK Japanese] Stale or spoiled, usually referring to food.",
+    "zh": "[MOCK Chinese] Stale or spoiled, usually referring to food."
+  },
+  "banga": {
+    "en": "A jar or pot.",
+    "tl": "[MOCK Tagalog] A jar or pot.",
+    "es": "[MOCK Spanish] A jar or pot.",
+    "ja": "[MOCK Japanese] A jar or pot.",
+    "zh": "[MOCK Chinese] A jar or pot."
+  },
+  "tuyok": {
+    "en": "To turn or spin.",
+    "tl": "[MOCK Tagalog] To turn or spin.",
+    "es": "[MOCK Spanish] To turn or spin.",
+    "ja": "[MOCK Japanese] To turn or spin.",
+    "zh": "[MOCK Chinese] To turn or spin."
+  },
+  "kugos": {
+    "en": "To carry a child in one's arms.",
+    "tl": "[MOCK Tagalog] To carry a child in one's arms.",
+    "es": "[MOCK Spanish] To carry a child in one's arms.",
+    "ja": "[MOCK Japanese] To carry a child in one's arms.",
+    "zh": "[MOCK Chinese] To carry a child in one's arms."
+  },
+  "supot": {
+    "en": "A bag, often a plastic bag.",
+    "tl": "[MOCK Tagalog] A bag, often a plastic bag.",
+    "es": "[MOCK Spanish] A bag, often a plastic bag.",
+    "ja": "[MOCK Japanese] A bag, often a plastic bag.",
+    "zh": "[MOCK Chinese] A bag, often a plastic bag."
+  },
+  "dumog": {
+    "en": "To wrestle.",
+    "tl": "[MOCK Tagalog] To wrestle.",
+    "es": "[MOCK Spanish] To wrestle.",
+    "ja": "[MOCK Japanese] To wrestle.",
+    "zh": "[MOCK Chinese] To wrestle."
+  }
+}
