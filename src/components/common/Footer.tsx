@@ -16,7 +16,7 @@ export default function Footer() {
 
   return (
     <motion.footer
-      className="text-center mt-auto mb-8"
+      className="text-center mt-auto mb-2"
       variants={footerVariants}
     >
       <p className="font-inter-bold tabular-nums">{formattedDate}</p>

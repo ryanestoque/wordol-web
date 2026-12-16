@@ -94,7 +94,7 @@ function DialogContent({
               animate={{ opacity: 1, x: "-50%", y: "-50%", transition: { ease: "easeOut", duration: 0.25 } }}
               exit={{ opacity: 0, x: "-50%", y: "-40%", transition: { ease: "easeIn", duration: 0.2 } }}
               className={cn(
-                "fixed top-1/2 left-1/2 z-50 grid w-full max-w-[calc(100%-2rem)] gap-6 rounded-[min(var(--radius-4xl),24px)] bg-popover p-6 text-sm text-popover-foreground shadow-xl ring-1 ring-foreground/5 outline-none sm:max-w-md dark:ring-foreground/10",
+                "fixed top-1/2 left-1/2 z-50 grid w-full max-w-[calc(100%-2rem)] max-h-[90dvh] overflow-y-auto custom-scrollbar gap-6 rounded-[min(var(--radius-4xl),24px)] bg-popover p-6 text-sm text-popover-foreground shadow-xl ring-1 ring-foreground/5 outline-none sm:max-w-md dark:ring-foreground/10",
                 className
               )}
             >

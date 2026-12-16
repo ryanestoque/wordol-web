@@ -26,7 +26,7 @@ import { auth } from "@/lib/firebase";
 import { signOut, type User } from "firebase/auth";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTheme } from "next-themes";
 
 interface AuthenticatedGameSettingsProps {
@@ -39,6 +39,8 @@ export default function AuthenticatedGameSettings({
   const navigate = useNavigate();
   const [open, setOpen] = useState(false);
   const [showLogoutAlert, setShowLogoutAlert] = useState(false);
+  const settingsTriggerRef = useRef<HTMLButtonElement>(null);
+  const openingLogoutRef = useRef(false);
   const { resolvedTheme, setTheme } = useTheme();
   const darkMode = resolvedTheme === "dark";
 
@@ -57,14 +59,21 @@ export default function AuthenticatedGameSettings({
     <>
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogTrigger asChild>
-          <IconButton aria-label="Open settings">
+          <IconButton ref={settingsTriggerRef} aria-label="Open settings">
             <Settings aria-hidden="true" />
           </IconButton>
         </DialogTrigger>
 
-        <DialogContent className="sm:max-w-sm w-[90vw] rounded-2xl p-6">
+        <DialogContent
+          className="sm:max-w-sm"
+          onCloseAutoFocus={(e) => {
+            if (openingLogoutRef.current) {
+              e.preventDefault();
+            }
+          }}
+        >
           <DialogHeader className="mb-2">
-            <DialogTitle className="text-3xl font-martires-black tracking-wide">
+            <DialogTitle className="text-3xl font-martires-black tracking-wide text-left pr-8">
               SETTINGS
             </DialogTitle>
             <DialogDescription className="sr-only">
@@ -95,10 +104,10 @@ export default function AuthenticatedGameSettings({
             </div>
 
             {/* Dark Mode row */}
-            <div className="flex items-center justify-between py-3 px-1">
+            <div className="flex items-center justify-between py-1.5 px-1">
               <div className="flex items-center gap-3">
                 <Moon className="size-4 text-muted-foreground" aria-hidden="true" />
-                <Label htmlFor="dark-mode" className="font-inter-medium text-sm cursor-pointer">
+                <Label htmlFor="dark-mode" className="font-inter-medium text-sm cursor-pointer min-h-11 flex items-center">
                   Dark Mode
                 </Label>
               </div>
@@ -114,10 +123,11 @@ export default function AuthenticatedGameSettings({
               type="button"
               variant="ghost"
               onClick={() => {
+                openingLogoutRef.current = true;
                 setOpen(false);
                 setShowLogoutAlert(true);
               }}
-              className="w-full justify-start gap-3 py-3 px-2 h-auto rounded-lg text-destructive hover:text-destructive hover:bg-destructive/10 cursor-pointer mt-1 font-inter-medium text-sm"
+              className="w-full justify-start gap-3 py-3 px-2 h-auto min-h-11 rounded-lg text-destructive hover:text-destructive hover:bg-destructive/10 cursor-pointer mt-1 font-inter-medium text-sm"
             >
               <LogOut data-icon="inline-start" aria-hidden="true" />
               Log Out
@@ -126,8 +136,23 @@ export default function AuthenticatedGameSettings({
         </DialogContent>
       </Dialog>
 
-      <AlertDialog open={showLogoutAlert} onOpenChange={setShowLogoutAlert}>
-        <AlertDialogContent className="rounded-2xl w-[90vw] sm:max-w-[400px]">
+      <AlertDialog
+        open={showLogoutAlert}
+        onOpenChange={(nextOpen) => {
+          setShowLogoutAlert(nextOpen);
+          if (!nextOpen) {
+            openingLogoutRef.current = false;
+          }
+        }}
+      >
+        <AlertDialogContent
+          className="sm:max-w-[25rem]"
+          onCloseAutoFocus={(e) => {
+            e.preventDefault();
+            openingLogoutRef.current = false;
+            settingsTriggerRef.current?.focus();
+          }}
+        >
           <AlertDialogHeader>
             <AlertDialogTitle className="font-martires-black text-3xl tracking-wide">
               LOG OUT?
@@ -137,10 +162,10 @@ export default function AuthenticatedGameSettings({
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
-            <AlertDialogCancel className="font-inter-medium cursor-pointer rounded-xl">
+            <AlertDialogCancel className="min-h-11 font-inter-medium cursor-pointer rounded-xl">
               Cancel
             </AlertDialogCancel>
-            <AlertDialogAction onClick={handleLogout} className="font-inter-medium cursor-pointer rounded-xl">
+            <AlertDialogAction onClick={handleLogout} className="min-h-11 font-inter-medium cursor-pointer rounded-xl">
               Log Out
             </AlertDialogAction>
           </AlertDialogFooter>

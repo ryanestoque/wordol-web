@@ -29,14 +29,14 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
         </DialogTrigger>
       ) : (
         <DialogTrigger asChild>
-          <ActionButton variant="outline" className="px-3">
+          <ActionButton variant="outline">
             How to Play
           </ActionButton>
         </DialogTrigger>
       )}
-      <DialogContent className="sm:max-w-md max-h-[90dvh] overflow-y-auto">
+      <DialogContent className="sm:max-w-md">
         <DialogHeader>
-          <DialogTitle className="text-4xl font-martires-black uppercase tracking-wider text-left pr-8">
+          <DialogTitle className="text-3xl font-martires-black uppercase tracking-wider text-left pr-8">
             HOW TO PLAY
           </DialogTitle>
           <DialogDescription className="text-2xl font-martires-semibold uppercase text-left text-foreground">

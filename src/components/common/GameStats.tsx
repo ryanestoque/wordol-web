@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { ChartNoAxesColumnIncreasing } from "lucide-react";
 import { ActionButton } from "@/components/common/ActionButton";
 import { IconButton } from "@/components/common/IconButton";
@@ -18,9 +19,10 @@ import { db } from "@/lib/firestore";
 
 export default function GameStats({ context }: { context?: string }) {
   const { user } = useAuth();
+  const [open, setOpen] = useState(false);
 
   const { data: stats, isLoading, error, mutate } = useSWR(
-    user ? `users/${user.uid}` : null,
+    open && user ? `users/${user.uid}` : null,
     async (key: string) => {
       const snap = await getDoc(doc(db, "users", key.split("/")[1]));
       if (snap.exists() && snap.data().stats) {
@@ -43,7 +45,7 @@ export default function GameStats({ context }: { context?: string }) {
       : 0;
 
   return (
-    <Dialog>
+    <Dialog open={open} onOpenChange={setOpen}>
       {context === "header" ? (
         <DialogTrigger asChild>
           <IconButton aria-label="View statistics">
@@ -52,7 +54,7 @@ export default function GameStats({ context }: { context?: string }) {
         </DialogTrigger>
       ) : (
         <DialogTrigger asChild>
-          <ActionButton variant="outline" className="px-3">
+          <ActionButton variant="outline">
             My Stats
           </ActionButton>
         </DialogTrigger>
@@ -60,7 +62,7 @@ export default function GameStats({ context }: { context?: string }) {
 
       <DialogContent>
         <DialogHeader>
-          <DialogTitle className="text-3xl font-martires-black">MY STATS</DialogTitle>
+          <DialogTitle className="text-3xl font-martires-black text-left pr-8">MY STATS</DialogTitle>
           <DialogDescription className="sr-only">
             Your Wordol gameplay statistics.
           </DialogDescription>
@@ -77,9 +79,8 @@ export default function GameStats({ context }: { context?: string }) {
             <Button
               type="button"
               variant="outline"
-              size="sm"
               onClick={() => void mutate()}
-              className="rounded-xl cursor-pointer"
+              className="min-h-11 px-4 rounded-xl cursor-pointer"
             >
               Try Again
             </Button>

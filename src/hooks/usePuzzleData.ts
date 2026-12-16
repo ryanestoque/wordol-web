@@ -13,7 +13,7 @@ function getTodayString(): string {
 }
 
 function getFallbackWord(): string {
-  return words[Math.round(Math.random() * words.length)];
+  return words[Math.floor(Math.random() * words.length)];
 }
 
 export interface SavedGame {
@@ -28,12 +28,12 @@ export interface PuzzleData {
   isLoading: boolean;
 }
 
-export function usePuzzleData(): PuzzleData {
+export function usePuzzleData({ fetchWord = true }: { fetchWord?: boolean } = {}): PuzzleData {
   const { user } = useAuth();
   const dateString = getTodayString();
 
   const { data: word, isLoading: wordLoading } = useSWR(
-    `daily_words/${dateString}`,
+    fetchWord ? `daily_words/${dateString}` : null,
     async (key: string) => {
       const [collection, id] = key.split("/");
       const snap = await getDoc(doc(db, collection, id));
@@ -54,6 +54,6 @@ export function usePuzzleData(): PuzzleData {
   return {
     word,
     savedGame,
-    isLoading: wordLoading || gameLoading,
+    isLoading: (fetchWord ? wordLoading : false) || gameLoading,
   };
 }
