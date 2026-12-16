@@ -1,6 +1,10 @@
-import { Loader2, CheckCircle2, Clock, Flame } from "lucide-react";
+import { CheckCircle2, Clock, Flame } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Field, FieldError, FieldGroup, FieldLabel } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
+import { Skeleton } from "@/components/ui/skeleton";
+import { Spinner } from "@/components/ui/spinner";
+import { cn } from "@/lib/utils";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -30,7 +34,7 @@ const suggestWordSchema = z.object({
     }),
 });
 
-type SuggestWordForm = z.input<typeof suggestWordSchema>;
+type SuggestWordFormValues = z.input<typeof suggestWordSchema>;
 
 function getTimeUntilMidnight(): string {
   const now = new Date();
@@ -64,7 +68,7 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
     handleSubmit,
     reset,
     formState: { errors },
-  } = useForm<SuggestWordForm>({
+  } = useForm<SuggestWordFormValues>({
     resolver: zodResolver(suggestWordSchema),
     defaultValues: { word: "" },
     mode: "onChange",
@@ -94,8 +98,8 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
       const today = new Date();
       today.setHours(0, 0, 0, 0);
       let count = 0;
-      snapshot.forEach((doc) => {
-        const data = doc.data();
+      snapshot.forEach((docSnap) => {
+        const data = docSnap.data();
         if (data.suggestedAt && data.suggestedAt.toDate() >= today) {
           count++;
         }
@@ -111,7 +115,7 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
     onReset?.();
   }
 
-  async function onSubmit(data: SuggestWordForm) {
+  async function onSubmit(data: SuggestWordFormValues) {
     const user = auth.currentUser;
     if (!user) {
       toast.error("You must be logged in to suggest a word.");
@@ -139,8 +143,8 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
       const today = new Date();
       today.setHours(0, 0, 0, 0);
       let suggestionsToday = 0;
-      userSnapshot.forEach((doc) => {
-        const d = doc.data();
+      userSnapshot.forEach((docSnap) => {
+        const d = docSnap.data();
         if (d.suggestedAt && d.suggestedAt.toDate() >= today) suggestionsToday++;
       });
 
@@ -177,13 +181,14 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
         {Array.from({ length: DAILY_LIMIT }).map((_, i) => (
           <div
             key={i}
-            className={`h-2 flex-1 rounded-full transition-all duration-300 ${
+            className={cn(
+              "h-2 flex-1 rounded-full transition-all duration-300",
               i < usedToday
                 ? usedToday >= DAILY_LIMIT
-                  ? "bg-red-500"
+                  ? "bg-destructive"
                   : "bg-foreground"
                 : "bg-muted"
-            }`}
+            )}
           />
         ))}
       </div>
@@ -193,19 +198,18 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
   if (submitted) {
     return (
       <div className="flex flex-col items-center gap-4 py-4">
-        <div className="w-24 h-24 rounded-full bg-muted flex items-center justify-center">
-          <CheckCircle2 className="w-9 h-9 text-foreground" />
+        <div className="size-24 rounded-full bg-muted flex items-center justify-center">
+          <CheckCircle2 className="size-9 text-foreground" aria-hidden="true" />
         </div>
         <div className="flex flex-col gap-4 text-center">
-          <p className="font-inter-semibold text-xl">
-            Word submitted!
-          </p>
+          <p className="font-inter-semibold text-xl">Word submitted!</p>
           <p className="font-inter-regular text-foreground text-sm">
-            Our team will review your suggestion and add it to the word list if it's a valid Bisaya word. Daghang salamat sa imong tabang!
+            Our team will review your suggestion and add it to the word list if it&apos;s a valid Bisaya word. Daghang salamat sa imong tabang!
           </p>
         </div>
         {!isLimitReached && (
           <Button
+            type="button"
             variant="outline"
             className="cursor-pointer mt-1 rounded-2xl"
             onClick={handleFormReset}
@@ -222,25 +226,31 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
       {/* Daily Quota Card */}
       <div className="rounded-2xl py-4 bg-transparent">
         {loadingQuota ? (
-          <div className="flex items-center gap-2 text-muted-foreground">
-            <Loader2 className="w-4 h-4 animate-spin" />
-            <span className="font-inter-regular text-sm">Checking your quota...</span>
+          <div className="flex flex-col gap-2" aria-label="Checking your quota">
+            <div className="flex items-center justify-between">
+              <Skeleton className="h-4 w-40" />
+              <Skeleton className="h-3.5 w-14" />
+            </div>
+            <Skeleton className="h-2 w-full rounded-full" />
           </div>
         ) : (
           <div className="flex flex-col gap-2">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
-                {isLimitReached
-                  ? <Clock className="w-4 h-4 text-red-500" />
-                  : <Flame className="w-4 h-4 text-foreground" />
-                }
-                <span className={`font-inter-semibold text-sm ${
-                  isLimitReached ? "text-red-600 dark:text-red-400" : "text-foreground"
-                }`}>
+                {isLimitReached ? (
+                  <Clock className="size-4 text-destructive" aria-hidden="true" />
+                ) : (
+                  <Flame className="size-4 text-foreground" aria-hidden="true" />
+                )}
+                <span
+                  className={cn(
+                    "font-inter-semibold text-sm",
+                    isLimitReached ? "text-destructive" : "text-foreground"
+                  )}
+                >
                   {isLimitReached
                     ? "Daily limit reached"
-                    : `${remaining} suggestion${remaining !== 1 ? "s" : ""} left today`
-                  }
+                    : `${remaining} suggestion${remaining !== 1 ? "s" : ""} left today`}
                 </span>
               </div>
               <span className="font-inter-regular text-xs text-muted-foreground">
@@ -249,7 +259,7 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
             </div>
             <QuotaDots />
             {isLimitReached && (
-              <p className="font-inter-regular text-xs text-red-500 dark:text-red-400 flex items-center gap-1 mt-0.5">
+              <p className="font-inter-regular text-xs text-destructive flex items-center gap-1 mt-0.5">
                 Resets in {timeUntilReset}
               </p>
             )}
@@ -259,54 +269,51 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
 
       <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-4">
         {!isLimitReached && (
-          <>
+          <FieldGroup className="gap-3">
             {mode === "dialog" && (
-              <p className="font-inter-regular text-sm text-foreground mt-2">
-                Know a 5-letter Bisaya word that's not in our list? Type it below!
+              <p className="font-inter-regular text-sm text-foreground">
+                Know a 5-letter Bisaya word that&apos;s not in our list? Type it below!
               </p>
             )}
 
-            <div className="flex flex-col gap-1.5">
+            <Field data-invalid={!!errors.word || undefined}>
+              <FieldLabel htmlFor="suggest-word-input" className="sr-only">
+                5-letter Bisaya word
+              </FieldLabel>
               <Input
+                id="suggest-word-input"
                 {...register("word")}
                 placeholder="e.g. BABOY"
                 maxLength={5}
                 autoComplete="off"
                 autoCapitalize="characters"
                 disabled={isLimitReached}
-                className={`text-center font-martires-black text-2xl uppercase tracking-[0.3em] h-14 rounded-xl transition-colors bg-transparent ${
-                  isLimitReached
-                    ? "opacity-50 cursor-not-allowed"
-                    : "border-border"
-                }`}
+                aria-invalid={!!errors.word}
+                className="text-center font-martires-black text-2xl uppercase tracking-[0.3em] h-14 rounded-xl bg-transparent border-border"
               />
-              {errors.word && (
-                <p className="text-destructive text-sm font-inter-medium">
+              {errors.word?.message && (
+                <FieldError className="font-inter-medium">
                   {errors.word.message}
-                </p>
+                </FieldError>
               )}
-            </div>
-          </>
+            </Field>
+          </FieldGroup>
         )}
 
         <Button
           type="submit"
+          variant="default"
           disabled={submitting || isLimitReached || loadingQuota}
-          className={`cursor-pointer w-full py-6 text-base rounded-2xl transition-all ${
-            isLimitReached
-              ? "opacity-60 cursor-not-allowed"
-              : "bg-neutral-950 hover:bg-neutral-800 text-white dark:bg-neutral-50 dark:hover:bg-neutral-200 dark:text-neutral-950"
-          }`}
+          aria-busy={submitting}
+          className="cursor-pointer w-full h-12 rounded-2xl text-base"
         >
           {submitting ? (
             <>
-              <Loader2 className="w-4 h-4 mr-2 animate-spin" />
+              <Spinner data-icon="inline-start" />
               Submitting...
             </>
           ) : isLimitReached ? (
-            <>
-              Come back in {timeUntilReset}
-            </>
+            `Come back in ${timeUntilReset}`
           ) : (
             "Submit Suggestion"
           )}

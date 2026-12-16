@@ -14,23 +14,26 @@ import SuggestWordForm from "./SuggestWordForm";
 export default function SuggestWord({ context }: { context?: string }) {
   const [open, setOpen] = useState(false);
 
-  function handleOpenChange(isOpen: boolean) {
-    setOpen(isOpen);
-  }
-
   return (
-    <Dialog open={open} onOpenChange={handleOpenChange}>
+    <Dialog open={open} onOpenChange={setOpen}>
       {context === "header" ? (
         <DialogTrigger asChild>
-          <Button variant="ghost" className="cursor-pointer">
-            <MessageSquarePlus className="scale-150 md:scale-180" />
+          <Button
+            type="button"
+            variant="ghost"
+            size="icon"
+            aria-label="Suggest a word"
+            className="cursor-pointer min-h-11 min-w-11"
+          >
+            <MessageSquarePlus className="size-5 md:size-6" aria-hidden="true" />
           </Button>
         </DialogTrigger>
       ) : (
         <DialogTrigger asChild>
           <Button
-            size={"sm"}
-            variant={"outline"}
+            type="button"
+            size="sm"
+            variant="outline"
             className="cursor-pointer w-full py-6 text-base rounded-2xl"
           >
             Suggest a Word
@@ -48,10 +51,7 @@ export default function SuggestWord({ context }: { context?: string }) {
           </DialogDescription>
         </DialogHeader>
 
-        <SuggestWordForm
-          mode="dialog"
-          onReset={() => setOpen(false)}
-        />
+        <SuggestWordForm mode="dialog" onReset={() => setOpen(false)} />
       </DialogContent>
     </Dialog>
   );
