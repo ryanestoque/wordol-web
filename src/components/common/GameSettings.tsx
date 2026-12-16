@@ -1,6 +1,7 @@
 import { Settings, LogOut, Moon, Sun } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
+import { IconButton } from "@/components/common/IconButton";
 import {
   Dialog,
   DialogContent,
@@ -81,21 +82,17 @@ export default function GameSettings() {
 
   if (!user) {
     return (
-      <Button
-        type="button"
-        variant="ghost"
-        size="icon"
+      <IconButton
         aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
         aria-pressed={darkMode}
         onClick={() => setDarkMode((prev) => !prev)}
-        className="cursor-pointer min-h-11 min-w-11"
       >
         {darkMode ? (
-          <Sun className="size-5 md:size-6" aria-hidden="true" />
+          <Sun aria-hidden="true" />
         ) : (
-          <Moon className="size-5 md:size-6" aria-hidden="true" />
+          <Moon aria-hidden="true" />
         )}
-      </Button>
+      </IconButton>
     );
   }
 
@@ -103,15 +100,9 @@ export default function GameSettings() {
     <>
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogTrigger asChild>
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon"
-            aria-label="Open settings"
-            className="cursor-pointer min-h-11 min-w-11"
-          >
-            <Settings className="size-5 md:size-6" aria-hidden="true" />
-          </Button>
+          <IconButton aria-label="Open settings">
+            <Settings aria-hidden="true" />
+          </IconButton>
         </DialogTrigger>
 
         <DialogContent className="sm:max-w-sm w-[90vw] rounded-2xl p-6">

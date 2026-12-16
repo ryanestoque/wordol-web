@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T21:50:00+08:00",
+  "generatedAt": "2026-12-17T00:05:00+08:00",
   "title": "Design System: Wordol",
   "extensions": {
     "colorMeta": {
@@ -174,7 +174,7 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "High-contrast primary CTA for the main action on Login and Home.",
+      "description": "High-contrast primary CTA (ActionButton) for the main action on Login, Home, and modal forms.",
       "html": "<button type=\"button\" class=\"ds-btn-primary\">Sign in with Google</button>",
       "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 12px; width: 100%; max-width: 300px; height: 48px; padding: 0 24px; border: 1px solid transparent; border-radius: 16px; background: var(--primary, oklch(0.205 0 0)); color: var(--primary-foreground, oklch(0.985 0 0)); font-family: \"Inter-Semibold\", sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); transition: opacity 150ms ease, transform 150ms ease, box-shadow 150ms ease; } .ds-btn-primary:hover { opacity: 0.85; } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: none; box-shadow: 0 0 0 3px oklch(0.708 0 0 / 0.35); }"
     },
@@ -182,17 +182,25 @@
       "name": "Secondary Outline Button",
       "kind": "button",
       "refersTo": "button-outline",
-      "description": "Ink-bordered secondary CTA matching Primary Button silhouette.",
+      "description": "Ink-bordered secondary CTA (ActionButton variant=\"outline\") matching Primary Button silhouette.",
       "html": "<button type=\"button\" class=\"ds-btn-outline\">How to Play</button>",
       "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; width: 100%; max-width: 300px; height: 48px; padding: 0 24px; border: 1px solid var(--border, oklch(0.145 0 0)); border-radius: 16px; background: var(--background, oklch(1 0 0)); color: var(--foreground, oklch(0.145 0 0)); font-family: \"Inter-Medium\", sans-serif; font-size: 16px; font-weight: 500; cursor: pointer; transition: background-color 150ms ease, transform 150ms ease; } .ds-btn-outline:hover { background: var(--muted, oklch(0.97 0 0)); } .ds-btn-outline:active { transform: translateY(1px); } .ds-btn-outline:focus-visible { outline: none; box-shadow: 0 0 0 3px oklch(0.708 0 0 / 0.35); }"
+    },
+    {
+      "name": "Icon Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Header and toolbar icon-only ghost button (IconButton) with enforced 44x44px touch target.",
+      "html": "<button type=\"button\" class=\"ds-btn-icon\" aria-label=\"Open settings\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/></svg></button>",
+      "css": ".ds-btn-icon { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; border: 1px solid transparent; border-radius: 16px; background: transparent; color: var(--foreground, oklch(0.145 0 0)); cursor: pointer; transition: background-color 150ms ease, transform 150ms ease; } .ds-btn-icon svg { width: 22px; height: 22px; } .ds-btn-icon:hover { background: var(--muted, oklch(0.97 0 0)); } .ds-btn-icon:active { transform: translateY(1px); } .ds-btn-icon:focus-visible { outline: none; box-shadow: 0 0 0 3px oklch(0.708 0 0 / 0.35); }"
     },
     {
       "name": "Puzzle Tile Row",
       "kind": "custom",
       "refersTo": "puzzle-tile",
-      "description": "Signature 5-letter square board row demonstrating Heritage Tricolor feedback.",
+      "description": "Signature 5-letter square board row (LetterTile) demonstrating Heritage Tricolor feedback.",
       "html": "<div class=\"ds-tile-row\" role=\"img\" aria-label=\"Wordol puzzle tile states\"><div class=\"ds-tile ds-tile-correct\">A</div><div class=\"ds-tile ds-tile-present\">D</div><div class=\"ds-tile\">L</div><div class=\"ds-tile ds-tile-correct\">A</div><div class=\"ds-tile ds-tile-absent\">W</div></div>",
-      "css": ".ds-tile-row { display: inline-flex; gap: 4px; } .ds-tile { width: 52px; height: 52px; border: 2px solid #d4d4d4; border-radius: 0px; display: inline-flex; align-items: center; justify-content: center; font-family: \"Martires-Black\", sans-serif; font-size: 28px; font-weight: 900; text-transform: uppercase; background: transparent; color: var(--foreground, oklch(0.145 0 0)); user-select: none; } .ds-tile-correct { background: #2563eb; border-color: #2563eb; color: #ffffff; } .ds-tile-present { background: #eab308; border-color: #eab308; color: #ffffff; } .ds-tile-absent { background: #dc2626; border-color: #dc2626; color: #ffffff; }"
+      "css": ".ds-tile-row { display: inline-flex; gap: 4px; } .ds-tile { width: 52px; height: 52px; border: 2px solid var(--tile-border, #d4d4d4); border-radius: 0px; display: inline-flex; align-items: center; justify-content: center; font-family: \"Martires-Black\", sans-serif; font-size: 28px; font-weight: 900; text-transform: uppercase; background: transparent; color: var(--foreground, oklch(0.145 0 0)); user-select: none; } .ds-tile-correct { background: var(--tile-correct, #2563eb); border-color: var(--tile-correct, #2563eb); color: #ffffff; } .ds-tile-present { background: var(--tile-present, #eab308); border-color: var(--tile-present, #eab308); color: #ffffff; } .ds-tile-absent { background: var(--tile-absent, #dc2626); border-color: var(--tile-absent, #dc2626); color: #ffffff; }"
     },
     {
       "name": "Keyboard Key",
@@ -251,9 +259,15 @@
         "name": "The Flat Page Rule",
         "body": "Page-level containers, puzzle tiles, keyboard keys, and dictionary word rows never use drop shadows; separate surfaces with crisp borders (`1px`–`2px`) or tonal fills (`Soft Paper` / `Dark Muted`) instead.",
         "section": "elevation"
+      },
+      {
+        "name": "The shadcn/ui-First Rule",
+        "body": "All non-gameplay interface chrome—buttons, inputs, search bars, selects, form fields, switches, avatars, separators, dialogs, skeletons, spinners, and empty states—must be composed from `src/components/ui/` primitives (`radix-rhea` style in `components.json`; add missing primitives via `npx shadcn@latest add <component>`). Only bespoke gameplay and editorial brand elements (`Grid`, `Keyboard`, `Hero`, `Footer`) use custom markup.",
+        "section": "components"
       }
     ],
     "dos": [
+      "Do build all non-gameplay UI chrome shadcn-first using `src/components/ui/` primitives (`Button`, `Field`, `InputGroup`, `Select`, `Avatar`, `Dialog`, `Separator`, `Empty`, `Skeleton`, `Spinner`) instead of raw HTML controls (`<button>`, `<input>`, `<select>`, `<label>`, `<hr>`).",
       "Do use `Martires` for brand titles, hero copy, puzzle tiles, keyboard keys, and modal headings, paired with `Inter` for controls, body copy, and definitions.",
       "Do reserve `Flag Blue` (`#2563eb`), `Sun Gold` (`#eab308`), and `Crimson Red` (`#dc2626`) strictly for Wordol's guess feedback and brand mark.",
       "Do use semantic CSS variables (`bg-background`, `text-foreground`, `text-muted-foreground`, `border-border`) so light and dark modes stay balanced and high-contrast.",

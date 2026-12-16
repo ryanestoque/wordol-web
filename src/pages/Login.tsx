@@ -2,14 +2,13 @@ import Hero from "@/components/common/Hero";
 import PageLayout from "@/components/common/PageLayout";
 import Footer from "@/components/common/Footer";
 import HowToPlay from "@/components/common/HowToPlay";
-import { Button } from "@/components/ui/button";
+import { ActionButton } from "@/components/common/ActionButton";
 import { useNavigate } from "react-router-dom";
 import { auth, googleProvider, db } from "@/lib/firebase";
 import { signInWithPopup } from "firebase/auth";
 import { doc, getDoc, setDoc } from "firebase/firestore";
 import { toast } from "sonner";
 import { useState } from "react";
-import { Spinner } from "@/components/ui/spinner";
 
 function GoogleMark() {
   return (
@@ -99,23 +98,17 @@ export default function Login() {
         <Hero />
 
         <div className="flex flex-col items-center gap-3 w-full max-w-[300px]">
-          <Button
-            type="button"
-            variant="default"
-            disabled={loading}
-            aria-busy={loading}
+          <ActionButton
+            loading={loading}
+            loadingText="Signing in..."
             onClick={handleGoogleSignIn}
-            className="h-12 px-6 gap-3 rounded-2xl text-base font-inter-semibold w-full cursor-pointer shadow-xs"
+            className="gap-3 font-inter-semibold shadow-xs"
           >
-            {loading ? (
-              <Spinner data-icon="inline-start" />
-            ) : (
-              <span className="size-6 rounded-full bg-white flex items-center justify-center shrink-0">
-                <GoogleMark />
-              </span>
-            )}
-            <span>{loading ? "Signing in..." : "Sign in with Google"}</span>
-          </Button>
+            <span className="size-6 rounded-full bg-white flex items-center justify-center shrink-0">
+              <GoogleMark />
+            </span>
+            <span>Sign in with Google</span>
+          </ActionButton>
 
           <HowToPlay context="secondary" />
         </div>

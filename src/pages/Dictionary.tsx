@@ -35,6 +35,7 @@ import { Separator } from "@/components/ui/separator";
 import { motion, type Variants } from "framer-motion";
 import PageLayout from "@/components/common/PageLayout";
 import SuggestWord from "@/components/common/SuggestWord";
+import { IconButton } from "@/components/common/IconButton";
 import words from "../../words.json";
 import definitionsData from "../../word_definitions.json";
 
@@ -98,16 +99,11 @@ export default function Dictionary() {
       noScroll
       headerLeft={
         <div className="flex items-center gap-3">
-          <Button
-            asChild
-            variant="ghost"
-            size="icon"
-            className="min-h-11 min-w-11 rounded-xl shrink-0"
-          >
+          <IconButton asChild className="rounded-xl shrink-0">
             <Link to="/home" aria-label="Back to home">
               <ArrowLeft className="size-5" aria-hidden="true" />
             </Link>
-          </Button>
+          </IconButton>
           <div className="flex items-center gap-3 min-w-0">
             <h1 className="text-3xl font-martires-black tracking-wide uppercase leading-none">
               Diksyonaryo

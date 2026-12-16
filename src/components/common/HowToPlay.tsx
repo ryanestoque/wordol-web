@@ -6,9 +6,10 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import { Button } from "@/components/ui/button";
+import { ActionButton } from "@/components/common/ActionButton";
+import { IconButton } from "@/components/common/IconButton";
+import { LetterTile } from "@/components/common/LetterTile";
 import { Separator } from "@/components/ui/separator";
-import { cn } from "@/lib/utils";
 import { HelpCircle } from "lucide-react";
 
 export default function HowToPlay({ context }: { context?: "header" | "secondary" | string }) {
@@ -16,36 +17,21 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
     <Dialog>
       {context === "header" ? (
         <DialogTrigger asChild>
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon"
-            aria-label="How to play"
-            className="cursor-pointer min-h-11 min-w-11"
-          >
-            <HelpCircle className="size-5 md:size-6" aria-hidden="true" />
-          </Button>
+          <IconButton aria-label="How to play">
+            <HelpCircle aria-hidden="true" />
+          </IconButton>
         </DialogTrigger>
       ) : context === "secondary" ? (
         <DialogTrigger asChild>
-          <Button
-            type="button"
-            variant="outline"
-            className="cursor-pointer h-12 px-6 rounded-2xl text-base font-inter-medium w-full"
-          >
+          <ActionButton variant="outline" className="font-inter-medium">
             How to Play
-          </Button>
+          </ActionButton>
         </DialogTrigger>
       ) : (
         <DialogTrigger asChild>
-          <Button
-            type="button"
-            size="sm"
-            variant="outline"
-            className="cursor-pointer w-full py-6 text-base rounded-2xl"
-          >
+          <ActionButton variant="outline">
             How to Play?
-          </Button>
+          </ActionButton>
         </DialogTrigger>
       )}
       <DialogContent className="sm:max-w-md max-h-[90vh] overflow-y-auto">
@@ -69,11 +55,11 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
           {/* Example 1 */}
           <div className="flex flex-col gap-2">
             <div className="flex gap-1.5">
-              <Cell letter="b" />
-              <Cell letter="u" status="correct" />
-              <Cell letter="k" />
-              <Cell letter="o" />
-              <Cell letter="g" />
+              <LetterTile size="sm" letter="b" />
+              <LetterTile size="sm" letter="u" status="correct" />
+              <LetterTile size="sm" letter="k" />
+              <LetterTile size="sm" letter="o" />
+              <LetterTile size="sm" letter="g" />
             </div>
             <p>
               <strong>U</strong> is in the word and in the correct spot.
@@ -83,11 +69,11 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
           {/* Example 2 */}
           <div className="flex flex-col gap-2">
             <div className="flex gap-1.5">
-              <Cell letter="k" />
-              <Cell letter="a" />
-              <Cell letter="l" status="present" />
-              <Cell letter="a" />
-              <Cell letter="g" />
+              <LetterTile size="sm" letter="k" />
+              <LetterTile size="sm" letter="a" />
+              <LetterTile size="sm" letter="l" status="present" />
+              <LetterTile size="sm" letter="a" />
+              <LetterTile size="sm" letter="g" />
             </div>
             <p>
               <strong>L</strong> is in the word but in the wrong spot.
@@ -97,11 +83,11 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
           {/* Example 3 */}
           <div className="flex flex-col gap-2">
             <div className="flex gap-1.5">
-              <Cell letter="a" />
-              <Cell letter="d" />
-              <Cell letter="u" />
-              <Cell letter="n" status="absent" />
-              <Cell letter="a" />
+              <LetterTile size="sm" letter="a" />
+              <LetterTile size="sm" letter="d" />
+              <LetterTile size="sm" letter="u" />
+              <LetterTile size="sm" letter="n" status="absent" />
+              <LetterTile size="sm" letter="a" />
             </div>
             <p>
               <strong>N</strong> is not in the word in any spot.
@@ -116,30 +102,5 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
         </div>
       </DialogContent>
     </Dialog>
-  );
-}
-
-function Cell({
-  letter,
-  status,
-}: {
-  letter: string;
-  status?: "correct" | "present" | "absent";
-}) {
-  return (
-    <div
-      className={cn(
-        "size-12 border border-border font-martires-black uppercase flex items-center justify-center text-3xl",
-        status === "correct"
-          ? "bg-blue-600 text-white"
-          : status === "present"
-            ? "bg-yellow-500 text-white"
-            : status === "absent"
-              ? "bg-red-600 text-white"
-              : "bg-background text-foreground"
-      )}
-    >
-      {letter}
-    </div>
   );
 }

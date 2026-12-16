@@ -1,9 +1,9 @@
 import { CheckCircle2, Clock, Flame } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ActionButton } from "@/components/common/ActionButton";
 import { Field, FieldError, FieldGroup, FieldLabel } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
-import { Spinner } from "@/components/ui/spinner";
 import { cn } from "@/lib/utils";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
@@ -300,24 +300,14 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
           </FieldGroup>
         )}
 
-        <Button
+        <ActionButton
           type="submit"
-          variant="default"
-          disabled={submitting || isLimitReached || loadingQuota}
-          aria-busy={submitting}
-          className="cursor-pointer w-full h-12 rounded-2xl text-base"
+          loading={submitting}
+          loadingText="Submitting..."
+          disabled={isLimitReached || loadingQuota}
         >
-          {submitting ? (
-            <>
-              <Spinner data-icon="inline-start" />
-              Submitting...
-            </>
-          ) : isLimitReached ? (
-            `Come back in ${timeUntilReset}`
-          ) : (
-            "Submit Suggestion"
-          )}
-        </Button>
+          {isLimitReached ? `Come back in ${timeUntilReset}` : "Submit Suggestion"}
+        </ActionButton>
       </form>
     </>
   );

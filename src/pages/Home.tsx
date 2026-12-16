@@ -1,5 +1,5 @@
 import { observer } from "mobx-react-lite";
-import { Button } from "@/components/ui/button";
+import { ActionButton } from "@/components/common/ActionButton";
 import Hero from "@/components/common/Hero";
 import { Link } from "react-router-dom";
 
@@ -20,18 +20,18 @@ export default observer(function Home() {
       <div className="flex-1 flex flex-col items-center justify-center w-full mb-8">
         <Hero />
         <motion.div variants={itemVariants} className="flex flex-col gap-3 w-full max-w-[280px]">
-          <Button asChild size={"sm"} className="cursor-pointer w-full py-6 text-base rounded-2xl">
-            <Link to={"/game"} >
+          <ActionButton asChild>
+            <Link to={"/game"}>
               Play
             </Link>
-          </Button>
-          <GameStats />   
+          </ActionButton>
+          <GameStats />
           <HowToPlay />
-          <Button asChild size={"sm"} variant={"outline"} className="cursor-pointer w-full py-6 text-base rounded-2xl">
+          <ActionButton asChild variant="outline">
             <Link to={"/dictionary"}>
               Dictionary
             </Link>
-          </Button>
+          </ActionButton>
         </motion.div>
       </div>
       <Footer />

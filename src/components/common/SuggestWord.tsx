@@ -7,7 +7,8 @@ import {
   DialogDescription,
 } from "@/components/ui/dialog";
 import { MessageSquarePlus } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ActionButton } from "@/components/common/ActionButton";
+import { IconButton } from "@/components/common/IconButton";
 import { useState } from "react";
 import SuggestWordForm from "./SuggestWordForm";
 
@@ -18,26 +19,15 @@ export default function SuggestWord({ context }: { context?: string }) {
     <Dialog open={open} onOpenChange={setOpen}>
       {context === "header" ? (
         <DialogTrigger asChild>
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon"
-            aria-label="Suggest a word"
-            className="cursor-pointer min-h-11 min-w-11"
-          >
-            <MessageSquarePlus className="size-5 md:size-6" aria-hidden="true" />
-          </Button>
+          <IconButton aria-label="Suggest a word">
+            <MessageSquarePlus aria-hidden="true" />
+          </IconButton>
         </DialogTrigger>
       ) : (
         <DialogTrigger asChild>
-          <Button
-            type="button"
-            size="sm"
-            variant="outline"
-            className="cursor-pointer w-full py-6 text-base rounded-2xl"
-          >
+          <ActionButton variant="outline">
             Suggest a Word
-          </Button>
+          </ActionButton>
         </DialogTrigger>
       )}
 

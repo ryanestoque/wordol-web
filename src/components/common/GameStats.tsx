@@ -1,5 +1,6 @@
 import { ChartNoAxesColumnIncreasing } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ActionButton } from "@/components/common/ActionButton";
+import { IconButton } from "@/components/common/IconButton";
 import {
   Dialog,
   DialogContent,
@@ -44,26 +45,15 @@ export default function GameStats({ context }: { context?: string }) {
     <Dialog>
       {context === "header" ? (
         <DialogTrigger asChild>
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon"
-            aria-label="View statistics"
-            className="cursor-pointer min-h-11 min-w-11"
-          >
-            <ChartNoAxesColumnIncreasing className="size-5 md:size-6" aria-hidden="true" />
-          </Button>
+          <IconButton aria-label="View statistics">
+            <ChartNoAxesColumnIncreasing aria-hidden="true" />
+          </IconButton>
         </DialogTrigger>
       ) : (
         <DialogTrigger asChild>
-          <Button
-            type="button"
-            size="sm"
-            variant="outline"
-            className="cursor-pointer w-full py-6 text-base rounded-2xl"
-          >
+          <ActionButton variant="outline">
             My Stats
-          </Button>
+          </ActionButton>
         </DialogTrigger>
       )}
 
@@ -76,58 +66,39 @@ export default function GameStats({ context }: { context?: string }) {
         </DialogHeader>
 
         <div className="flex flex-row mt-2 justify-evenly items-center flex-wrap gap-4">
-          <div className="flex flex-col items-center gap-1">
-            {isLoading ? (
-              <Skeleton className="h-10 w-12" />
-            ) : (
-              <p className="font-inter-semibold text-4xl">{safeStats.gamesPlayed}</p>
-            )}
-            <p className="font-inter-medium text-sm text-muted-foreground">Games</p>
-          </div>
-          <div className="flex flex-col items-center gap-1">
-            {isLoading ? (
-              <Skeleton className="h-10 w-12" />
-            ) : (
-              <p className="font-inter-semibold text-4xl">{safeStats.wins}</p>
-            )}
-            <p className="font-inter-medium text-sm text-muted-foreground">Win/s</p>
-          </div>
-          <div className="flex flex-col items-center gap-1">
-            {isLoading ? (
-              <Skeleton className="h-10 w-12" />
-            ) : (
-              <p className="font-inter-semibold text-4xl">{losses}</p>
-            )}
-            <p className="font-inter-medium text-sm text-muted-foreground">Loss/es</p>
-          </div>
-          <div className="flex flex-col items-center gap-1">
-            {isLoading ? (
-              <Skeleton className="h-10 w-16" />
-            ) : (
-              <p className="font-inter-semibold text-4xl">{`${winrate}%`}</p>
-            )}
-            <p className="font-inter-medium text-sm text-muted-foreground">Winrate</p>
-          </div>
+          <StatMetric label="Games" value={safeStats.gamesPlayed} isLoading={isLoading} />
+          <StatMetric label="Win/s" value={safeStats.wins} isLoading={isLoading} />
+          <StatMetric label="Loss/es" value={losses} isLoading={isLoading} />
+          <StatMetric label="Winrate" value={`${winrate}%`} isLoading={isLoading} skeletonWidth="w-16" />
           <div className="flex flex-row items-center justify-center w-full mt-4 gap-12">
-            <div className="flex flex-col items-center gap-1">
-              {isLoading ? (
-                <Skeleton className="h-10 w-12" />
-              ) : (
-                <p className="font-inter-semibold text-4xl">{safeStats.currentStreak}</p>
-              )}
-              <p className="font-inter-medium text-sm text-muted-foreground">Current Streak</p>
-            </div>
-            <div className="flex flex-col items-center gap-1">
-              {isLoading ? (
-                <Skeleton className="h-10 w-12" />
-              ) : (
-                <p className="font-inter-semibold text-4xl">{safeStats.maxStreak}</p>
-              )}
-              <p className="font-inter-medium text-sm text-muted-foreground">Max Streak</p>
-            </div>
+            <StatMetric label="Current Streak" value={safeStats.currentStreak} isLoading={isLoading} />
+            <StatMetric label="Max Streak" value={safeStats.maxStreak} isLoading={isLoading} />
           </div>
         </div>
       </DialogContent>
     </Dialog>
+  );
+}
+
+function StatMetric({
+  label,
+  value,
+  isLoading,
+  skeletonWidth = "w-12",
+}: {
+  label: string;
+  value: number | string;
+  isLoading: boolean;
+  skeletonWidth?: string;
+}) {
+  return (
+    <div className="flex flex-col items-center gap-1">
+      {isLoading ? (
+        <Skeleton className={`h-10 ${skeletonWidth}`} />
+      ) : (
+        <p className="font-inter-semibold text-4xl tabular-nums">{value}</p>
+      )}
+      <p className="font-inter-medium text-sm text-muted-foreground">{label}</p>
+    </div>
   );
 }

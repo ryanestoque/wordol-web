@@ -1,28 +1,37 @@
 import useWindowDimensions from "@/hooks/useWindowDimensions";
+import { LetterTile } from "@/components/common/LetterTile";
+import type { LetterStatus } from "@/lib/letterStatus";
 
-export default function Grid({ isGuessed, guess, word } : any) {
+interface GridProps {
+  isGuessed: boolean;
+  guess: string;
+  word: string;
+}
+
+export default function Grid({ isGuessed, guess, word }: GridProps) {
   const { width } = useWindowDimensions();
   const cellSize = Math.min(Math.round(width / 6.8), 72);
 
-  return(
+  return (
     <div className="flex gap-1">
       {new Array(5).fill(0).map((_, i) => {
-        const cellStyle = !isGuessed 
-          ? "bg-transparent text-foreground" 
-          : guess[i] === word[i] 
-          ? "bg-blue-600 text-white" 
-          : word.includes(guess[i]) 
-          ? "bg-yellow-500 text-white"
-          : "bg-red-600 text-white"
-        return(
-          <div 
+        const status: LetterStatus = !isGuessed
+          ? "idle"
+          : guess[i] === word[i]
+            ? "correct"
+            : word.includes(guess[i])
+              ? "present"
+              : "absent";
+
+        return (
+          <LetterTile
             key={i}
+            letter={guess[i]}
+            status={status}
             style={{ width: cellSize, height: cellSize }}
-            className={`border-2 ${cellStyle} border-neutral-300 dark:border-neutral-700 font-martires-black uppercase flex items-center justify-center text-4xl`}>
-            {guess[i]}
-          </div>
-        )
+          />
+        );
       })}
     </div>
-  )
+  );
 }
