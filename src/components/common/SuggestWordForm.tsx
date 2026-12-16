@@ -10,7 +10,8 @@ import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useState, useEffect } from "react";
 import { collection, addDoc, query, where, getDocs, serverTimestamp } from "firebase/firestore";
-import { db, auth } from "@/lib/firebase";
+import { auth } from "@/lib/firebase";
+import { db } from "@/lib/firestore";
 import { toast } from "sonner";
 import words from "../../../words.json";
 

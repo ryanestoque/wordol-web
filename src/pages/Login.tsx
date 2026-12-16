@@ -4,9 +4,8 @@ import Footer from "@/components/common/Footer";
 import HowToPlay from "@/components/common/HowToPlay";
 import { ActionButton } from "@/components/common/ActionButton";
 import { useNavigate } from "react-router-dom";
-import { auth, googleProvider, db } from "@/lib/firebase";
+import { auth, googleProvider } from "@/lib/firebase";
 import { signInWithPopup } from "firebase/auth";
-import { doc, getDoc, setDoc } from "firebase/firestore";
 import { toast } from "sonner";
 import { useState } from "react";
 
@@ -40,15 +39,21 @@ function GoogleMark() {
 export default function Login() {
   const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
   async function handleGoogleSignIn() {
     if (loading) return;
     setLoading(true);
+    setErrorMessage(null);
     try {
       const userCredential = await signInWithPopup(auth, googleProvider);
       const user = userCredential.user;
 
       try {
+        const [{ doc, getDoc, setDoc }, { db }] = await Promise.all([
+          import("firebase/firestore"),
+          import("@/lib/firestore"),
+        ]);
         const userDocRef = doc(db, "users", user.uid);
         const userDoc = await getDoc(userDocRef);
 
@@ -79,13 +84,18 @@ export default function Login() {
       if (code === "auth/popup-closed-by-user") {
         toast.info("Sign-in cancelled.");
       } else if (code === "auth/popup-blocked") {
-        toast.error(
-          "Pop-up was blocked by your browser. Please allow pop-ups for this site and try again."
-        );
+        const msg =
+          "Pop-up was blocked by your browser. Please allow pop-ups for this site and try again.";
+        setErrorMessage(msg);
+        toast.error(msg);
       } else if (code === "auth/network-request-failed") {
-        toast.error("Network error. Please check your connection and try again.");
+        const msg = "Network error. Please check your connection and try again.";
+        setErrorMessage(msg);
+        toast.error(msg);
       } else {
-        toast.error("Google sign-in failed. Please try again.");
+        const msg = "Google sign-in failed. Please try again.";
+        setErrorMessage(msg);
+        toast.error(msg);
       }
     } finally {
       setLoading(false);
@@ -93,7 +103,7 @@ export default function Login() {
   }
 
   return (
-    <PageLayout>
+    <PageLayout footer={<Footer />}>
       <div className="flex-1 flex flex-col items-center justify-center w-full mb-8">
         <Hero />
 
@@ -104,16 +114,24 @@ export default function Login() {
             onClick={handleGoogleSignIn}
             className="gap-3 font-inter-semibold shadow-xs"
           >
-            <span className="size-6 rounded-full bg-white flex items-center justify-center shrink-0">
+            <span className="size-6 rounded-full bg-primary-foreground dark:bg-transparent flex items-center justify-center shrink-0">
               <GoogleMark />
             </span>
             <span>Sign in with Google</span>
           </ActionButton>
 
           <HowToPlay context="secondary" />
+
+          {errorMessage && (
+            <p
+              role="alert"
+              className="text-sm text-destructive text-center font-inter-medium text-pretty"
+            >
+              {errorMessage}
+            </p>
+          )}
         </div>
       </div>
-      <Footer />
     </PageLayout>
   );
 }

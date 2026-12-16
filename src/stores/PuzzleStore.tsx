@@ -1,6 +1,7 @@
 import words from '../../words.json'
 import { toast } from "sonner"
-import { db, auth } from "@/lib/firebase";
+import { auth } from "@/lib/firebase";
+import { db } from "@/lib/firestore";
 import { doc, setDoc, updateDoc, getDoc } from "firebase/firestore";
 import { runInAction } from "mobx";
 

@@ -26,7 +26,9 @@ export function LetterTile({
       style={style}
       className={cn(
         "font-martires-black uppercase flex items-center justify-center",
-        size === "sm" ? "size-12 border text-3xl" : "border-2 text-4xl",
+        size === "sm"
+          ? "size-10 sm:size-12 aspect-square shrink-0 border text-2xl sm:text-3xl"
+          : "border-2 text-4xl",
         LETTER_STATUS_CLASSES[status],
         className
       )}

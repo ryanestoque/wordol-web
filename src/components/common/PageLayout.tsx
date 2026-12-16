@@ -7,10 +7,11 @@ interface PageLayoutProps {
   children: ReactNode;
   headerLeft?: ReactNode;
   headerRight?: ReactNode;
+  footer?: ReactNode;
   noScroll?: boolean;
 }
 
-export default function PageLayout({ children, headerLeft, headerRight, noScroll }: PageLayoutProps) {
+export default function PageLayout({ children, headerLeft, headerRight, footer, noScroll }: PageLayoutProps) {
   const containerVariants: Variants = {
     initial: { opacity: 0 },
     animate: { 
@@ -46,6 +47,7 @@ export default function PageLayout({ children, headerLeft, headerRight, noScroll
       <main id="main-content" tabIndex={-1} className="flex-1 flex flex-col items-center w-full min-h-0 outline-none">
         {children}
       </main>
+      {footer}
     </motion.div>
   );
 }

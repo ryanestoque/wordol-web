@@ -34,12 +34,12 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
           </ActionButton>
         </DialogTrigger>
       )}
-      <DialogContent className="sm:max-w-md max-h-[90vh] overflow-y-auto">
+      <DialogContent className="sm:max-w-md max-h-[90dvh] overflow-y-auto">
         <DialogHeader>
-          <DialogTitle className="text-4xl font-martires-black uppercase tracking-wider text-left">
+          <DialogTitle className="text-4xl font-martires-black uppercase tracking-wider text-left pr-8">
             HOW TO PLAY?
           </DialogTitle>
-          <DialogDescription className="text-2xl font-martires-regular uppercase text-left text-foreground">
+          <DialogDescription className="text-2xl font-martires-semibold uppercase text-left text-foreground">
             Guess the Bisaya word in 6 tries.
           </DialogDescription>
         </DialogHeader>
@@ -54,12 +54,18 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
 
           {/* Example 1 */}
           <div className="flex flex-col gap-2">
-            <div className="flex gap-1.5">
-              <LetterTile size="sm" letter="b" />
-              <LetterTile size="sm" letter="u" status="correct" />
-              <LetterTile size="sm" letter="k" />
-              <LetterTile size="sm" letter="o" />
-              <LetterTile size="sm" letter="g" />
+            <div
+              role="img"
+              aria-label="Example word B U K O G: U is in the word and in the correct spot"
+              className="flex gap-1.5"
+            >
+              <div className="contents" aria-hidden="true">
+                <LetterTile size="sm" letter="b" />
+                <LetterTile size="sm" letter="u" status="correct" />
+                <LetterTile size="sm" letter="k" />
+                <LetterTile size="sm" letter="o" />
+                <LetterTile size="sm" letter="g" />
+              </div>
             </div>
             <p>
               <strong>U</strong> is in the word and in the correct spot.
@@ -68,12 +74,18 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
 
           {/* Example 2 */}
           <div className="flex flex-col gap-2">
-            <div className="flex gap-1.5">
-              <LetterTile size="sm" letter="k" />
-              <LetterTile size="sm" letter="a" />
-              <LetterTile size="sm" letter="l" status="present" />
-              <LetterTile size="sm" letter="a" />
-              <LetterTile size="sm" letter="g" />
+            <div
+              role="img"
+              aria-label="Example word K A L A G: L is in the word but in the wrong spot"
+              className="flex gap-1.5"
+            >
+              <div className="contents" aria-hidden="true">
+                <LetterTile size="sm" letter="k" />
+                <LetterTile size="sm" letter="a" />
+                <LetterTile size="sm" letter="l" status="present" />
+                <LetterTile size="sm" letter="a" />
+                <LetterTile size="sm" letter="g" />
+              </div>
             </div>
             <p>
               <strong>L</strong> is in the word but in the wrong spot.
@@ -82,12 +94,18 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
 
           {/* Example 3 */}
           <div className="flex flex-col gap-2">
-            <div className="flex gap-1.5">
-              <LetterTile size="sm" letter="a" />
-              <LetterTile size="sm" letter="d" />
-              <LetterTile size="sm" letter="u" />
-              <LetterTile size="sm" letter="n" status="absent" />
-              <LetterTile size="sm" letter="a" />
+            <div
+              role="img"
+              aria-label="Example word A D U N A: N is not in the word in any spot"
+              className="flex gap-1.5"
+            >
+              <div className="contents" aria-hidden="true">
+                <LetterTile size="sm" letter="a" />
+                <LetterTile size="sm" letter="d" />
+                <LetterTile size="sm" letter="u" />
+                <LetterTile size="sm" letter="n" status="absent" />
+                <LetterTile size="sm" letter="a" />
+              </div>
             </div>
             <p>
               <strong>N</strong> is not in the word in any spot.

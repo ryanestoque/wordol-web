@@ -31,7 +31,7 @@ export default function SuggestWord({ context }: { context?: string }) {
         </DialogTrigger>
       )}
 
-      <DialogContent className="sm:max-w-md max-h-[90vh] overflow-y-auto">
+      <DialogContent className="sm:max-w-md max-h-[90dvh] overflow-y-auto">
         <DialogHeader>
           <DialogTitle className="text-3xl font-martires-black uppercase tracking-wide text-left">
             SUGGEST A WORD

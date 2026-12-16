@@ -9,10 +9,12 @@ export default function Hero() {
   return(
     <motion.div variants={itemVariants} className="flex flex-col justify-center items-center text-center">
       <img
-        src="/images/wordol_logo.png"
+        src="/images/wordol_logo.svg"
         alt=""
         width={80}
         height={80}
+        fetchPriority="high"
+        decoding="sync"
         className="h-20 w-20 mb-4"
       />
       <h1 className="text-5xl md:text-6xl font-martires-black tracking-tight mb-3">

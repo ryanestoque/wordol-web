@@ -4,149 +4,66 @@
 @custom-variant dark (&:is(.dark *));
 
 @font-face {
-  font-family: "Inter-Black";
-  src: url('/fonts/inter_black.ttf');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter-Bold";
-  src: url('/fonts/inter_bold.ttf');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter-Extrabold";
-  src: url('/fonts/inter_extrabold.ttf');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter-Extralight";
-  src: url('/fonts/inter_extralight.ttf');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter-Light";
-  src: url('/fonts/inter_light.ttf');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter-Medium";
-  src: url('/fonts/inter_medium.ttf');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter-Regular";
-  src: url('/fonts/inter_regular.ttf');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter-Semibold";
-  src: url('/fonts/inter_semibold.ttf');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter-Thin";
-  src: url('/fonts/inter_thin.ttf');
-  font-display: swap;
-}
-
-@font-face {
   font-family: "Martires-Black";
-  src: url('/fonts/martires_black.otf');
+  src: url('/fonts/martires_black.woff2') format('woff2');
   font-display: swap;
 }
 
 @font-face {
   font-family: "Martires-Bold";
-  src: url('/fonts/martires_bold.otf')
-}
-
-@font-face {
-  font-family: "Martires-Demibold";
-  src: url('/fonts/martires_demibold.otf')
-}
-
-@font-face {
-  font-family: "Martires-Extrabold";
-  src: url('/fonts/martires_extrabold.otf')
-}
-
-@font-face {
-  font-family: "Martires-Extralight";
-  src: url('/fonts/martires_extralight.otf')
-}
-
-@font-face {
-  font-family: "Martires-Heavy";
-  src: url('/fonts/martires_heavy.otf')
-}
-
-@font-face {
-  font-family: "Martires-Light";
-  src: url('/fonts/martires_light.otf')
-}
-
-@font-face {
-  font-family: "Martires-Medium";
-  src: url('/fonts/martires_medium.otf')
-}
-
-@font-face {
-  font-family: "Martires-Regular";
-  src: url('/fonts/martires_regular.otf')
+  src: url('/fonts/martires_bold.woff2') format('woff2');
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Martires-Semibold";
-  src: url('/fonts/martires_semibold.otf')
-}
-
-@font-face {
-  font-family: "Martires-Thin";
-  src: url('/fonts/martires_thin.otf')
-}
-
-@font-face {
-  font-family: "Martires-Ultrabold";
-  src: url('/fonts/martires_ultrabold.otf')
-}
-
-@font-face {
-  font-family: "Martires-Ultralight";
-  src: url('/fonts/martires_ultralight.otf')
+  src: url('/fonts/martires_semibold.woff2') format('woff2');
+  font-display: swap;
 }
 
 @theme {
-  --font-inter-thin: "Inter-Thin", sans-serif; 
-  --font-inter-extralight: "Inter-Extralight", sans-serif; 
-  --font-inter-light: "Inter-Light", sans-serif; 
-  --font-inter-regular: "Inter-Regular", sans-serif; 
-  --font-inter-medium: "Inter-Medium", sans-serif; 
-  --font-inter-semibold: "Inter-Semibold", sans-serif; 
-  --font-inter-bold: "Inter-Bold", sans-serif; 
-  --font-inter-extrabold: "Inter-Extrabold", sans-serif; 
-  --font-inter-black: "Inter-Black", sans-serif; 
+  --font-sans: "Inter Variable", sans-serif;
 
   --font-martires-black: "Martires-Black", sans-serif;
   --font-martires-bold: "Martires-Bold", sans-serif;
-  --font-martires-demibold: "Martires-Demibold", sans-serif;
-  --font-martires-extrabold: "Martires-Extrabold", sans-serif;
-  --font-martires-extralight: "Martires-Extralight", sans-serif;
-  --font-martires-heavy: "Martires-Heavy", sans-serif;
-  --font-martires-light: "Martires-Light", sans-serif;
-  --font-martires-medium: "Martires-Medium", sans-serif;
-  --font-martires-regular: "Martires-Regular", sans-serif;
   --font-martires-semibold: "Martires-Semibold", sans-serif;
-  --font-martires-thin: "Martires-Thin", sans-serif;
-  --font-martires-ultrabold: "Martires-Ultrabold", sans-serif;
-  --font-martires-ultralight: "Martires-Ultralight", sans-serif;
+}
+
+@utility font-inter-thin {
+  font-family: "Inter Variable", sans-serif;
+  font-weight: 100;
+}
+@utility font-inter-extralight {
+  font-family: "Inter Variable", sans-serif;
+  font-weight: 200;
+}
+@utility font-inter-light {
+  font-family: "Inter Variable", sans-serif;
+  font-weight: 300;
+}
+@utility font-inter-regular {
+  font-family: "Inter Variable", sans-serif;
+  font-weight: 400;
+}
+@utility font-inter-medium {
+  font-family: "Inter Variable", sans-serif;
+  font-weight: 500;
+}
+@utility font-inter-semibold {
+  font-family: "Inter Variable", sans-serif;
+  font-weight: 600;
+}
+@utility font-inter-bold {
+  font-family: "Inter Variable", sans-serif;
+  font-weight: 700;
+}
+@utility font-inter-extrabold {
+  font-family: "Inter Variable", sans-serif;
+  font-weight: 800;
+}
+@utility font-inter-black {
+  font-family: "Inter Variable", sans-serif;
+  font-weight: 900;
 }
 
 @theme inline {
@@ -187,6 +104,7 @@
   --color-sidebar-ring: var(--sidebar-ring);
   --color-tile-correct: var(--tile-correct);
   --color-tile-present: var(--tile-present);
+  --color-tile-present-foreground: var(--tile-present-foreground);
   --color-tile-absent: var(--tile-absent);
   --color-tile-border: var(--tile-border);
 }
@@ -210,7 +128,7 @@
   --destructive: oklch(0.577 0.245 27.325);
   --border: oklch(0.145 0 0);
   --input: oklch(0.145 0 0);
-  --ring: oklch(0.708 0 0);
+  --ring: oklch(0.205 0 0);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -226,6 +144,7 @@
   --sidebar-ring: oklch(0.708 0 0);
   --tile-correct: #2563eb;
   --tile-present: #eab308;
+  --tile-present-foreground: oklch(0.145 0 0);
   --tile-absent: #dc2626;
   --tile-border: #d4d4d4;
 }
@@ -248,7 +167,7 @@
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(0.985 0 0);
   --input: oklch(0.985 0 0);
-  --ring: oklch(0.556 0 0);
+  --ring: oklch(0.922 0 0);
   --chart-1: oklch(0.488 0.243 264.376);
   --chart-2: oklch(0.696 0.17 162.48);
   --chart-3: oklch(0.769 0.188 70.08);
@@ -264,6 +183,7 @@
   --sidebar-ring: oklch(0.556 0 0);
   --tile-correct: #2563eb;
   --tile-present: #eab308;
+  --tile-present-foreground: oklch(0.145 0 0);
   --tile-absent: #dc2626;
   --tile-border: #404040;
 }
@@ -273,12 +193,12 @@
     @apply border-border outline-ring/50;
   }
   html, body {
-    height: 100dvh;
+    min-height: 100dvh;
     overscroll-behavior: none;
   }
   body {
     @apply bg-background text-foreground;
-    font-family: "Inter-Regular";
+    font-family: "Inter Variable", sans-serif;
   }
 }
 

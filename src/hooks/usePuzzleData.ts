@@ -1,6 +1,6 @@
 import useSWR from "swr";
 import { doc, getDoc } from "firebase/firestore";
-import { db } from "@/lib/firebase";
+import { db } from "@/lib/firestore";
 import { useAuth } from "@/hooks/useAuth";
 import words from "../../words.json";
 

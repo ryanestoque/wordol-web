@@ -44,16 +44,22 @@ typography:
     lineHeight: 1
     letterSpacing: "0em"
   body:
-    fontFamily: "\"Inter-Regular\", sans-serif"
+    fontFamily: "\"Inter Variable\", sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.5
     letterSpacing: "0em"
   label:
-    fontFamily: "\"Inter-Medium\", sans-serif"
+    fontFamily: "\"Inter Variable\", sans-serif"
     fontSize: "0.875rem"
     fontWeight: 500
     lineHeight: 1.4
+    letterSpacing: "0em"
+  key:
+    fontFamily: "\"Martires-Bold\", sans-serif"
+    fontSize: "1.5rem"
+    fontWeight: 700
+    lineHeight: 1
     letterSpacing: "0em"
 rounded:
   none: "0px"
@@ -104,7 +110,7 @@ components:
     textColor: "{colors.paper-white}"
   puzzle-tile-present:
     backgroundColor: "{colors.sun-gold}"
-    textColor: "{colors.paper-white}"
+    textColor: "{colors.ink-black}"
   puzzle-tile-absent:
     backgroundColor: "{colors.crimson-red}"
     textColor: "{colors.paper-white}"
@@ -176,9 +182,9 @@ Wordol reserves chromatic saturation exclusively for game state and destructive 
 
 ## Typography
 
-**Display Font:** Martires (`Martires-Black`, `Martires-Bold`, `Martires-Semibold`, `Martires-Regular`, fallback `sans-serif`). A tall, chiseled, uppercase-leaning display face that gives Wordol its unmistakable local broadsheet voice on the brand wordmark, hero tagline, puzzle tiles, keyboard keys, dictionary headers, and modal titles.
+**Display Font:** Martires (`Martires-Black`, `Martires-Bold`, `Martires-Semibold`, fallback `sans-serif`). A tall, chiseled, uppercase-leaning display face that gives Wordol its unmistakable local broadsheet voice on the brand wordmark, hero tagline, puzzle tiles, keyboard keys, dictionary headers, and modal titles.
 
-**Body & UI Font:** Inter (`Inter-Regular`, `Inter-Medium`, `Inter-Semibold`, `Inter-Bold`, fallback `sans-serif`). Neutral, highly legible UI typography used for buttons, navigation, dictionary search, word definitions, statistics labels, and footer credits.
+**Body & UI Font:** Inter Variable (`"Inter Variable"`, fallback `sans-serif`, weights `100`–`900`). Neutral, highly legible UI typography used for buttons, navigation, dictionary search, word definitions, statistics labels, and footer credits.
 
 ### Hierarchy
 - **Display** (`Martires-Black`, 900, `48px` mobile / `60px` desktop, `1.05` line-height, `-0.025em` tracking): Reserved for the `Wordol` hero `<h1>`.
@@ -242,7 +248,7 @@ Quiet header utility control for `Theme Toggle`, `Settings`, `How to Play`, `Sta
 ### Puzzle Tile (`LetterTile` / `Grid`)
 The signature 5-column letterpress cell carrying Wordol's Heritage Tricolor feedback. Shared across `Grid` (`size="lg"`) and `HowToPlay` examples (`size="sm"`) via `src/components/common/LetterTile.tsx`, backed by semantic CSS variables (`--tile-correct`, `--tile-present`, `--tile-absent`, `--tile-border`).
 - **Shape & Padding:** Strict square (`0px` radius, responsive up to `72×72px` in `Grid` or `48×48px` in `HowToPlay`), `2px` border (`1px` in `sm`), centered `36px` uppercase `Martires-Black` glyph.
-- **Color Roles:** Unguessed (`transparent` fill, `Grid Hairline` border, `Ink Black` text); Correct (`Flag Blue` fill, `Paper White` text); Present (`Sun Gold` fill, `Paper White` text); Absent (`Crimson Red` fill, `Paper White` text).
+- **Color Roles:** Unguessed (`transparent` fill, `Grid Hairline` border, `Ink Black` text); Correct (`Flag Blue` fill, `Paper White` text); Present (`Sun Gold` fill, `Ink Black` text); Absent (`Crimson Red` fill, `Paper White` text).
 
 ### On-Screen Keyboard Key (`Keyboard`)
 Tactile 3-row QWERTY key synchronized with cumulative letter state.

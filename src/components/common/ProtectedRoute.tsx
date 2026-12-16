@@ -2,7 +2,7 @@ import { Navigate } from "react-router-dom";
 import { useAuth } from "@/hooks/useAuth";
 import { Spinner } from "@/components/ui/spinner";
 
-function AuthLoadingScreen() {
+export function AuthLoadingScreen() {
   return (
     <div
       role="status"
@@ -10,7 +10,7 @@ function AuthLoadingScreen() {
       className="min-h-dvh flex flex-col items-center justify-center gap-3 p-4"
     >
       <img
-        src="/images/wordol_logo.png"
+        src="/images/wordol_logo.svg"
         alt=""
         width={48}
         height={48}

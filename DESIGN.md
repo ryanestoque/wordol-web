@@ -44,16 +44,22 @@ typography:
     lineHeight: 1
     letterSpacing: "0em"
   body:
-    fontFamily: "\"Inter-Regular\", sans-serif"
+    fontFamily: "\"Inter Variable\", sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.5
     letterSpacing: "0em"
   label:
-    fontFamily: "\"Inter-Medium\", sans-serif"
+    fontFamily: "\"Inter Variable\", sans-serif"
     fontSize: "0.875rem"
     fontWeight: 500
     lineHeight: 1.4
+    letterSpacing: "0em"
+  key:
+    fontFamily: "\"Martires-Bold\", sans-serif"
+    fontSize: "1.5rem"
+    fontWeight: 700
+    lineHeight: 1
     letterSpacing: "0em"
 rounded:
   none: "0px"
@@ -104,7 +110,7 @@ components:
     textColor: "{colors.paper-white}"
   puzzle-tile-present:
     backgroundColor: "{colors.sun-gold}"
-    textColor: "{colors.paper-white}"
+    textColor: "{colors.ink-black}"
   puzzle-tile-absent:
     backgroundColor: "{colors.crimson-red}"
     textColor: "{colors.paper-white}"
@@ -134,7 +140,7 @@ components:
 <!-- impeccable:design-map -->
 Name: Wordol
 Colors: primary: flag-blue #2563eb; secondary: sun-gold #eab308; tertiary: crimson-red #dc2626; neutral: ink-black oklch(0.145 0 0); primary: charcoal-ink oklch(0.205 0 0) (+11 more in the sidecar)
-Fonts: Martires-Black (display, headline, tile); Martires-Semibold (subhead); Inter-Regular (body); Inter-Medium (label)
+Fonts: Martires-Black (display, headline, tile); Martires-Bold (key); Martires-Semibold (subhead); Inter Variable (body, label)
 Type sizes: display 3.75rem, headline 1.875rem, subhead 1.875rem, tile 2.25rem, body 1rem, label 0.875rem
 Spacing: tile-gap 4px, key-gap 2px, xs 8px, sm 12px, md 16px, lg 24px, xl 32px
 Radius: none 0px, xs 2px, sm 6px, md 8px, lg 10px, xl 12px, 2xl 16px, modal 24px, full 9999px

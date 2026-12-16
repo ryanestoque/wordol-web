@@ -9,14 +9,14 @@ import PageLayout from "@/components/common/PageLayout";
 import { motion, type Variants } from "framer-motion";
 import Footer from "@/components/common/Footer";
 
-export default observer(function Home() {
+const Home = observer(function Home() {
   const itemVariants: Variants = {
     initial: { opacity: 0, y: 20 },
     animate: { opacity: 1, y: 0, transition: { duration: 0.5, type: "spring", stiffness: 100 } }
   };
 
   return(
-    <PageLayout>
+    <PageLayout footer={<Footer />}>
       <div className="flex-1 flex flex-col items-center justify-center w-full mb-8">
         <Hero />
         <motion.div variants={itemVariants} className="flex flex-col gap-3 w-full max-w-[280px]">
@@ -34,7 +34,8 @@ export default observer(function Home() {
           </ActionButton>
         </motion.div>
       </div>
-      <Footer />
     </PageLayout>
   );
-})
+});
+
+export default Home;
