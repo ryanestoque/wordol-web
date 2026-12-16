@@ -29,15 +29,15 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
         </DialogTrigger>
       ) : (
         <DialogTrigger asChild>
-          <ActionButton variant="outline">
-            How to Play?
+          <ActionButton variant="outline" className="px-3">
+            How to Play
           </ActionButton>
         </DialogTrigger>
       )}
       <DialogContent className="sm:max-w-md max-h-[90dvh] overflow-y-auto">
         <DialogHeader>
           <DialogTitle className="text-4xl font-martires-black uppercase tracking-wider text-left pr-8">
-            HOW TO PLAY?
+            HOW TO PLAY
           </DialogTitle>
           <DialogDescription className="text-2xl font-martires-semibold uppercase text-left text-foreground">
             Guess the Bisaya word in 6 tries.
@@ -56,7 +56,7 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
           <div className="flex flex-col gap-2">
             <div
               role="img"
-              aria-label="Example word B U K O G: U is in the word and in the correct spot"
+              aria-label="Example word B U K O G: U is highlighted blue, meaning it is in the word and in the correct spot"
               className="flex gap-1.5"
             >
               <div className="contents" aria-hidden="true">
@@ -68,7 +68,7 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
               </div>
             </div>
             <p>
-              <strong>U</strong> is in the word and in the correct spot.
+              <strong>U</strong> (Blue) is in the word and in the correct spot.
             </p>
           </div>
 
@@ -76,7 +76,7 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
           <div className="flex flex-col gap-2">
             <div
               role="img"
-              aria-label="Example word K A L A G: L is in the word but in the wrong spot"
+              aria-label="Example word K A L A G: L is highlighted gold, meaning it is in the word but in the wrong spot"
               className="flex gap-1.5"
             >
               <div className="contents" aria-hidden="true">
@@ -88,7 +88,7 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
               </div>
             </div>
             <p>
-              <strong>L</strong> is in the word but in the wrong spot.
+              <strong>L</strong> (Gold) is in the word, but in the wrong spot.
             </p>
           </div>
 
@@ -96,7 +96,7 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
           <div className="flex flex-col gap-2">
             <div
               role="img"
-              aria-label="Example word A D U N A: N is not in the word in any spot"
+              aria-label="Example word A D U N A: N is highlighted red, meaning it is not in the word in any spot"
               className="flex gap-1.5"
             >
               <div className="contents" aria-hidden="true">
@@ -108,14 +108,14 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
               </div>
             </div>
             <p>
-              <strong>N</strong> is not in the word in any spot.
+              <strong>N</strong> (Red) is not in the word in any spot.
             </p>
           </div>
 
           <Separator />
 
           <p>
-            A new Bisaya word is released daily at midnight. You can only play the game once a day. Kayahon ba nimo, dol?
+            A new Bisaya word is released daily at midnight (local time). You can only play the game once a day. Kayahon ba nimo, dol?
           </p>
         </div>
       </DialogContent>

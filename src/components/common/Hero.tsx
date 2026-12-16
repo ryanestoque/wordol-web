@@ -24,5 +24,5 @@ export default function Hero() {
         You have 6 tries to guess a <span className="whitespace-nowrap">5-letter</span> Bisaya word.
       </p>
     </motion.div>
-  )
+  );
 }

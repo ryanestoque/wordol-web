@@ -27,6 +27,7 @@ export function ActionButton({
 }: ActionButtonProps) {
   const baseClassName = cn(
     "min-h-12 h-auto w-full rounded-2xl px-6 py-2.5 text-base whitespace-normal text-center cursor-pointer",
+    variant === "outline" && "hover:border-foreground/60",
     className
   );
 

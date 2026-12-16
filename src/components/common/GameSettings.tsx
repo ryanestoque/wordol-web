@@ -8,35 +8,40 @@ const AuthenticatedGameSettings = lazy(
   () => import("@/components/common/AuthenticatedGameSettings")
 );
 
-export default function GameSettings() {
+export default function GameSettings({ showThemeToggle = false }: { showThemeToggle?: boolean }) {
   const { user } = useAuth();
   const { resolvedTheme, setTheme } = useTheme();
   const darkMode = resolvedTheme === "dark";
 
+  const themeToggleButton = (
+    <IconButton
+      aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
+      onClick={() => setTheme(darkMode ? "light" : "dark")}
+    >
+      {darkMode ? (
+        <Sun aria-hidden="true" />
+      ) : (
+        <Moon aria-hidden="true" />
+      )}
+    </IconButton>
+  );
+
   if (!user) {
-    return (
-      <IconButton
-        aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
-        onClick={() => setTheme(darkMode ? "light" : "dark")}
-      >
-        {darkMode ? (
-          <Sun aria-hidden="true" />
-        ) : (
-          <Moon aria-hidden="true" />
-        )}
-      </IconButton>
-    );
+    return themeToggleButton;
   }
 
   return (
-    <Suspense
-      fallback={
-        <IconButton aria-label="Open settings" disabled>
-          <Settings aria-hidden="true" />
-        </IconButton>
-      }
-    >
-      <AuthenticatedGameSettings user={user} />
-    </Suspense>
+    <div className="flex items-center gap-0 md:gap-1">
+      {showThemeToggle && themeToggleButton}
+      <Suspense
+        fallback={
+          <IconButton aria-label="Open settings" disabled>
+            <Settings aria-hidden="true" />
+          </IconButton>
+        }
+      >
+        <AuthenticatedGameSettings user={user} />
+      </Suspense>
+    </div>
   );
 }

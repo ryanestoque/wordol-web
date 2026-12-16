@@ -15,12 +15,12 @@ export default function Footer() {
   const formattedDate = DATE_FORMATTER.format(new Date());
 
   return (
-    <motion.footer 
-      className="text-center mt-auto mb-8" 
+    <motion.footer
+      className="text-center mt-auto mb-8"
       variants={footerVariants}
     >
-      <p className="font-inter-bold">{formattedDate}</p>
-      <p className="text-sm">Created by Ryan Estoque</p>
+      <p className="font-inter-bold tabular-nums">{formattedDate}</p>
+      <p className="text-sm text-muted-foreground">Created by Ryan Estoque</p>
     </motion.footer>
   );
 }

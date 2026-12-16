@@ -81,7 +81,7 @@ export default function AuthenticatedGameSettings({
                   alt={user.displayName ?? "User"}
                 />
                 <AvatarFallback className="bg-primary text-primary-foreground font-inter-bold text-xl">
-                  {user.displayName?.[0] ?? "?"}
+                  {(user.displayName?.[0] ?? user.email?.[0] ?? "U").toUpperCase()}
                 </AvatarFallback>
               </Avatar>
               <div className="flex flex-col min-w-0">
