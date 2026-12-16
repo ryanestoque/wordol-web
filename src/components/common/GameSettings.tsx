@@ -1,4 +1,4 @@
-import { Settings, LogOut, Trash2, Moon } from "lucide-react";
+import { Settings, LogOut, Moon, Sun } from "lucide-react";
 import { Button } from "../ui/button";
 import {
   Dialog,
@@ -53,8 +53,9 @@ export default function GameSettings() {
       await signOut(auth);
       toast.success("Logged out successfully!");
       navigate("/login");
-    } catch (err: any) {
-      toast.error(err.message || "Failed to log out");
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : "Failed to log out";
+      toast.error(message);
     }
   }
 
@@ -70,17 +71,44 @@ export default function GameSettings() {
         },
       });
       toast.success("Statistics cleared!");
-    } catch (err: any) {
-      toast.error(err.message || "Failed to clear statistics");
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : "Failed to clear statistics";
+      toast.error(message);
     }
+  }
+
+  if (!user) {
+    return (
+      <Button
+        type="button"
+        variant="ghost"
+        size="icon"
+        aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
+        aria-pressed={darkMode}
+        onClick={() => setDarkMode((prev) => !prev)}
+        className="cursor-pointer min-h-11 min-w-11"
+      >
+        {darkMode ? (
+          <Sun className="size-5 md:size-6" aria-hidden="true" />
+        ) : (
+          <Moon className="size-5 md:size-6" aria-hidden="true" />
+        )}
+      </Button>
+    );
   }
 
   return (
     <>
       <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <Button variant="ghost" className="cursor-pointer">
-          <Settings className="scale-150 md:scale-180" />
+        <Button
+          type="button"
+          variant="ghost"
+          size="icon"
+          aria-label="Open settings"
+          className="cursor-pointer min-h-11 min-w-11"
+        >
+          <Settings className="size-5 md:size-6" aria-hidden="true" />
         </Button>
       </DialogTrigger>
 
@@ -122,8 +150,10 @@ export default function GameSettings() {
           {/* Dark Mode row */}
           <div className="flex items-center justify-between py-3 px-1">
             <div className="flex items-center gap-3">
-              <Moon className="w-4 h-4 text-muted-foreground" />
-              <span className="font-inter-medium text-sm">Dark Mode</span>
+              <Moon className="w-4 h-4 text-muted-foreground" aria-hidden="true" />
+              <label htmlFor="dark-mode" className="font-inter-medium text-sm cursor-pointer">
+                Dark Mode
+              </label>
             </div>
             <Switch
               id="dark-mode"

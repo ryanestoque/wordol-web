@@ -15,9 +15,9 @@ export default function PageLayout({ children, headerLeft, headerRight, noScroll
     initial: { opacity: 0 },
     animate: { 
       opacity: 1,
-      transition: { staggerChildren: 0.1, delayChildren: 0.1 }
+      transition: { duration: 0.2, ease: "easeOut" }
     },
-    exit: { opacity: 0, transition: { duration: 0.2 } }
+    exit: { opacity: 0, transition: { duration: 0.15 } }
   };
 
   return (
@@ -28,6 +28,12 @@ export default function PageLayout({ children, headerLeft, headerRight, noScroll
       animate="animate"
       exit="exit"
     >
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-xl focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:font-inter-medium focus:text-foreground focus:ring-2 focus:ring-ring"
+      >
+        Skip to main content
+      </a>
       <motion.header className="flex justify-between items-center gap-4 w-full" variants={{ initial: { opacity: 0, y: -20 }, animate: { opacity: 1, y: 0 } }}>
         <div className="flex items-center min-w-0">
           {headerLeft}
@@ -37,7 +43,7 @@ export default function PageLayout({ children, headerLeft, headerRight, noScroll
           <GameSettings />
         </div>
       </motion.header>
-      <main className="flex-1 flex flex-col items-center w-full min-h-0">
+      <main id="main-content" tabIndex={-1} className="flex-1 flex flex-col items-center w-full min-h-0 outline-none">
         {children}
       </main>
     </motion.div>

@@ -5,57 +5,62 @@
 
 @font-face {
   font-family: "Inter-Black";
-  src: url('/fonts/inter_black.ttf')
+  src: url('/fonts/inter_black.ttf');
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Inter-Bold";
-  src: url('/fonts/inter_bold.ttf')
+  src: url('/fonts/inter_bold.ttf');
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Inter-Extrabold";
-  src: url('/fonts/inter_extrabold.ttf')
+  src: url('/fonts/inter_extrabold.ttf');
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Inter-Extralight";
-  src: url('/fonts/inter_extralight.ttf')
+  src: url('/fonts/inter_extralight.ttf');
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Inter-Light";
-  src: url('/fonts/inter_light.ttf')
+  src: url('/fonts/inter_light.ttf');
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Inter-Medium";
-  src: url('/fonts/inter_medium.ttf')
+  src: url('/fonts/inter_medium.ttf');
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Inter-Regular";
-  src: url('/fonts/inter_regular.ttf')
+  src: url('/fonts/inter_regular.ttf');
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Inter-Semibold";
-  src: url('/fonts/inter_semibold.ttf')
+  src: url('/fonts/inter_semibold.ttf');
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Inter-Thin";
-  src: url('/fonts/inter_thin.ttf')
-}
-
-@font-face {
-  font-family: "Inter-Black";
-  src: url('/fonts/inter_black.ttf')
+  src: url('/fonts/inter_thin.ttf');
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Martires-Black";
-  src: url('/fonts/martires_black.otf')
+  src: url('/fonts/martires_black.otf');
+  font-display: swap;
 }
 
 @font-face {

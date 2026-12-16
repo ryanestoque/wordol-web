@@ -8,19 +8,36 @@ import {
 import { HelpCircle } from "lucide-react";
 import { Button } from "../ui/button";
 
-export default function HowToPlay({ context }: { context?: string }) {
+export default function HowToPlay({ context }: { context?: "header" | "secondary" | string }) {
   return (
     <Dialog>
-      {context === "header" ?       
+      {context === "header" ? (
         <DialogTrigger asChild>
-          <Button variant="ghost" className="cursor-pointer">
-            <HelpCircle className="scale-150 md:scale-180"/>
+          <Button
+            type="button"
+            variant="ghost"
+            size="icon"
+            aria-label="How to play"
+            className="cursor-pointer min-h-11 min-w-11"
+          >
+            <HelpCircle className="size-5 md:size-6" aria-hidden="true" />
           </Button>
-        </DialogTrigger> 
-      : <DialogTrigger asChild>
+        </DialogTrigger>
+      ) : context === "secondary" ? (
+        <DialogTrigger asChild>
+          <Button
+            type="button"
+            variant="outline"
+            className="cursor-pointer h-12 px-6 rounded-2xl text-base font-inter-medium w-full"
+          >
+            How to Play
+          </Button>
+        </DialogTrigger>
+      ) : (
+        <DialogTrigger asChild>
           <Button size={"sm"} variant={"outline"} className="cursor-pointer w-full py-6 text-base rounded-2xl">How to Play?</Button>
-        </DialogTrigger> 
-      }
+        </DialogTrigger>
+      )}
       <DialogContent className="sm:max-w-md max-h-[90vh] overflow-y-auto">
       <DialogHeader>
         <DialogTitle className="text-4xl font-martires-black uppercase tracking-wider text-left">

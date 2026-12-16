@@ -3,7 +3,7 @@ import Home from './pages/Home'
 import Login from './pages/Login'
 import GameScreen from './pages/GameScreen'
 import Dictionary from './pages/Dictionary'
-import { AnimatePresence } from 'framer-motion'
+import { AnimatePresence, MotionConfig } from 'framer-motion'
 import { Toaster } from '@/components/ui/sonner'
 import { ProtectedRoute, PublicRoute } from '@/components/common/ProtectedRoute'
 
@@ -11,7 +11,7 @@ function App() {
   const location = useLocation();
 
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       <AnimatePresence mode="wait">
         <Routes location={location} key={location.pathname}>
           {/* "/" → Home (protected) */}
@@ -54,7 +54,7 @@ function App() {
         </Routes>
       </AnimatePresence>
       <Toaster position="top-center" visibleToasts={1} />
-    </>
+    </MotionConfig>
   )
 }
 
