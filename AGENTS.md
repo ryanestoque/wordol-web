@@ -144,9 +144,13 @@ Do **not** use React `useState` for game-critical state — keep it in the store
 
 ## Styling Guidelines
 
-- **Tailwind CSS v4** is used — no `tailwind.config.js`. Configuration (theme, custom tokens) goes in `src/index.css` using `@theme {}`.
-- **shadcn/ui** components live in `src/components/ui/`. Run `npx shadcn add <component>` to add new ones; do not manually modify these files unless absolutely necessary.
-- Use the `cn()` utility from `@/lib/utils` to conditionally merge class names (powered by `clsx` + `tailwind-merge`).
+- **shadcn/ui-first for UI chrome:** Always check `src/components/ui/` first and compose existing shadcn/ui primitives (`Button`, `Dialog`, `AlertDialog`, `Field`, `Input`, `InputGroup`, `Select`, `Avatar`, `Label`, `Separator`, `Empty`, `Skeleton`, `Spinner`, `Switch`, `Textarea`, `sonner`) instead of writing raw HTML controls (`<button>`, `<input>`, `<select>`, `<label>`, `<hr>`) or custom loading/empty/form chrome. Reserve custom non-shadcn markup strictly for bespoke gameplay and brand elements (`Grid`, `Keyboard`, `Hero`, `Footer`).
+- **Adding new primitives:** If a required UI primitive is not in `src/components/ui/`, install it with `npx shadcn@latest add <component>` (configured with `radix-rhea` and `lucide` in `components.json`). Do not manually modify generated files in `src/components/ui/` unless absolutely necessary.
+- **shadcn v4 & Tailwind v4 conventions:**
+  - There is no `tailwind.config.js` — customize theme tokens in `src/index.css` using `@theme {}`.
+  - Use semantic CSS variables (`bg-background`, `text-foreground`, `text-muted-foreground`, `border-border`, `text-destructive`) rather than manual `dark:` color overrides on UI chrome.
+  - Use `flex flex-col gap-*` instead of `space-y-*`, `size-*` for equal width/height, and `cn()` from `@/lib/utils` for conditional class merging.
+  - Follow component composition rules: `data-icon="inline-start"` on icons inside `Button`, `SelectGroup` inside `SelectContent`, `AvatarFallback` inside `Avatar`, and both `DialogTitle` + `DialogDescription` inside every `Dialog`.
 - The app supports light/dark mode via `next-themes`. Use CSS variables for theme-aware colors.
 
 ---
@@ -188,6 +192,7 @@ The app is a standard Vite SPA. Deploy `./dist/` to any static host (Firebase Ho
 - ESLint config (`eslint.config.js`) enforces: `@eslint/js` recommended + `typescript-eslint` recommended + `eslint-plugin-react-hooks` + `eslint-plugin-react-refresh`.
 - File naming: `PascalCase` for components/pages/stores (`.tsx`), `camelCase` for hooks/utils (`.ts`).
 - Keep `src/components/ui/` files untouched — they are managed by shadcn CLI.
+- Always prefer `src/components/ui/` primitives (or `npx shadcn@latest add <component>`) over raw HTML controls for any new non-gameplay UI.
 - Always run `npm run lint` and `npm run build` before committing.
 
 ---

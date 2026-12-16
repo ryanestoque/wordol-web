@@ -219,6 +219,8 @@ Wordol deliberately contrasts two geometric languages to separate **gameplay** f
 
 ## Components
 
+**The shadcn/ui-First Rule.** All non-gameplay interface chrome—buttons, inputs, search bars, selects, form fields, switches, avatars, separators, dialogs, skeletons, spinners, and empty states—must be composed from `src/components/ui/` primitives (`radix-rhea` style in `components.json`; add missing primitives via `npx shadcn@latest add <component>`). Only bespoke gameplay and editorial brand elements (`Grid`, `Keyboard`, `Hero`, `Footer`) use custom markup.
+
 ### Primary Button
 Bold, unmistakable entry point for the single main action on a screen (`Sign in with Google`, `Play`).
 - **Shape & Padding:** Generous `16px` radius (`rounded-2xl`), `48px` height (`h-12`), `24px` horizontal padding, `12px` icon-to-label gap (`gap-3`), full width inside narrow `280px`–`300px` stacks.
@@ -267,6 +269,7 @@ Lifted broadsheet card for `How to Play`, `My Stats`, `Settings`, word definitio
 ## Do's and Don'ts
 
 ### Do:
+- **Do** build all non-gameplay UI chrome shadcn-first using `src/components/ui/` primitives (`Button`, `Field`, `InputGroup`, `Select`, `Avatar`, `Dialog`, `Separator`, `Empty`, `Skeleton`, `Spinner`) instead of raw HTML controls (`<button>`, `<input>`, `<select>`, `<label>`, `<hr>`).
 - **Do** use `Martires` for brand titles, hero copy, puzzle tiles, keyboard keys, and modal headings, paired with `Inter` for controls, body copy, and definitions.
 - **Do** reserve `Flag Blue` (`#2563eb`), `Sun Gold` (`#eab308`), and `Crimson Red` (`#dc2626`) strictly for Wordol's guess feedback and brand mark.
 - **Do** use semantic CSS variables (`bg-background`, `text-foreground`, `text-muted-foreground`, `border-border`) so light and dark modes stay balanced and high-contrast.
