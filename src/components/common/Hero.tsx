@@ -1,12 +1,12 @@
 import { motion, type Variants } from "framer-motion";
 
-export default function Hero() {
-  const itemVariants: Variants = {
-    initial: { opacity: 0, y: 20 },
-    animate: { opacity: 1, y: 0, transition: { duration: 0.3, ease: "easeOut" } }
-  };
+const itemVariants: Variants = {
+  initial: { opacity: 0, y: 20 },
+  animate: { opacity: 1, y: 0, transition: { duration: 0.3, ease: "easeOut" } },
+};
 
-  return(
+export default function Hero() {
+  return (
     <motion.div variants={itemVariants} className="flex flex-col justify-center items-center text-center">
       <img
         src="/images/wordol_logo.svg"

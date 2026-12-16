@@ -84,18 +84,13 @@ export default function Login() {
       if (code === "auth/popup-closed-by-user") {
         toast.info("Sign-in cancelled.");
       } else if (code === "auth/popup-blocked") {
-        const msg =
-          "Pop-up was blocked by your browser. Please allow pop-ups for this site and try again.";
-        setErrorMessage(msg);
-        toast.error(msg);
+        setErrorMessage(
+          "Pop-up was blocked by your browser. Please allow pop-ups for this site and try again."
+        );
       } else if (code === "auth/network-request-failed") {
-        const msg = "Network error. Please check your connection and try again.";
-        setErrorMessage(msg);
-        toast.error(msg);
+        setErrorMessage("Network error. Please check your connection and try again.");
       } else {
-        const msg = "Google sign-in failed. Please try again.";
-        setErrorMessage(msg);
-        toast.error(msg);
+        setErrorMessage("Google sign-in failed. Please try again.");
       }
     } finally {
       setLoading(false);

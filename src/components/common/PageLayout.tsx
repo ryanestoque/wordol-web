@@ -11,16 +11,21 @@ interface PageLayoutProps {
   noScroll?: boolean;
 }
 
-export default function PageLayout({ children, headerLeft, headerRight, footer, noScroll }: PageLayoutProps) {
-  const containerVariants: Variants = {
-    initial: { opacity: 0 },
-    animate: { 
-      opacity: 1,
-      transition: { duration: 0.2, ease: "easeOut" }
-    },
-    exit: { opacity: 0, transition: { duration: 0.15 } }
-  };
+const containerVariants: Variants = {
+  initial: { opacity: 0 },
+  animate: {
+    opacity: 1,
+    transition: { duration: 0.2, ease: "easeOut" },
+  },
+  exit: { opacity: 0, transition: { duration: 0.15 } },
+};
 
+const headerVariants: Variants = {
+  initial: { opacity: 0, y: -20 },
+  animate: { opacity: 1, y: 0 },
+};
+
+export default function PageLayout({ children, headerLeft, headerRight, footer, noScroll }: PageLayoutProps) {
   return (
     <motion.div 
       className={cn("flex flex-col p-4 gap-4", noScroll ? "h-dvh overflow-hidden" : "min-h-dvh")}
@@ -35,7 +40,7 @@ export default function PageLayout({ children, headerLeft, headerRight, footer, 
       >
         Skip to main content
       </a>
-      <motion.header className="flex justify-between items-center gap-4 w-full" variants={{ initial: { opacity: 0, y: -20 }, animate: { opacity: 1, y: 0 } }}>
+      <motion.header className="flex justify-between items-center gap-4 w-full" variants={headerVariants}>
         <div className="flex items-center min-w-0">
           {headerLeft}
         </div>

@@ -16,7 +16,12 @@ export function AuthLoadingScreen() {
         height={48}
         className="size-12"
       />
-      <Spinner className="size-5 text-muted-foreground" />
+      <Spinner
+        aria-hidden="true"
+        role={undefined}
+        aria-label={undefined}
+        className="size-5 text-muted-foreground"
+      />
       <span className="sr-only">Loading Wordol...</span>
     </div>
   );

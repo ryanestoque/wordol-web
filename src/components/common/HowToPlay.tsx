@@ -12,7 +12,7 @@ import { LetterTile } from "@/components/common/LetterTile";
 import { Separator } from "@/components/ui/separator";
 import { HelpCircle } from "lucide-react";
 
-export default function HowToPlay({ context }: { context?: "header" | "secondary" | string }) {
+export default function HowToPlay({ context }: { context?: "header" | "secondary" }) {
   return (
     <Dialog>
       {context === "header" ? (

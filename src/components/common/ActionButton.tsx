@@ -26,7 +26,7 @@ export function ActionButton({
   ...props
 }: ActionButtonProps) {
   const baseClassName = cn(
-    "h-12 w-full rounded-2xl px-6 text-base cursor-pointer",
+    "min-h-12 h-auto w-full rounded-2xl px-6 py-2.5 text-base whitespace-normal text-center cursor-pointer",
     className
   );
 
@@ -54,7 +54,12 @@ export function ActionButton({
     >
       {loading ? (
         <>
-          <Spinner data-icon="inline-start" />
+          <Spinner
+            data-icon="inline-start"
+            aria-hidden="true"
+            role={undefined}
+            aria-label={undefined}
+          />
           {loadingText ?? children}
         </>
       ) : (
