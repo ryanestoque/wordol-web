@@ -1,13 +1,16 @@
 import { Settings, LogOut, Moon, Sun } from "lucide-react";
-import { Button } from "../ui/button";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Button } from "@/components/ui/button";
 import {
   Dialog,
   DialogContent,
+  DialogDescription,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "../ui/dialog";
-import { Switch } from "../ui/switch";
+} from "@/components/ui/dialog";
+import { Label } from "@/components/ui/label";
+import { Switch } from "@/components/ui/switch";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -17,15 +20,14 @@ import {
   AlertDialogFooter,
   AlertDialogHeader,
   AlertDialogTitle,
-} from "../ui/alert-dialog";
+} from "@/components/ui/alert-dialog";
 import { useAuth } from "@/hooks/useAuth";
-import { auth } from "@/lib/firebase";
+import { auth, db } from "@/lib/firebase";
 import { signOut } from "firebase/auth";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
 import { useState, useEffect } from "react";
 import { doc, updateDoc } from "firebase/firestore";
-import { db } from "@/lib/firebase";
 
 export default function GameSettings() {
   const { user } = useAuth();
@@ -100,40 +102,40 @@ export default function GameSettings() {
   return (
     <>
       <Dialog open={open} onOpenChange={setOpen}>
-      <DialogTrigger asChild>
-        <Button
-          type="button"
-          variant="ghost"
-          size="icon"
-          aria-label="Open settings"
-          className="cursor-pointer min-h-11 min-w-11"
-        >
-          <Settings className="size-5 md:size-6" aria-hidden="true" />
-        </Button>
-      </DialogTrigger>
+        <DialogTrigger asChild>
+          <Button
+            type="button"
+            variant="ghost"
+            size="icon"
+            aria-label="Open settings"
+            className="cursor-pointer min-h-11 min-w-11"
+          >
+            <Settings className="size-5 md:size-6" aria-hidden="true" />
+          </Button>
+        </DialogTrigger>
 
-      <DialogContent className="sm:max-w-sm w-[90vw] rounded-2xl p-6">
-        <DialogHeader className="mb-2">
-          <DialogTitle className="text-3xl font-martires-black tracking-wide">
-            SETTINGS
-          </DialogTitle>
-        </DialogHeader>
+        <DialogContent className="sm:max-w-sm w-[90vw] rounded-2xl p-6">
+          <DialogHeader className="mb-2">
+            <DialogTitle className="text-3xl font-martires-black tracking-wide">
+              SETTINGS
+            </DialogTitle>
+            <DialogDescription className="sr-only">
+              Manage your appearance and account settings.
+            </DialogDescription>
+          </DialogHeader>
 
-        <div className="flex flex-col gap-1">
-          {/* User profile card */}
-          {user && (
+          <div className="flex flex-col gap-1">
+            {/* User profile card */}
             <div className="flex items-center gap-3 mb-6">
-              {user.photoURL ? (
-                <img
-                  src={user.photoURL}
+              <Avatar className="size-12 shrink-0 border border-border">
+                <AvatarImage
+                  src={user.photoURL ?? undefined}
                   alt={user.displayName ?? "User"}
-                  className="w-12 h-12 rounded-full object-cover shrink-0 border border-border"
                 />
-              ) : (
-                <div className="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-primary-foreground font-inter-bold text-xl shrink-0">
+                <AvatarFallback className="bg-primary text-primary-foreground font-inter-bold text-xl">
                   {user.displayName?.[0] ?? "?"}
-                </div>
-              )}
+                </AvatarFallback>
+              </Avatar>
               <div className="flex flex-col min-w-0">
                 <p className="font-inter-semibold text-sm truncate leading-tight">
                   {user.displayName ?? "User"}
@@ -143,72 +145,53 @@ export default function GameSettings() {
                 </p>
               </div>
             </div>
-          )}
 
-
-
-          {/* Dark Mode row */}
-          <div className="flex items-center justify-between py-3 px-1">
-            <div className="flex items-center gap-3">
-              <Moon className="w-4 h-4 text-muted-foreground" aria-hidden="true" />
-              <label htmlFor="dark-mode" className="font-inter-medium text-sm cursor-pointer">
-                Dark Mode
-              </label>
+            {/* Dark Mode row */}
+            <div className="flex items-center justify-between py-3 px-1">
+              <div className="flex items-center gap-3">
+                <Moon className="size-4 text-muted-foreground" aria-hidden="true" />
+                <Label htmlFor="dark-mode" className="font-inter-medium text-sm cursor-pointer">
+                  Dark Mode
+                </Label>
+              </div>
+              <Switch
+                id="dark-mode"
+                checked={darkMode}
+                onCheckedChange={setDarkMode}
+              />
             </div>
-            <Switch
-              id="dark-mode"
-              checked={darkMode}
-              onCheckedChange={setDarkMode}
-            />
+
+            {/* Logout */}
+            <Button
+              type="button"
+              variant="ghost"
+              onClick={() => {
+                setOpen(false);
+                setShowLogoutAlert(true);
+              }}
+              className="w-full justify-start gap-3 py-3 px-2 h-auto rounded-lg text-destructive hover:text-destructive hover:bg-destructive/10 cursor-pointer mt-1 font-inter-medium text-sm"
+            >
+              <LogOut data-icon="inline-start" aria-hidden="true" />
+              Log Out
+            </Button>
           </div>
-
-
-
-          {user && (
-            <>
-              {/* Clear Statistics */}
-              {/* <button
-                onClick={() => {
-                  setOpen(false);
-                  setShowClearStatsAlert(true);
-                }}
-                className="flex items-center gap-3 py-3 px-1 w-full text-left rounded-lg transition-colors hover:bg-muted group cursor-pointer"
-              >
-                <Trash2 className="w-4 h-4 text-muted-foreground group-hover:text-destructive transition-colors" />
-                <span className="font-inter-medium text-sm group-hover:text-destructive transition-colors">
-                  Clear Statistics
-                </span>
-              </button> */}
-
-              {/* Logout */}
-              <button
-                onClick={() => {
-                  setOpen(false);
-                  setShowLogoutAlert(true);
-                }}
-                className="flex items-center gap-3 py-3 px-1 w-full text-left rounded-lg transition-colors hover:bg-destructive/10 group cursor-pointer mt-1"
-              >
-                <LogOut className="w-4 h-4 text-destructive" />
-                <span className="font-inter-medium text-sm text-destructive">
-                  Log Out
-                </span>
-              </button>
-            </>
-          )}
-        </div>
-      </DialogContent>
-    </Dialog>
+        </DialogContent>
+      </Dialog>
 
       <AlertDialog open={showClearStatsAlert} onOpenChange={setShowClearStatsAlert}>
         <AlertDialogContent className="rounded-2xl w-[90vw] sm:max-w-[400px]">
           <AlertDialogHeader>
-            <AlertDialogTitle className="font-martires-black text-3xl tracking-wide">CLEAR STATISTICS?</AlertDialogTitle>
+            <AlertDialogTitle className="font-martires-black text-3xl tracking-wide">
+              CLEAR STATISTICS?
+            </AlertDialogTitle>
             <AlertDialogDescription className="font-inter-regular text-foreground text-base mt-2">
               Are you sure you want to clear your statistics? This action will reset your games played, wins, and streaks to zero.
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
-            <AlertDialogCancel className="font-inter-medium cursor-pointer rounded-xl">Cancel</AlertDialogCancel>
+            <AlertDialogCancel className="font-inter-medium cursor-pointer rounded-xl">
+              Cancel
+            </AlertDialogCancel>
             <AlertDialogAction onClick={handleClearStats} className="font-inter-medium cursor-pointer rounded-xl">
               Clear Statistics
             </AlertDialogAction>
@@ -219,13 +202,17 @@ export default function GameSettings() {
       <AlertDialog open={showLogoutAlert} onOpenChange={setShowLogoutAlert}>
         <AlertDialogContent className="rounded-2xl w-[90vw] sm:max-w-[400px]">
           <AlertDialogHeader>
-            <AlertDialogTitle className="font-martires-black text-3xl tracking-wide">LOG OUT?</AlertDialogTitle>
+            <AlertDialogTitle className="font-martires-black text-3xl tracking-wide">
+              LOG OUT?
+            </AlertDialogTitle>
             <AlertDialogDescription className="font-inter-regular text-foreground text-base mt-2">
               Are you sure you want to log out of your account?
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
-            <AlertDialogCancel className="font-inter-medium cursor-pointer rounded-xl">Cancel</AlertDialogCancel>
+            <AlertDialogCancel className="font-inter-medium cursor-pointer rounded-xl">
+              Cancel
+            </AlertDialogCancel>
             <AlertDialogAction onClick={handleLogout} className="font-inter-medium cursor-pointer rounded-xl">
               Log Out
             </AlertDialogAction>
