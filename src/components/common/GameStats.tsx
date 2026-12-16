@@ -85,23 +85,16 @@ export default function GameStats({ context }: { context?: string }) {
             </Button>
           </div>
         ) : (
-          <>
-            <div className="flex flex-row mt-2 justify-evenly items-center flex-wrap gap-4">
-              <StatMetric label="Games" value={safeStats.gamesPlayed} isLoading={isLoading} />
-              <StatMetric label="Wins" value={safeStats.wins} isLoading={isLoading} />
-              <StatMetric label="Losses" value={losses} isLoading={isLoading} />
-              <StatMetric label="Winrate" value={`${winrate}%`} isLoading={isLoading} skeletonWidth="w-16" />
-              <div className="flex flex-row items-center justify-center w-full mt-4 gap-12">
-                <StatMetric label="Current Streak" value={safeStats.currentStreak} isLoading={isLoading} />
-                <StatMetric label="Max Streak" value={safeStats.maxStreak} isLoading={isLoading} />
-              </div>
+          <div className="flex flex-row mt-2 justify-evenly items-center flex-wrap gap-4">
+            <StatMetric label="Games" value={safeStats.gamesPlayed} isLoading={isLoading} />
+            <StatMetric label="Wins" value={safeStats.wins} isLoading={isLoading} />
+            <StatMetric label="Losses" value={losses} isLoading={isLoading} />
+            <StatMetric label="Winrate" value={`${winrate}%`} isLoading={isLoading} skeletonWidth="w-16" />
+            <div className="flex flex-row items-center justify-center w-full mt-4 gap-12">
+              <StatMetric label="Current Streak" value={safeStats.currentStreak} isLoading={isLoading} />
+              <StatMetric label="Max Streak" value={safeStats.maxStreak} isLoading={isLoading} />
             </div>
-            {!isLoading && safeStats.gamesPlayed === 0 && (
-              <p className="text-center text-sm font-inter-regular text-muted-foreground mt-2">
-                Play today&apos;s Bisaya word to start your streak.
-              </p>
-            )}
-          </>
+          </div>
         )}
       </DialogContent>
     </Dialog>
