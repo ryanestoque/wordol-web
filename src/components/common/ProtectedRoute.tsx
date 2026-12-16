@@ -1,6 +1,6 @@
 import { Navigate } from "react-router-dom";
 import { useAuth } from "@/hooks/useAuth";
-import { Loader2 } from "lucide-react";
+import { Spinner } from "@/components/ui/spinner";
 
 function AuthLoadingScreen() {
   return (
@@ -16,7 +16,7 @@ function AuthLoadingScreen() {
         height={48}
         className="size-12"
       />
-      <Loader2 className="size-5 animate-spin text-muted-foreground" aria-hidden="true" />
+      <Spinner className="size-5 text-muted-foreground" />
       <span className="sr-only">Loading Wordol...</span>
     </div>
   );

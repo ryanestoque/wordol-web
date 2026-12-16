@@ -9,7 +9,7 @@ import { signInWithPopup } from "firebase/auth";
 import { doc, getDoc, setDoc } from "firebase/firestore";
 import { toast } from "sonner";
 import { useState } from "react";
-import { Loader2 } from "lucide-react";
+import { Spinner } from "@/components/ui/spinner";
 
 function GoogleMark() {
   return (
@@ -108,7 +108,7 @@ export default function Login() {
             className="h-12 px-6 gap-3 rounded-2xl text-base font-inter-semibold w-full cursor-pointer shadow-xs"
           >
             {loading ? (
-              <Loader2 className="size-5 animate-spin" aria-hidden="true" />
+              <Spinner data-icon="inline-start" />
             ) : (
               <span className="size-6 rounded-full bg-white flex items-center justify-center shrink-0">
                 <GoogleMark />
