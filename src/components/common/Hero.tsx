@@ -19,7 +19,7 @@ export default function Hero() {
         Wordol
       </h1>
       <p className="font-martires-semibold text-2xl sm:text-3xl text-foreground max-w-sm sm:max-w-md mb-6 text-balance tracking-wide">
-        You have 6 tries to guess a <span className="whitespace-nowrap">5-letter</span> Cebuano (Bisaya) word.
+        You have 6 tries to guess a <span className="whitespace-nowrap">5-letter</span> Bisaya word.
       </p>
     </motion.div>
   )
