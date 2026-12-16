@@ -1,52 +1,52 @@
 {
   "sakit": {
     "en": "Pain or illness.",
-    "tl": "[MOCK Filipino] Pain or illness.",
-    "es": "[MOCK Spanish] Pain or illness.",
-    "ja": "[MOCK Japanese] Pain or illness.",
-    "zh": "[MOCK Chinese] Pain or illness."
+    "tl": "Kiro o karamdaman",
+    "es": "Dolor o enfermedad",
+    "ja": "痛みや病気",
+    "zh": "疼痛或疾病"
   },
   "buang": {
     "en": "Crazy or insane.",
-    "tl": "[MOCK Filipino] Crazy or insane.",
-    "es": "[MOCK Spanish] Crazy or insane.",
-    "ja": "[MOCK Japanese] Crazy or insane.",
-    "zh": "[MOCK Chinese] Crazy or insane."
+    "tl": "Baliw o sira-ulo",
+    "es": "Loco o demente",
+    "ja": "狂っている、または精神異常の",
+    "zh": "疯狂的或精神错乱的"
   },
   "pikas": {
     "en": "The other half or side.",
-    "tl": "[MOCK Filipino] The other half or side.",
-    "es": "[MOCK Spanish] The other half or side.",
-    "ja": "[MOCK Japanese] The other half or side.",
-    "zh": "[MOCK Chinese] The other half or side."
+    "tl": "Ang kabilang kalahati o panig.",
+    "es": "La otra mitad o lado.",
+    "ja": "もう半分または片側。",
+    "zh": "另一半或一面。"
   },
   "bulad": {
     "en": "Dried fish.",
-    "tl": "[MOCK Filipino] Dried fish.",
-    "es": "[MOCK Spanish] Dried fish.",
-    "ja": "[MOCK Japanese] Dried fish.",
-    "zh": "[MOCK Chinese] Dried fish."
+    "tl": "Tuyo",
+    "es": "Pescado seco",
+    "ja": "干物",
+    "zh": "鱼干"
   },
   "tiyan": {
     "en": "Stomach or belly.",
-    "tl": "[MOCK Filipino] Stomach or belly.",
-    "es": "[MOCK Spanish] Stomach or belly.",
-    "ja": "[MOCK Japanese] Stomach or belly.",
-    "zh": "[MOCK Chinese] Stomach or belly."
+    "tl": "Sikmura o tiyan.",
+    "es": "Estómago o barriga.",
+    "ja": "胃またはお腹。",
+    "zh": "胃或肚子。"
   },
   "hanas": {
     "en": "Skilled or expert.",
-    "tl": "[MOCK Filipino] Skilled or expert.",
-    "es": "[MOCK Spanish] Skilled or expert.",
-    "ja": "[MOCK Japanese] Skilled or expert.",
-    "zh": "[MOCK Chinese] Skilled or expert."
+    "tl": "Dalubhasa o sanay.",
+    "es": "Hábil o experto.",
+    "ja": "熟練した、または専門家。",
+    "zh": "熟练的或专家。"
   },
   "sabaw": {
     "en": "Soup or broth.",
-    "tl": "[MOCK Filipino] Soup or broth.",
-    "es": "[MOCK Spanish] Soup or broth.",
-    "ja": "[MOCK Japanese] Soup or broth.",
-    "zh": "[MOCK Chinese] Soup or broth."
+    "tl": "Sopas o sabaw",
+    "es": "Sopa o caldo",
+    "ja": "スープまたはだし",
+    "zh": "汤或肉汤"
   },
   "hurot": {
     "en": "All gone or entirely consumed.",
@@ -183,52 +183,52 @@
   },
   "hugaw": {
     "en": "Dirty or dirt.",
-    "tl": "[MOCK Filipino] Dirty or dirt.",
-    "es": "[MOCK Spanish] Dirty or dirt.",
-    "ja": "[MOCK Japanese] Dirty or dirt.",
-    "zh": "[MOCK Chinese] Dirty or dirt."
+    "tl": "Marumi o dumi.",
+    "es": "Sucio o suciedad.",
+    "ja": "汚い、または汚れ。",
+    "zh": "脏或脏物。"
   },
   "bisan": {
     "en": "Even if or although.",
-    "tl": "[MOCK Filipino] Even if or although.",
-    "es": "[MOCK Spanish] Even if or although.",
-    "ja": "[MOCK Japanese] Even if or although.",
-    "zh": "[MOCK Chinese] Even if or although."
+    "tl": "Kahit na",
+    "es": "Aunque",
+    "ja": "たとえ～ても、～けれども",
+    "zh": "即使或虽然"
   },
   "busog": {
     "en": "Full from eating.",
-    "tl": "[MOCK Filipino] Full from eating.",
-    "es": "[MOCK Spanish] Full from eating.",
-    "ja": "[MOCK Japanese] Full from eating.",
-    "zh": "[MOCK Chinese] Full from eating."
+    "tl": "Busog",
+    "es": "Satisfecho después de comer",
+    "ja": "満腹",
+    "zh": "吃饱了"
   },
   "sinaw": {
     "en": "Shiny or glossy.",
-    "tl": "[MOCK Filipino] Shiny or glossy.",
-    "es": "[MOCK Spanish] Shiny or glossy.",
-    "ja": "[MOCK Japanese] Shiny or glossy.",
-    "zh": "[MOCK Chinese] Shiny or glossy."
+    "tl": "Makintab o makintab",
+    "es": "Brillante o lustroso",
+    "ja": "光沢のある、またはつやのある",
+    "zh": "闪亮的或有光泽的"
   },
   "katol": {
     "en": "Itchiness or the sensation of itching.",
-    "tl": "[MOCK Filipino] Itchiness or the sensation of itching.",
-    "es": "[MOCK Spanish] Itchiness or the sensation of itching.",
-    "ja": "[MOCK Japanese] Itchiness or the sensation of itching.",
-    "zh": "[MOCK Chinese] Itchiness or the sensation of itching."
+    "tl": "Pangangati o ang pakiramdam ng pangangati.",
+    "es": "Picazón o la sensación de picazón.",
+    "ja": "かゆみ、またはかゆみを感じる感覚。",
+    "zh": "瘙痒或瘙痒的感觉。"
   },
   "lumot": {
     "en": "Moss or algae, typically found in damp places.",
-    "tl": "[MOCK Filipino] Moss or algae, typically found in damp places.",
-    "es": "[MOCK Spanish] Moss or algae, typically found in damp places.",
-    "ja": "[MOCK Japanese] Moss or algae, typically found in damp places.",
-    "zh": "[MOCK Chinese] Moss or algae, typically found in damp places."
+    "tl": "Lupinyo o alga, karaniwang matatagpuan sa mga mamasa-masang lugar.",
+    "es": "Musgo o algas, que se encuentran comúnmente en lugares húmedos.",
+    "ja": "苔や藻で、通常、湿った場所に見られます。",
+    "zh": "苔藓或藻类，通常生长在潮湿的地方。"
   },
   "lamok": {
     "en": "A mosquito, an insect known for biting.",
-    "tl": "[MOCK Filipino] A mosquito, an insect known for biting.",
-    "es": "[MOCK Spanish] A mosquito, an insect known for biting.",
-    "ja": "[MOCK Japanese] A mosquito, an insect known for biting.",
-    "zh": "[MOCK Chinese] A mosquito, an insect known for biting."
+    "tl": "Isang lamok, isang insekto na kilala sa pagkagat.",
+    "es": "Un mosquito, un insecto conocido por picar.",
+    "ja": "蚊、人を刺すことで知られる昆虫。",
+    "zh": "蚊子，一种以叮咬闻名的昆虫。"
   },
   "bahaw": {
     "en": "Leftover cooked rice, usually from the previous day.",
@@ -246,17 +246,17 @@
   },
   "bilib": {
     "en": "To be impressed or amazed by someone or something.",
-    "tl": "[MOCK Filipino] To be impressed or amazed by someone or something.",
-    "es": "[MOCK Spanish] To be impressed or amazed by someone or something.",
-    "ja": "[MOCK Japanese] To be impressed or amazed by someone or something.",
-    "zh": "[MOCK Chinese] To be impressed or amazed by someone or something."
+    "tl": "Humanga o mamangha sa isang tao o isang bagay.",
+    "es": "Estar impresionado o asombrado por alguien o algo.",
+    "ja": "誰かや何かに感動したり、驚嘆したりすること。",
+    "zh": "对某人或某事感到钦佩或惊叹。"
   },
   "simba": {
     "en": "To go to church or to worship.",
-    "tl": "[MOCK Filipino] To go to church or to worship.",
-    "es": "[MOCK Spanish] To go to church or to worship.",
-    "ja": "[MOCK Japanese] To go to church or to worship.",
-    "zh": "[MOCK Chinese] To go to church or to worship."
+    "tl": "Pumunta sa simbahan o sumamba.",
+    "es": "Ir a la iglesia o adorar.",
+    "ja": "教会に行くか、礼拝する。",
+    "zh": "去教堂或做礼拜。"
   },
   "hapon": {
     "en": "The afternoon part of the day.",
@@ -281,10 +281,10 @@
   },
   "dumot": {
     "en": "Resentment or a deep-seated grudge.",
-    "tl": "[MOCK Filipino] Resentment or a deep-seated grudge.",
-    "es": "[MOCK Spanish] Resentment or a deep-seated grudge.",
-    "ja": "[MOCK Japanese] Resentment or a deep-seated grudge.",
-    "zh": "[MOCK Chinese] Resentment or a deep-seated grudge."
+    "tl": "Sama ng loob o matinding hinanakit.",
+    "es": "Resentimiento o un rencor arraigado.",
+    "ja": "恨み、あるいは根深い遺恨。",
+    "zh": "怨恨或根深蒂固的宿怨。"
   },
   "kulob": {
     "en": "To be face down or upside down.",
@@ -295,10 +295,10 @@
   },
   "bulok": {
     "en": "Color or hue.",
-    "tl": "[MOCK Filipino] Color or hue.",
-    "es": "[MOCK Spanish] Color or hue.",
-    "ja": "[MOCK Japanese] Color or hue.",
-    "zh": "[MOCK Chinese] Color or hue."
+    "tl": "Kulay o tono.",
+    "es": "Color o matiz.",
+    "ja": "色または色合い。",
+    "zh": "颜色或色调。"
   },
   "buros": {
     "en": "Pregnant, referring to a female carrying a fetus.",
@@ -337,10 +337,10 @@
   },
   "hawod": {
     "en": "Skilled, expert, or very good at something.",
-    "tl": "[MOCK Filipino] Skilled, expert, or very good at something.",
-    "es": "[MOCK Spanish] Skilled, expert, or very good at something.",
-    "ja": "[MOCK Japanese] Skilled, expert, or very good at something.",
-    "zh": "[MOCK Chinese] Skilled, expert, or very good at something."
+    "tl": "Mahusay, dalubhasa, o napakahusay sa isang bagay.",
+    "es": "Hábil, experto o muy bueno en algo.",
+    "ja": "熟練した、専門的な、または何かに非常に長けている。",
+    "zh": "熟练、专业或非常擅长某事。"
   },
   "panit": {
     "en": "Skin, the outer covering of a body or fruit.",
@@ -351,10 +351,10 @@
   },
   "gamit": {
     "en": "To use or utilize something.",
-    "tl": "[MOCK Filipino] To use or utilize something.",
-    "es": "[MOCK Spanish] To use or utilize something.",
-    "ja": "[MOCK Japanese] To use or utilize something.",
-    "zh": "[MOCK Chinese] To use or utilize something."
+    "tl": "Gumamit o pakinabangan ang isang bagay.",
+    "es": "Usar o utilizar algo.",
+    "ja": "何かを使用すること、または利用すること。",
+    "zh": "使用或利用某物。"
   },
   "tulog": {
     "en": "To sleep or be asleep.",
@@ -386,10 +386,10 @@
   },
   "kaona": {
     "en": "Eat it (an imperative command).",
-    "tl": "[MOCK Filipino] Eat it (an imperative command).",
-    "es": "[MOCK Spanish] Eat it (an imperative command).",
-    "ja": "[MOCK Japanese] Eat it (an imperative command).",
-    "zh": "[MOCK Chinese] Eat it (an imperative command)."
+    "tl": "Kainin mo.",
+    "es": "Cómelo.",
+    "ja": "それを食べろ。",
+    "zh": "把它吃掉。"
   },
   "kaoni": {
     "en": "Eat this (an imperative command for something nearby).",
@@ -407,10 +407,10 @@
   },
   "dulaa": {
     "en": "Play it (an imperative command).",
-    "tl": "[MOCK Filipino] Play it (an imperative command).",
-    "es": "[MOCK Spanish] Play it (an imperative command).",
-    "ja": "[MOCK Japanese] Play it (an imperative command).",
-    "zh": "[MOCK Chinese] Play it (an imperative command)."
+    "tl": "Laruin mo. (Isang utos)",
+    "es": "Juégalo. (Una orden imperativa)",
+    "ja": "それを遊べ。(命令形)",
+    "zh": "玩它。(一个祈使命令)"
   },
   "langi": {
     "en": "To deny or refuse to admit something.",
@@ -456,10 +456,10 @@
   },
   "huyop": {
     "en": "To expel air from the mouth, to blow.",
-    "tl": "[MOCK Filipino] To expel air from the mouth, to blow.",
-    "es": "[MOCK Spanish] To expel air from the mouth, to blow.",
-    "ja": "[MOCK Japanese] To expel air from the mouth, to blow.",
-    "zh": "[MOCK Chinese] To expel air from the mouth, to blow."
+    "tl": "Magpalabas ng hangin mula sa bibig, humihip.",
+    "es": "Expulsar aire por la boca, soplar.",
+    "ja": "口から空気を出す、吹く。",
+    "zh": "从口中呼出空气，吹。"
   },
   "gamay": {
     "en": "Small in size or quantity.",
@@ -687,10 +687,10 @@
   },
   "gusto": {
     "en": "To like or want something.",
-    "tl": "[MOCK Filipino] To like or want something.",
-    "es": "[MOCK Spanish] To like or want something.",
-    "ja": "[MOCK Japanese] To like or want something.",
-    "zh": "[MOCK Chinese] To like or want something."
+    "tl": "Gusto o naisin ang isang bagay.",
+    "es": "Gustar o querer algo.",
+    "ja": "何かを好きになる、または欲しがる。",
+    "zh": "喜欢或想要某物。"
   },
   "tudlo": {
     "en": "To point at something or to teach someone.",
@@ -701,10 +701,10 @@
   },
   "bulto": {
     "en": "A large quantity or bulk of something.",
-    "tl": "[MOCK Filipino] A large quantity or bulk of something.",
-    "es": "[MOCK Spanish] A large quantity or bulk of something.",
-    "ja": "[MOCK Japanese] A large quantity or bulk of something.",
-    "zh": "[MOCK Chinese] A large quantity or bulk of something."
+    "tl": "Isang malaking dami o kabuuan ng isang bagay.",
+    "es": "Una gran cantidad o volumen de algo.",
+    "ja": "あるものの大量またはかたまり。",
+    "zh": "某物的大量或大宗。"
   },
   "tunga": {
     "en": "The middle or half of something.",

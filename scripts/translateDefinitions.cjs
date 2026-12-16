@@ -43,19 +43,32 @@ async function main() {
 
   for (const word of keys) {
     const val = data[word];
-    if (typeof val === "string") {
+    // Re-translate if it's a raw string OR if it contains a mock translation
+    if (typeof val === "string" || (typeof val === "object" && val.tl && val.tl.startsWith("[MOCK"))) {
+      const enDef = typeof val === "string" ? val : val.en;
       console.log(`Translating ${word}...`);
-      try {
-        result[word] = await translate(word, val);
-      } catch (e) {
-        console.error(`Failed ${word}: ${e.message}`);
-        result[word] = { en: val };
+      
+      let success = false;
+      while (!success) {
+        try {
+          result[word] = await translate(word, enDef);
+          success = true;
+        } catch (e) {
+          if (e.message.includes('429')) {
+            console.log(`Rate limit hit on ${word}. Waiting 60 seconds before retrying...`);
+            await new Promise(r => setTimeout(r, 60000));
+          } else {
+            console.error(`Failed ${word}: ${e.message}`);
+            result[word] = typeof val === "string" ? { en: val } : val;
+            success = true; // Give up on this word, move to next
+          }
+        }
       }
     } else {
-      result[word] = val; // Already nested
+      result[word] = val; // Already properly nested/translated
     }
-    // Rate limit real API
-    if (!MOCK) await new Promise(r => setTimeout(r, 1000));
+    // Rate limit real API (Wait 4 seconds between requests to stay under 15 RPM)
+    if (!MOCK) await new Promise(r => setTimeout(r, 4000));
   }
 
   fs.writeFileSync(DATA_PATH, JSON.stringify(result, null, 2));
