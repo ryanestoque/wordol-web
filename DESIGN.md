@@ -9,15 +9,15 @@ colors:
   charcoal-ink: "oklch(0.205 0 0)"
   paper-white: "oklch(1 0 0)"
   soft-paper: "oklch(0.97 0 0)"
-  ash-neutral: "oklch(0.556 0 0)"
-  grid-hairline: "#d4d4d4"
+  ash-neutral: "oklch(0.51 0 0)"
+  grid-hairline: "oklch(0.64 0 0)"
   dark-canvas: "oklch(0.145 0 0)"
   dark-surface: "oklch(0.205 0 0)"
   dark-muted: "oklch(0.269 0 0)"
   dark-ink: "oklch(0.985 0 0)"
   dark-ash: "oklch(0.708 0 0)"
-  dark-grid-hairline: "#404040"
-  destructive-red: "oklch(0.577 0.245 27.325)"
+  dark-grid-hairline: "oklch(0.51 0 0)"
+  destructive-red: "oklch(0.505 0.213 27.518)"
 typography:
   display:
     fontFamily: "\"Martires-Black\", sans-serif"
@@ -121,6 +121,12 @@ components:
     rounded: "{rounded.xs}"
     height: "56px"
     width: "44px"
+  dictionary-card:
+    backgroundColor: "transparent"
+    textColor: "{colors.ink-black}"
+    typography: "{typography.body}"
+    rounded: "{rounded.xl}"
+    padding: "12px 16px"
   search-input:
     backgroundColor: "transparent"
     textColor: "{colors.ink-black}"
@@ -159,7 +165,7 @@ Don't:
 - Don't hardcode `text-black` or `bg-white` on theme-aware text or surfaces where dark mode will break contrast.
 - Don't wrap a single unauthenticated control (such as Dark Mode on `/login`) inside a modal dialog when a direct header toggle works in one tap.
 - Don't return `null` from route guards while authentication resolves; always render the centered loading indicator with `role="status"`.
-Components (9): Primary Button (`ActionButton`), Search Input (`Dictionary`), Primary Button, Secondary Outline Button, Puzzle Tile Row, Keyboard Key, Dictionary Search Input, Dictionary Word Chip, Modal Dialog
+Components (9): Primary Button (`ActionButton`), Search Input (`Dictionary`), Primary Button, Secondary Outline Button, Puzzle Tile Row, Keyboard Key, Dictionary Search Input, Dictionary Entry Card, Modal Dialog
 Map: src/components/ui/
 Map: components.json
 Map: src/components/common/ActionButton.tsx

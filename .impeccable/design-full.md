@@ -9,15 +9,15 @@ colors:
   charcoal-ink: "oklch(0.205 0 0)"
   paper-white: "oklch(1 0 0)"
   soft-paper: "oklch(0.97 0 0)"
-  ash-neutral: "oklch(0.556 0 0)"
-  grid-hairline: "#d4d4d4"
+  ash-neutral: "oklch(0.51 0 0)"
+  grid-hairline: "oklch(0.64 0 0)"
   dark-canvas: "oklch(0.145 0 0)"
   dark-surface: "oklch(0.205 0 0)"
   dark-muted: "oklch(0.269 0 0)"
   dark-ink: "oklch(0.985 0 0)"
   dark-ash: "oklch(0.708 0 0)"
-  dark-grid-hairline: "#404040"
-  destructive-red: "oklch(0.577 0.245 27.325)"
+  dark-grid-hairline: "oklch(0.51 0 0)"
+  destructive-red: "oklch(0.505 0.213 27.518)"
 typography:
   display:
     fontFamily: "\"Martires-Black\", sans-serif"
@@ -128,6 +128,12 @@ components:
     rounded: "{rounded.xl}"
     height: "48px"
     padding: "0 40px 0 44px"
+  dictionary-card:
+    backgroundColor: "transparent"
+    textColor: "{colors.ink-black}"
+    typography: "{typography.body}"
+    rounded: "{rounded.xl}"
+    padding: "12px 16px"
   dialog-surface:
     backgroundColor: "{colors.paper-white}"
     textColor: "{colors.ink-black}"
@@ -164,15 +170,16 @@ Wordol reserves chromatic saturation exclusively for game state and destructive 
 
 ### Tertiary
 - **Crimson Red** (`#dc2626`): Letter absent from the secret word across `Grid`, `Keyboard`, and `HowToPlay`.
-- **Destructive Red** (`oklch(0.577 0.245 27.325)` light / `oklch(0.704 0.191 22.216)` dark): Destructive account actions such as `Log Out` and invalid form borders.
+- **Destructive Red** (`oklch(0.505 0.213 27.518)` light / `oklch(0.76 0.165 22.216)` dark): Destructive account actions such as `Log Out` and invalid form borders.
 
 ### Neutral
 - **Paper White** (`oklch(1 0 0)`): Light-mode page canvas, card, and popover background (`--background`, `--card`, `--popover`).
 - **Ink Black** (`oklch(0.145 0 0)`): Light-mode primary text (`--foreground`) and crisp structural border hairline (`--border`, `--input`).
 - **Soft Paper** (`oklch(0.97 0 0)`): Light-mode subtle hover, secondary, and muted control fills (`--secondary`, `--muted`, `--accent`).
-- **Ash Neutral** (`oklch(0.556 0 0)`): Light-mode secondary copy, placeholders, icon accents, and result counts (`--muted-foreground`).
-- **Grid Hairline** (`#d4d4d4` light / `#404040` dark): Neutral 2px border for unguessed puzzle cells and untouched keyboard keys.
+- **Ash Neutral** (`oklch(0.51 0 0)`): Light-mode secondary copy, placeholders, icon accents, and result counts (`--muted-foreground`).
+- **Grid Hairline** (`oklch(0.64 0 0)` light / `oklch(0.51 0 0)` dark): Neutral border (`--tile-border`) for unguessed puzzle cells, untouched keyboard keys, and dictionary entry cards.
 - **Dark Canvas** (`oklch(0.145 0 0)`), **Dark Surface** (`oklch(0.205 0 0)`), **Dark Muted** (`oklch(0.269 0 0)`), **Dark Ink** (`oklch(0.985 0 0)`), and **Dark Ash** (`oklch(0.708 0 0)`): Direct dark-mode counterparts toggled via `.dark` on `<html>`.
+- **High-Contrast Mode** (`[data-high-contrast="true"]`): Overrides `--tile-correct` (`#005fcc` light / `#1d4ed8` dark), `--tile-present` (`#f59e0b` light / `#facc15` dark), and `--tile-absent` (`#52525b` light / `#3f3f46` dark) for color-vision accessibility.
 
 ### Named Rules
 
@@ -201,7 +208,7 @@ Wordol uses a single-column vertical flex shell (`PageLayout`) anchored to the d
 - **Page Padding & Rhythm:** Outer shell padding is `16px` (`8px` horizontal on tight mobile `GameScreen`), with `16px` vertical gaps between header and main content.
 - **Focused Narrow Stacks:** Entry and hub pages (`Login`, `Home`) center content vertically inside `<main>` with constrained CTA stacks (`280px`–`300px` max width) and a `12px` button gap, anchored at the bottom by `<Footer />` (`32px` bottom margin).
 - **Responsive Puzzle Sizing:** `Grid` computes square tile sizes dynamically (`min(round(viewportWidth / 6.8), 72px)`) with `4px` gaps; `Keyboard` scales letter keys up to `44px` (`65px` for `ENTER` and backspace) at `56px` height with `2px` gaps so the full 6×5 board and 3-row keyboard fit comfortably without vertical scroll.
-- **Dictionary Grid:** `Dictionary` switches to a full-width scrollable letter-grouped index: 2 columns on mobile (`<640px`), 3 columns at `sm`/`lg`, 4 columns at `md`/`xl`, and 5 columns at `2xl` (`1536px+`), using a thin custom scrollbar (`6px`).
+- **Dictionary Grid:** `Dictionary` switches to a full-width scrollable letter-grouped index: 1 column on mobile (`<640px`), 2 columns at `sm` (`640px+`), 3 columns at `lg` (`1024px+`), 4 columns at `xl` (`1280px+`), and 5 columns at `2xl` (`1536px+`) with `10px` gaps (`gap-2.5`), using a thin custom scrollbar (`6px`).
 
 ## Elevation & Depth
 
@@ -261,13 +268,13 @@ Clean border-outlined filter bar for the 5-letter Bisaya lexicon.
 - **Color Roles:** Transparent background, `1px` `Ink Black` (`--border`), `Inter-Regular` `16px` text with `Ash Neutral` placeholder.
 - **States:** Focus-visible highlights `--ring` (`3px` at `30%`).
 
-### Dictionary Word Chip (`Dictionary`)
-Lightweight scannable lexicon entry arranged in alphabetical sections.
-- **Shape & Padding:** `12px` radius (`rounded-xl`), `10px 12px` padding, left-aligned `16px` uppercase `Martires-Semibold` with `0.05em` tracking.
-- **Color Roles:** Transparent at rest, `Soft Paper` (`--muted`) on hover.
+### Dictionary Entry Card (`Dictionary`)
+Multi-language lexicon entry card arranged in alphabetical sections or relevance-ranked search results, pairing the Bisaya headword with a two-line preview in the active language (`English`, `Filipino`, `Español`, `日本語`, `中文`).
+- **Shape & Padding:** `12px` radius (`rounded-xl`), `12px 16px` padding (`px-4 py-3`), `1px` `Grid Hairline` (`--tile-border`) border, left-aligned layout with `20px` uppercase `Martires-Black` headword (`lang="ceb"`), trailing `ChevronRight`, and `14px` `Inter-Regular` two-line clamped definition (`(EN)` badge when falling back to English).
+- **Color Roles:** Transparent at rest; hover shifts border to `--foreground` and fill to `Soft Paper` (`--muted/50`) in both light and dark modes.
 
 ### Modal Dialog (`Dialog` / `AlertDialog`)
-Lifted broadsheet card for `How to Play`, `My Stats`, `Settings`, word definitions, and confirmations.
+Lifted broadsheet card for `How to Play`, `My Stats`, `Settings`, `Suggest a Word`, all-5-language word definitions (`sm:max-w-lg` with `Previous`/`Next` stepping), and confirmations.
 - **Shape & Padding:** `24px` radius (`rounded-[min(var(--radius-4xl),24px)]`), `24px` padding, `max-w-md` (`448px`) desktop width (`calc(100% - 2rem)` on mobile), top-right `Soft Paper` close icon button.
 - **Color Roles:** `--popover` surface with `--popover-foreground` text, `Modal Lift` shadow, `1px` subtle ring, and `rgba(0,0,0,0.3)` blurred backdrop scrim.
 - **Motion:** Enters over `250ms ease-out` with subtle vertical rise; exits over `200ms ease-in`. Respects `prefers-reduced-motion` via `<MotionConfig reducedMotion="user">`.

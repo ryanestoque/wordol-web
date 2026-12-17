@@ -28,7 +28,7 @@ const headerVariants: Variants = {
 export default function PageLayout({ children, headerLeft, headerRight, footer, noScroll }: PageLayoutProps) {
   return (
     <motion.div 
-      className={cn("flex flex-col p-4 gap-4", noScroll ? "h-dvh overflow-hidden" : "min-h-dvh")}
+      className={cn("flex flex-col p-4 gap-4", noScroll ? "min-h-dvh tall:h-dvh tall:overflow-hidden pb-0" : "min-h-dvh")}
       variants={containerVariants}
       initial="initial"
       animate="animate"

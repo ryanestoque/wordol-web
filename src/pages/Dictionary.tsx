@@ -1,4 +1,4 @@
-import { useState, useMemo, useRef, useEffect, useCallback } from "react";
+import { useState, useMemo, useRef, useEffect, useCallback, useDeferredValue, memo } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, ArrowRight, ChevronRight, Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -73,6 +73,15 @@ function getInitialLang(): LangCode {
   return "en";
 }
 
+/** Reject blank values and unfinished [MOCK ...] translation markers */
+function cleanDefinitionText(value: string | undefined): string | null {
+  const trimmed = value?.trim();
+  if (!trimmed || /^\[MOCK\b/i.test(trimmed)) {
+    return null;
+  }
+  return trimmed;
+}
+
 /** Resolve definition for a word in the target language with English fallback */
 function getWordDefinition(
   word: string,
@@ -83,13 +92,17 @@ function getWordDefinition(
     return { text: "Definition not available yet.", isFallback: false, isMissing: true };
   }
   if (typeof wordDef === "string") {
-    return { text: wordDef, isFallback: lang !== "en", isMissing: false };
+    const clean = cleanDefinitionText(wordDef);
+    if (!clean) {
+      return { text: "Definition not available yet.", isFallback: false, isMissing: true };
+    }
+    return { text: clean, isFallback: lang !== "en", isMissing: false };
   }
-  const localized = wordDef[lang]?.trim();
+  const localized = cleanDefinitionText(wordDef[lang]);
   if (localized) {
     return { text: localized, isFallback: false, isMissing: false };
   }
-  const english = wordDef.en?.trim();
+  const english = cleanDefinitionText(wordDef.en);
   if (english) {
     return { text: english, isFallback: lang !== "en", isMissing: false };
   }
@@ -101,10 +114,9 @@ function getExactTranslation(word: string, lang: LangCode): string | null {
   const wordDef = definitions[word];
   if (!wordDef) return null;
   if (typeof wordDef === "string") {
-    return lang === "en" ? wordDef : null;
+    return lang === "en" ? cleanDefinitionText(wordDef) : null;
   }
-  const value = wordDef[lang]?.trim();
-  return value || null;
+  return cleanDefinitionText(wordDef[lang]);
 }
 
 /** Group a sorted word list by first letter */
@@ -127,47 +139,68 @@ interface DictionaryEntryCardProps {
   onSelect: (word: string) => void;
 }
 
-function DictionaryEntryCard({ word, lang, onSelect }: DictionaryEntryCardProps) {
+const DictionaryEntryCard = memo(function DictionaryEntryCard({
+  word,
+  lang,
+  onSelect,
+}: DictionaryEntryCardProps) {
   const def = getWordDefinition(word, lang);
+  const definitionLang = def.isMissing || def.isFallback ? "en" : lang;
 
   return (
     <Button
       type="button"
       variant="outline"
       onClick={() => onSelect(word)}
-      className="h-auto w-full flex-col items-start justify-start gap-1.5 rounded-xl border-border/25 bg-transparent px-4 py-3 text-left whitespace-normal hover:border-foreground/50 hover:bg-muted/50 dark:hover:bg-muted/40 cursor-pointer"
+      className="h-auto w-full flex-col items-start justify-start gap-1.5 rounded-xl border-tile-border bg-transparent px-4 py-3 text-left whitespace-normal hover:border-foreground hover:bg-muted/50 dark:hover:bg-muted/50 cursor-pointer"
     >
-      <div className="flex w-full items-center justify-between gap-2">
-        <span className="font-martires-black text-xl uppercase tracking-wider text-foreground leading-none">
+      <span className="flex w-full items-center justify-between gap-2">
+        <span
+          lang="ceb"
+          className="font-martires-black text-xl uppercase tracking-wider text-foreground leading-none"
+        >
           {word}
         </span>
         <ChevronRight
-          className="size-4 shrink-0 text-muted-foreground/60 transition-transform group-hover/button:translate-x-0.5 group-hover/button:text-foreground"
+          className="size-4 shrink-0 text-muted-foreground transition-transform group-hover/button:translate-x-0.5 group-hover/button:text-foreground"
           aria-hidden="true"
         />
-      </div>
-      <p
+      </span>
+      <span
+        lang={definitionLang}
         className={cn(
-          "font-inter-regular text-sm leading-snug line-clamp-2",
-          def.isMissing ? "italic text-muted-foreground/75" : "text-muted-foreground"
+          "block font-inter-regular text-sm leading-snug line-clamp-2 text-muted-foreground break-words",
+          def.isMissing && "italic"
         )}
       >
         {def.text}
         {def.isFallback && (
-          <span className="ml-1.5 text-xs font-inter-medium uppercase tracking-wider text-muted-foreground/75">
+          <span className="ml-1.5 text-xs font-inter-medium uppercase tracking-wider text-muted-foreground">
             (EN)
           </span>
         )}
-      </p>
+      </span>
     </Button>
   );
-}
+});
 
 export default function Dictionary() {
   const [search, setSearch] = useState("");
   const [selectedWord, setSelectedWord] = useState<string | null>(null);
   const [lang, setLang] = useState<LangCode>(getInitialLang);
+  const [showAlphaRightFade, setShowAlphaRightFade] = useState(false);
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const alphaNavRef = useRef<HTMLElement>(null);
+  const prevButtonRef = useRef<HTMLButtonElement>(null);
+  const nextButtonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    const previousTitle = document.title;
+    document.title = "Diksyonaryo — Wordol";
+    return () => {
+      document.title = previousTitle;
+    };
+  }, []);
 
   const handleLangChange = useCallback((nextLang: string) => {
     const valid = nextLang as LangCode;
@@ -180,7 +213,8 @@ export default function Dictionary() {
   }, []);
 
   const trimmedQuery = search.trim();
-  const normalizedQuery = trimmedQuery.toLowerCase();
+  const deferredQuery = useDeferredValue(trimmedQuery);
+  const normalizedQuery = deferredQuery.toLowerCase();
   const isOverFiveLetterWordMiss = !/\s/.test(normalizedQuery) && normalizedQuery.length > 5;
 
   const filtered = useMemo(() => {
@@ -210,38 +244,109 @@ export default function Dictionary() {
   const hasPrev = selectedIndex > 0;
   const hasNext = selectedIndex >= 0 && selectedIndex < filtered.length - 1;
 
-  // Bind "/" to focus search when browsing and ArrowLeft/ArrowRight to step inside the detail dialog
-  useEffect(() => {
-    function handleKeyDown(e: KeyboardEvent) {
-      if (selectedWord) {
-        if (e.key === "ArrowLeft" && hasPrev) {
-          e.preventDefault();
-          setSelectedWord(filtered[selectedIndex - 1]);
-        } else if (e.key === "ArrowRight" && hasNext) {
-          e.preventDefault();
-          setSelectedWord(filtered[selectedIndex + 1]);
-        }
-        return;
-      }
+  const stepToPrevWord = useCallback(() => {
+    if (!hasPrev) return;
+    const nextIndex = selectedIndex - 1;
+    const movedFromPrevButton = document.activeElement === prevButtonRef.current;
+    setSelectedWord(filtered[nextIndex]);
+    if (movedFromPrevButton && nextIndex === 0) {
+      window.requestAnimationFrame(() => {
+        nextButtonRef.current?.focus();
+      });
+    }
+  }, [hasPrev, selectedIndex, filtered]);
 
-      if (e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey) {
-        const active = document.activeElement as HTMLElement | null;
-        const isTyping =
-          active?.tagName === "INPUT" ||
-          active?.tagName === "TEXTAREA" ||
-          active?.tagName === "SELECT" ||
-          active?.isContentEditable;
-        const dialogOpen = !!document.querySelector('[role="dialog"]');
-        if (!isTyping && !dialogOpen) {
-          e.preventDefault();
-          searchInputRef.current?.focus();
-        }
+  const stepToNextWord = useCallback(() => {
+    if (!hasNext) return;
+    const nextIndex = selectedIndex + 1;
+    const movedFromNextButton = document.activeElement === nextButtonRef.current;
+    setSelectedWord(filtered[nextIndex]);
+    if (movedFromNextButton && nextIndex === filtered.length - 1) {
+      window.requestAnimationFrame(() => {
+        prevButtonRef.current?.focus();
+      });
+    }
+  }, [hasNext, selectedIndex, filtered]);
+
+  // Bind "/" once to focus the search field when browsing outside dialogs and form controls
+  useEffect(() => {
+    function handleFocusSearchKey(e: KeyboardEvent) {
+      if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey) return;
+      const active = document.activeElement as HTMLElement | null;
+      const isTyping =
+        active?.tagName === "INPUT" ||
+        active?.tagName === "TEXTAREA" ||
+        active?.tagName === "SELECT" ||
+        active?.isContentEditable;
+      const dialogOpen = !!document.querySelector('[role="dialog"]');
+      if (!isTyping && !dialogOpen) {
+        e.preventDefault();
+        searchInputRef.current?.focus();
       }
     }
 
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [selectedWord, selectedIndex, hasPrev, hasNext, filtered]);
+    window.addEventListener("keydown", handleFocusSearchKey);
+    return () => window.removeEventListener("keydown", handleFocusSearchKey);
+  }, []);
+
+  // Bind ArrowLeft/ArrowRight only while the word detail dialog is open
+  useEffect(() => {
+    if (!selectedWord) return;
+
+    function handleModalStepKey(e: KeyboardEvent) {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+      const active = document.activeElement as HTMLElement | null;
+      if (
+        active?.tagName === "INPUT" ||
+        active?.tagName === "TEXTAREA" ||
+        active?.tagName === "SELECT" ||
+        active?.isContentEditable
+      ) {
+        return;
+      }
+      if (e.key === "ArrowLeft" && hasPrev) {
+        e.preventDefault();
+        stepToPrevWord();
+      } else if (e.key === "ArrowRight" && hasNext) {
+        e.preventDefault();
+        stepToNextWord();
+      }
+    }
+
+    window.addEventListener("keydown", handleModalStepKey);
+    return () => window.removeEventListener("keydown", handleModalStepKey);
+  }, [selectedWord, hasPrev, hasNext, stepToPrevWord, stepToNextWord]);
+
+  // Show a soft right-edge fade on mobile while the A-Z strip has more letters off-screen
+  const updateAlphaScrollFade = useCallback(() => {
+    const nav = alphaNavRef.current;
+    if (!nav) {
+      setShowAlphaRightFade(false);
+      return;
+    }
+    const remaining = nav.scrollWidth - nav.clientWidth - nav.scrollLeft;
+    setShowAlphaRightFade(remaining > 4);
+  }, []);
+
+  useEffect(() => {
+    const nav = alphaNavRef.current;
+    if (deferredQuery || !nav) return;
+
+    if (typeof ResizeObserver !== "undefined") {
+      const observer = new ResizeObserver(() => {
+        updateAlphaScrollFade();
+      });
+      observer.observe(nav);
+      return () => observer.disconnect();
+    }
+
+    const frame = window.requestAnimationFrame(updateAlphaScrollFade);
+    window.addEventListener("resize", updateAlphaScrollFade);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      window.removeEventListener("resize", updateAlphaScrollFade);
+    };
+  }, [deferredQuery, updateAlphaScrollFade]);
 
   function jumpToLetter(letter: string) {
     const target = document.getElementById(`letter-${letter}`);
@@ -251,6 +356,7 @@ export default function Dictionary() {
       behavior: prefersReducedMotion ? "auto" : "smooth",
       block: "start",
     });
+    target.focus({ preventScroll: true });
   }
 
   return (
@@ -270,7 +376,7 @@ export default function Dictionary() {
       }
       headerRight={<SuggestWord context="header" />}
     >
-      <div className="w-full flex-1 flex flex-col pb-4 min-h-0">
+      <div className="w-full flex-1 flex flex-col min-h-0">
         <div className="flex flex-col gap-4 flex-1 min-h-0">
           {/* Search & Language toolbar */}
           <div className="flex flex-col sm:flex-row gap-2.5">
@@ -294,7 +400,7 @@ export default function Dictionary() {
                   className="font-inter-regular text-base [&::-webkit-search-cancel-button]:appearance-none"
                 />
                 {search && (
-                  <InputGroupAddon align="inline-end" className="pr-1">
+                  <InputGroupAddon align="inline-end" className="py-0 pr-1">
                     <InputGroupButton
                       type="button"
                       size="icon-sm"
@@ -323,7 +429,7 @@ export default function Dictionary() {
                 <SelectContent position="popper" align="end">
                   <SelectGroup>
                     {LANG_CODES.map((l) => (
-                      <SelectItem key={l} value={l}>
+                      <SelectItem key={l} value={l} lang={l} className="min-h-11">
                         {LANG_NAMES[l]}
                       </SelectItem>
                     ))}
@@ -333,10 +439,21 @@ export default function Dictionary() {
           </div>
 
           {/* A-Z quick-jump strip when browsing all words */}
-          {!trimmedQuery && (
+          {!deferredQuery && (
             <nav
+              ref={alphaNavRef}
               aria-label="Jump to letter"
-              className="flex items-center gap-1 overflow-x-auto custom-scrollbar pb-1 sm:flex-wrap"
+              onScroll={updateAlphaScrollFade}
+              style={
+                showAlphaRightFade && !deferredQuery
+                  ? {
+                      maskImage: "linear-gradient(to right, black calc(100% - 28px), transparent)",
+                      WebkitMaskImage:
+                        "linear-gradient(to right, black calc(100% - 28px), transparent)",
+                    }
+                  : undefined
+              }
+              className="flex items-center gap-1 overflow-x-auto sm:overflow-visible overscroll-x-contain touch-pan-x custom-scrollbar p-1 pb-1.5 -mx-1 -mt-1 sm:flex-wrap"
             >
               {allLetters.map((letter) => (
                 <Button
@@ -344,7 +461,7 @@ export default function Dictionary() {
                   type="button"
                   variant="ghost"
                   onClick={() => jumpToLetter(letter)}
-                  className="min-h-11 min-w-10 px-2.5 rounded-xl font-martires-bold text-sm uppercase cursor-pointer"
+                  className="min-h-11 min-w-11 px-2.5 rounded-xl font-martires-bold text-sm uppercase cursor-pointer"
                 >
                   {letter}
                 </Button>
@@ -352,16 +469,21 @@ export default function Dictionary() {
             </nav>
           )}
 
-          {/* Live search result count */}
-          {trimmedQuery && (
-            <p
-              role="status"
-              aria-live="polite"
-              className="font-inter-regular text-sm text-muted-foreground"
-            >
-              {filtered.length} result{filtered.length !== 1 ? "s" : ""} for &ldquo;{trimmedQuery}&rdquo; in Bisaya or {LANG_NAMES[lang]}
-            </p>
-          )}
+          {/* Persistent live region for search result counts */}
+          <p
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            className={
+              deferredQuery
+                ? "font-inter-regular text-sm text-muted-foreground break-words"
+                : "sr-only"
+            }
+          >
+            {deferredQuery
+              ? `${filtered.length} result${filtered.length !== 1 ? "s" : ""} for "${deferredQuery}" in Bisaya or ${LANG_NAMES[lang]}`
+              : `Showing all ${allWords.length} Bisaya words.`}
+          </p>
 
           {/* Word list: A-Z grouped when browsing, relevance-ranked grid when searching */}
           {filtered.length > 0 ? (
@@ -369,9 +491,9 @@ export default function Dictionary() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.2, ease: "easeOut" }}
-              className="flex flex-col gap-6 flex-1 overflow-y-auto overflow-x-hidden custom-scrollbar px-1 pb-12"
+              className="flex flex-col gap-6 tall:flex-1 tall:overflow-y-auto tall:overflow-x-hidden custom-scrollbar px-1 pb-12"
             >
-              {trimmedQuery ? (
+              {deferredQuery ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-2.5 pt-1">
                   {filtered.map((word) => (
                     <DictionaryEntryCard
@@ -384,9 +506,18 @@ export default function Dictionary() {
                 </div>
               ) : (
                 allLetters.map((letter) => (
-                  <section key={letter} id={`letter-${letter}`} className="scroll-mt-1">
+                  <section
+                    key={letter}
+                    id={`letter-${letter}`}
+                    tabIndex={-1}
+                    aria-labelledby={`letter-heading-${letter}`}
+                    className="scroll-mt-2 outline-none"
+                  >
                     <div className="sticky top-0 z-10 flex items-center gap-3 bg-background py-2 mb-2">
-                      <h2 className="text-2xl font-martires-black text-foreground leading-none">
+                      <h2
+                        id={`letter-heading-${letter}`}
+                        className="text-2xl font-martires-black text-foreground leading-none"
+                      >
                         {letter}
                       </h2>
                       <Separator className="flex-1" />
@@ -424,10 +555,10 @@ export default function Dictionary() {
                   <EmptyTitle className="font-inter-semibold text-lg">
                     No words found
                   </EmptyTitle>
-                  <EmptyDescription className="font-inter-regular text-sm">
+                  <EmptyDescription className="font-inter-regular text-sm break-words">
                     {isOverFiveLetterWordMiss
                       ? "Wordol's dictionary only includes 5-letter Bisaya words. Try a 5-letter word, search by meaning, or suggest one."
-                      : `No Bisaya words or ${LANG_NAMES[lang]} meanings matched "${trimmedQuery}".`}
+                      : `No Bisaya words or ${LANG_NAMES[lang]} meanings matched "${deferredQuery}".`}
                   </EmptyDescription>
                 </EmptyHeader>
                 <EmptyContent className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 w-full max-w-md">
@@ -451,8 +582,16 @@ export default function Dictionary() {
       {/* All-5-languages comparison modal with Previous/Next stepping */}
       <Dialog open={!!selectedWord} onOpenChange={(open) => !open && setSelectedWord(null)}>
         <DialogContent className="sm:max-w-lg">
+          <p role="status" aria-live="polite" aria-atomic="true" className="sr-only">
+            {selectedWord && selectedIndex >= 0
+              ? `${selectedWord}, ${selectedIndex + 1} of ${filtered.length}`
+              : ""}
+          </p>
           <DialogHeader>
-            <DialogTitle className="text-3xl font-martires-black tracking-wide uppercase pr-12">
+            <DialogTitle
+              lang="ceb"
+              className="text-3xl font-martires-black tracking-wide uppercase pr-12"
+            >
               {selectedWord}
             </DialogTitle>
             <DialogDescription className="sr-only">
@@ -471,8 +610,8 @@ export default function Dictionary() {
                     className={cn(
                       "flex flex-col gap-0.5 rounded-xl border px-3.5 py-2.5",
                       isActive
-                        ? "border-foreground/50 bg-muted/60"
-                        : "border-border/20 bg-transparent"
+                        ? "border-foreground bg-muted/60"
+                        : "border-tile-border bg-transparent"
                     )}
                   >
                     <div className="flex items-center justify-between gap-2">
@@ -486,9 +625,10 @@ export default function Dictionary() {
                       )}
                     </div>
                     <p
+                      lang={translation ? code : "en"}
                       className={cn(
-                        "font-inter-regular text-base leading-snug",
-                        translation ? "text-foreground" : "italic text-muted-foreground/75"
+                        "font-inter-regular text-base leading-snug break-words",
+                        translation ? "text-foreground" : "italic text-muted-foreground"
                       )}
                     >
                       {translation ?? "Translation not available yet."}
@@ -501,20 +641,22 @@ export default function Dictionary() {
 
           <DialogFooter className="flex-row items-center justify-between gap-2 sm:justify-between">
             <Button
+              ref={prevButtonRef}
               type="button"
               variant="outline"
               disabled={!hasPrev}
-              onClick={() => hasPrev && setSelectedWord(filtered[selectedIndex - 1])}
+              onClick={stepToPrevWord}
               className="min-h-11 rounded-xl px-4 cursor-pointer"
             >
               <ArrowLeft data-icon="inline-start" aria-hidden="true" />
               Previous
             </Button>
             <Button
+              ref={nextButtonRef}
               type="button"
               variant="outline"
               disabled={!hasNext}
-              onClick={() => hasNext && setSelectedWord(filtered[selectedIndex + 1])}
+              onClick={stepToNextWord}
               className="min-h-11 rounded-xl px-4 cursor-pointer"
             >
               Next

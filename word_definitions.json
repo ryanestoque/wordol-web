@@ -50,136 +50,136 @@
   },
   "hurot": {
     "en": "All gone or entirely consumed.",
-    "tl": "[MOCK Filipino] All gone or entirely consumed.",
-    "es": "[MOCK Spanish] All gone or entirely consumed.",
-    "ja": "[MOCK Japanese] All gone or entirely consumed.",
-    "zh": "[MOCK Chinese] All gone or entirely consumed."
+    "tl": "Ubos na ubos o naubos nang tuluyan.",
+    "es": "Agotado o consumido por completo.",
+    "ja": "すべてなくなった、または完全に使い果たされた。",
+    "zh": "全部用完或完全消耗殆尽。"
   },
   "pirmi": {
     "en": "Always or constantly.",
-    "tl": "[MOCK Filipino] Always or constantly.",
-    "es": "[MOCK Spanish] Always or constantly.",
-    "ja": "[MOCK Japanese] Always or constantly.",
-    "zh": "[MOCK Chinese] Always or constantly."
+    "tl": "Palagi o laging nangyayari.",
+    "es": "Siempre o constantemente.",
+    "ja": "いつも、または絶えず。",
+    "zh": "总是或经常。"
   },
   "grabe": {
     "en": "Severe or intense.",
-    "tl": "[MOCK Filipino] Severe or intense.",
-    "es": "[MOCK Spanish] Severe or intense.",
-    "ja": "[MOCK Japanese] Severe or intense.",
-    "zh": "[MOCK Chinese] Severe or intense."
+    "tl": "Matindi o malubha.",
+    "es": "Grave o intenso.",
+    "ja": "深刻な、または激しい。",
+    "zh": "严重的或剧烈的。"
   },
   "balay": {
     "en": "House.",
-    "tl": "[MOCK Filipino] House.",
-    "es": "[MOCK Spanish] House.",
-    "ja": "[MOCK Japanese] House.",
-    "zh": "[MOCK Chinese] House."
+    "tl": "Bahay.",
+    "es": "Casa.",
+    "ja": "家。",
+    "zh": "房子。"
   },
   "katre": {
     "en": "Bed.",
-    "tl": "[MOCK Filipino] Bed.",
-    "es": "[MOCK Spanish] Bed.",
-    "ja": "[MOCK Japanese] Bed.",
-    "zh": "[MOCK Chinese] Bed."
+    "tl": "Kama o higaan.",
+    "es": "Cama.",
+    "ja": "ベッド。",
+    "zh": "床。"
   },
   "palaw": {
     "en": "To be fed up or tired of something.",
-    "tl": "[MOCK Filipino] To be fed up or tired of something.",
-    "es": "[MOCK Spanish] To be fed up or tired of something.",
-    "ja": "[MOCK Japanese] To be fed up or tired of something.",
-    "zh": "[MOCK Chinese] To be fed up or tired of something."
+    "tl": "Sawa na o pagod na sa isang bagay.",
+    "es": "Estar harto o cansado de algo.",
+    "ja": "何かにうんざりしている、または飽き飽きしている。",
+    "zh": "对某事感到厌烦或腻了。"
   },
   "ginoo": {
     "en": "God or Lord.",
-    "tl": "[MOCK Filipino] God or Lord.",
-    "es": "[MOCK Spanish] God or Lord.",
-    "ja": "[MOCK Japanese] God or Lord.",
-    "zh": "[MOCK Chinese] God or Lord."
+    "tl": "Diyos o Panginoon.",
+    "es": "Dios o Señor.",
+    "ja": "神または主。",
+    "zh": "上帝或主。"
   },
   "basin": {
     "en": "Maybe or perhaps.",
-    "tl": "[MOCK Filipino] Maybe or perhaps.",
-    "es": "[MOCK Spanish] Maybe or perhaps.",
-    "ja": "[MOCK Japanese] Maybe or perhaps.",
-    "zh": "[MOCK Chinese] Maybe or perhaps."
+    "tl": "Baka o marahil.",
+    "es": "Tal vez o quizá.",
+    "ja": "たぶん、あるいはもしかすると。",
+    "zh": "也许或可能。"
   },
   "murag": {
     "en": "Seems like or similar to.",
-    "tl": "[MOCK Filipino] Seems like or similar to.",
-    "es": "[MOCK Spanish] Seems like or similar to.",
-    "ja": "[MOCK Japanese] Seems like or similar to.",
-    "zh": "[MOCK Chinese] Seems like or similar to."
+    "tl": "Parang o tila katulad ng.",
+    "es": "Parece o es similar a.",
+    "ja": "～のようだ、または～に似ている。",
+    "zh": "似乎或好像。"
   },
   "ambot": {
     "en": "I don't know.",
-    "tl": "[MOCK Filipino] I don't know.",
-    "es": "[MOCK Spanish] I don't know.",
-    "ja": "[MOCK Japanese] I don't know.",
-    "zh": "[MOCK Chinese] I don't know."
+    "tl": "Ewan ko o hindi ko alam.",
+    "es": "No lo sé.",
+    "ja": "わからない。",
+    "zh": "我不知道。"
   },
   "dagat": {
     "en": "Sea or ocean.",
-    "tl": "[MOCK Filipino] Sea or ocean.",
-    "es": "[MOCK Spanish] Sea or ocean.",
-    "ja": "[MOCK Japanese] Sea or ocean.",
-    "zh": "[MOCK Chinese] Sea or ocean."
+    "tl": "Dagat o karagatan.",
+    "es": "Mar u océano.",
+    "ja": "海または大洋。",
+    "zh": "海或海洋。"
   },
   "lalom": {
     "en": "Deep.",
-    "tl": "[MOCK Filipino] Deep.",
-    "es": "[MOCK Spanish] Deep.",
-    "ja": "[MOCK Japanese] Deep.",
-    "zh": "[MOCK Chinese] Deep."
+    "tl": "Malalim.",
+    "es": "Profundo.",
+    "ja": "深い。",
+    "zh": "深的。"
   },
   "salog": {
     "en": "Floor.",
-    "tl": "[MOCK Filipino] Floor.",
-    "es": "[MOCK Spanish] Floor.",
-    "ja": "[MOCK Japanese] Floor.",
-    "zh": "[MOCK Chinese] Floor."
+    "tl": "Sahig.",
+    "es": "Suelo o piso.",
+    "ja": "床。",
+    "zh": "地板。"
   },
   "kamot": {
     "en": "Hand.",
-    "tl": "[MOCK Filipino] Hand.",
-    "es": "[MOCK Spanish] Hand.",
-    "ja": "[MOCK Japanese] Hand.",
-    "zh": "[MOCK Chinese] Hand."
+    "tl": "Kamay.",
+    "es": "Mano.",
+    "ja": "手。",
+    "zh": "手。"
   },
   "abaga": {
     "en": "Shoulder.",
-    "tl": "[MOCK Filipino] Shoulder.",
-    "es": "[MOCK Spanish] Shoulder.",
-    "ja": "[MOCK Japanese] Shoulder.",
-    "zh": "[MOCK Chinese] Shoulder."
+    "tl": "Balikat.",
+    "es": "Hombro.",
+    "ja": "肩。",
+    "zh": "肩膀。"
   },
   "tuhod": {
     "en": "Knee.",
-    "tl": "[MOCK Filipino] Knee.",
-    "es": "[MOCK Spanish] Knee.",
-    "ja": "[MOCK Japanese] Knee.",
-    "zh": "[MOCK Chinese] Knee."
+    "tl": "Tuhod.",
+    "es": "Rodilla.",
+    "ja": "膝。",
+    "zh": "膝盖。"
   },
   "bukog": {
     "en": "Bone.",
-    "tl": "[MOCK Filipino] Bone.",
-    "es": "[MOCK Spanish] Bone.",
-    "ja": "[MOCK Japanese] Bone.",
-    "zh": "[MOCK Chinese] Bone."
+    "tl": "Buto.",
+    "es": "Hueso.",
+    "ja": "骨。",
+    "zh": "骨头。"
   },
   "pilok": {
     "en": "Eyelash.",
-    "tl": "[MOCK Filipino] Eyelash.",
-    "es": "[MOCK Spanish] Eyelash.",
-    "ja": "[MOCK Japanese] Eyelash.",
-    "zh": "[MOCK Chinese] Eyelash."
+    "tl": "Pilikmata.",
+    "es": "Pestaña.",
+    "ja": "まつ毛。",
+    "zh": "睫毛。"
   },
   "buhok": {
     "en": "Hair.",
-    "tl": "[MOCK Filipino] Hair.",
-    "es": "[MOCK Spanish] Hair.",
-    "ja": "[MOCK Japanese] Hair.",
-    "zh": "[MOCK Chinese] Hair."
+    "tl": "Buhok.",
+    "es": "Cabello o pelo.",
+    "ja": "髪。",
+    "zh": "头发。"
   },
   "hugaw": {
     "en": "Dirty or dirt.",
@@ -232,17 +232,17 @@
   },
   "bahaw": {
     "en": "Leftover cooked rice, usually from the previous day.",
-    "tl": "[MOCK Filipino] Leftover cooked rice, usually from the previous day.",
-    "es": "[MOCK Spanish] Leftover cooked rice, usually from the previous day.",
-    "ja": "[MOCK Japanese] Leftover cooked rice, usually from the previous day.",
-    "zh": "[MOCK Chinese] Leftover cooked rice, usually from the previous day."
+    "tl": "Bahaw o tirang kanin mula sa nakaraang araw.",
+    "es": "Arroz cocido sobrante, generalmente del día anterior.",
+    "ja": "前日から残った冷やご飯。",
+    "zh": "吃剩的米饭，通常指前一天剩下的。"
   },
   "plato": {
     "en": "A flat dish used for serving food.",
-    "tl": "[MOCK Filipino] A flat dish used for serving food.",
-    "es": "[MOCK Spanish] A flat dish used for serving food.",
-    "ja": "[MOCK Japanese] A flat dish used for serving food.",
-    "zh": "[MOCK Chinese] A flat dish used for serving food."
+    "tl": "Plato o pinggan na ginagamit sa paghahain ng pagkain.",
+    "es": "Un plato llano usado para servir comida.",
+    "ja": "料理を盛るのに使う平皿。",
+    "zh": "用于盛放食物的平盘子。"
   },
   "bilib": {
     "en": "To be impressed or amazed by someone or something.",
@@ -260,24 +260,24 @@
   },
   "hapon": {
     "en": "The afternoon part of the day.",
-    "tl": "[MOCK Filipino] The afternoon part of the day.",
-    "es": "[MOCK Spanish] The afternoon part of the day.",
-    "ja": "[MOCK Japanese] The afternoon part of the day.",
-    "zh": "[MOCK Chinese] The afternoon part of the day."
+    "tl": "Hapon, ang bahagi ng araw pagkatapos ng tanghali.",
+    "es": "La tarde, la parte del día después del mediodía.",
+    "ja": "午後。",
+    "zh": "下午。"
   },
   "sulti": {
     "en": "To speak or to talk.",
-    "tl": "[MOCK Filipino] To speak or to talk.",
-    "es": "[MOCK Spanish] To speak or to talk.",
-    "ja": "[MOCK Japanese] To speak or to talk.",
-    "zh": "[MOCK Chinese] To speak or to talk."
+    "tl": "Magsalita o makipag-usap.",
+    "es": "Hablar o conversar.",
+    "ja": "話す、または語る。",
+    "zh": "说话或交谈。"
   },
   "lukot": {
     "en": "To crumple or wrinkle something.",
-    "tl": "[MOCK Filipino] To crumple or wrinkle something.",
-    "es": "[MOCK Spanish] To crumple or wrinkle something.",
-    "ja": "[MOCK Japanese] To crumple or wrinkle something.",
-    "zh": "[MOCK Chinese] To crumple or wrinkle something."
+    "tl": "Lukutin o gusutin ang isang bagay.",
+    "es": "Arrugar o doblar algo.",
+    "ja": "何かをくしゃくしゃにする、またはしわを寄せる。",
+    "zh": "弄皱或揉皱某物。"
   },
   "dumot": {
     "en": "Resentment or a deep-seated grudge.",
@@ -288,10 +288,10 @@
   },
   "kulob": {
     "en": "To be face down or upside down.",
-    "tl": "[MOCK Filipino] To be face down or upside down.",
-    "es": "[MOCK Spanish] To be face down or upside down.",
-    "ja": "[MOCK Japanese] To be face down or upside down.",
-    "zh": "[MOCK Chinese] To be face down or upside down."
+    "tl": "Nakataob o nakadapa.",
+    "es": "Estar boca abajo o al revés.",
+    "ja": "うつ伏せになる、または裏返しになる。",
+    "zh": "脸朝下趴着或倒扣着。"
   },
   "bulok": {
     "en": "Color or hue.",
@@ -302,38 +302,38 @@
   },
   "buros": {
     "en": "Pregnant, referring to a female carrying a fetus.",
-    "tl": "[MOCK Filipino] Pregnant, referring to a female carrying a fetus.",
-    "es": "[MOCK Spanish] Pregnant, referring to a female carrying a fetus.",
-    "ja": "[MOCK Japanese] Pregnant, referring to a female carrying a fetus.",
-    "zh": "[MOCK Chinese] Pregnant, referring to a female carrying a fetus."
+    "tl": "Buntis, tumutukoy sa babaeng nagdadalang-tao.",
+    "es": "Embarazada, referido a una hembra que lleva un feto.",
+    "ja": "妊娠していること。",
+    "zh": "怀孕的。"
   },
   "kulot": {
     "en": "Curly, typically referring to hair.",
-    "tl": "[MOCK Filipino] Curly, typically referring to hair.",
-    "es": "[MOCK Spanish] Curly, typically referring to hair.",
-    "ja": "[MOCK Japanese] Curly, typically referring to hair.",
-    "zh": "[MOCK Chinese] Curly, typically referring to hair."
+    "tl": "Kulot, karaniwang tumutukoy sa buhok.",
+    "es": "Rizado, normalmente referido al cabello.",
+    "ja": "巻き毛の、特に髪について言う。",
+    "zh": "卷曲的，通常指头发。"
   },
   "kurog": {
     "en": "To shiver or tremble, usually from cold or fear.",
-    "tl": "[MOCK Filipino] To shiver or tremble, usually from cold or fear.",
-    "es": "[MOCK Spanish] To shiver or tremble, usually from cold or fear.",
-    "ja": "[MOCK Japanese] To shiver or tremble, usually from cold or fear.",
-    "zh": "[MOCK Chinese] To shiver or tremble, usually from cold or fear."
+    "tl": "Manginig o mangatal, karaniwang dahil sa lamig o takot.",
+    "es": "Tiritar o temblar, generalmente por frío o miedo.",
+    "ja": "寒さや恐怖で震えること。",
+    "zh": "因寒冷或恐惧而颤抖或发抖。"
   },
   "katok": {
     "en": "To knock, as on a door.",
-    "tl": "[MOCK Filipino] To knock, as on a door.",
-    "es": "[MOCK Spanish] To knock, as on a door.",
-    "ja": "[MOCK Japanese] To knock, as on a door.",
-    "zh": "[MOCK Chinese] To knock, as on a door."
+    "tl": "Kumatok, tulad ng sa pinto.",
+    "es": "Llamar o golpear, como a una puerta.",
+    "ja": "ドアなどをノックすること。",
+    "zh": "敲击，如敲门。"
   },
   "hunas": {
     "en": "Low tide, when the sea level is at its lowest.",
-    "tl": "[MOCK Filipino] Low tide, when the sea level is at its lowest.",
-    "es": "[MOCK Spanish] Low tide, when the sea level is at its lowest.",
-    "ja": "[MOCK Japanese] Low tide, when the sea level is at its lowest.",
-    "zh": "[MOCK Chinese] Low tide, when the sea level is at its lowest."
+    "tl": "Kati o pagbaba ng tubig-dagat sa pinakamababang antas.",
+    "es": "Marea baja, cuando el nivel del mar está en su punto más bajo.",
+    "ja": "干潮、海面が最も低くなるとき。",
+    "zh": "退潮或低潮，海平面处于最低点。"
   },
   "hawod": {
     "en": "Skilled, expert, or very good at something.",
@@ -344,10 +344,10 @@
   },
   "panit": {
     "en": "Skin, the outer covering of a body or fruit.",
-    "tl": "[MOCK Filipino] Skin, the outer covering of a body or fruit.",
-    "es": "[MOCK Spanish] Skin, the outer covering of a body or fruit.",
-    "ja": "[MOCK Japanese] Skin, the outer covering of a body or fruit.",
-    "zh": "[MOCK Chinese] Skin, the outer covering of a body or fruit."
+    "tl": "Balat, ang panlabas na takip ng katawan o prutas.",
+    "es": "Piel o cáscara, la cubierta exterior de un cuerpo o fruta.",
+    "ja": "皮膚、または果物などの外皮。",
+    "zh": "皮肤，或身体、水果的外皮。"
   },
   "gamit": {
     "en": "To use or utilize something.",
@@ -358,31 +358,31 @@
   },
   "tulog": {
     "en": "To sleep or be asleep.",
-    "tl": "[MOCK Filipino] To sleep or be asleep.",
-    "es": "[MOCK Spanish] To sleep or be asleep.",
-    "ja": "[MOCK Japanese] To sleep or be asleep.",
-    "zh": "[MOCK Chinese] To sleep or be asleep."
+    "tl": "Matulog o natutulog.",
+    "es": "Dormir o estar dormido.",
+    "ja": "眠る、または眠っている。",
+    "zh": "睡觉或睡着。"
   },
   "adlaw": {
     "en": "The sun or a day.",
-    "tl": "[MOCK Filipino] The sun or a day.",
-    "es": "[MOCK Spanish] The sun or a day.",
-    "ja": "[MOCK Japanese] The sun or a day.",
-    "zh": "[MOCK Chinese] The sun or a day."
+    "tl": "Ang araw o isang araw.",
+    "es": "El sol o un día.",
+    "ja": "太陽、または一日。",
+    "zh": "太阳或一天。"
   },
   "hubas": {
     "en": "To dry up or recede, often referring to water.",
-    "tl": "[MOCK Filipino] To dry up or recede, often referring to water.",
-    "es": "[MOCK Spanish] To dry up or recede, often referring to water.",
-    "ja": "[MOCK Japanese] To dry up or recede, often referring to water.",
-    "zh": "[MOCK Chinese] To dry up or recede, often referring to water."
+    "tl": "Matuyo o humupa, kadalasang tumutukoy sa tubig.",
+    "es": "Secarse o retroceder, a menudo referido al agua.",
+    "ja": "干上がる、または引く（主に水について）。",
+    "zh": "干涸或退去，常指水。"
   },
   "bulan": {
     "en": "The moon or a month.",
-    "tl": "[MOCK Filipino] The moon or a month.",
-    "es": "[MOCK Spanish] The moon or a month.",
-    "ja": "[MOCK Japanese] The moon or a month.",
-    "zh": "[MOCK Chinese] The moon or a month."
+    "tl": "Ang buwan sa langit o isang buwan sa kalendaryo.",
+    "es": "La luna o un mes.",
+    "ja": "月、または一か月。",
+    "zh": "月亮或一个月。"
   },
   "kaona": {
     "en": "Eat it (an imperative command).",
@@ -393,17 +393,17 @@
   },
   "kaoni": {
     "en": "Eat this (an imperative command for something nearby).",
-    "tl": "[MOCK Filipino] Eat this (an imperative command for something nearby).",
-    "es": "[MOCK Spanish] Eat this (an imperative command for something nearby).",
-    "ja": "[MOCK Japanese] Eat this (an imperative command for something nearby).",
-    "zh": "[MOCK Chinese] Eat this (an imperative command for something nearby)."
+    "tl": "Kainin mo ito (isang utos para sa pagkaing malapit).",
+    "es": "Come esto (una orden imperativa para algo cercano).",
+    "ja": "これを食べなさい（近くにあるものへの命令）。",
+    "zh": "吃这个（对近处食物的祈使命令）。"
   },
   "lihok": {
     "en": "To move or make a movement.",
-    "tl": "[MOCK Filipino] To move or make a movement.",
-    "es": "[MOCK Spanish] To move or make a movement.",
-    "ja": "[MOCK Japanese] To move or make a movement.",
-    "zh": "[MOCK Chinese] To move or make a movement."
+    "tl": "Kumilos o gumalaw.",
+    "es": "Moverse o hacer un movimiento.",
+    "ja": "動く、または動作をすること。",
+    "zh": "移动或做出动作。"
   },
   "dulaa": {
     "en": "Play it (an imperative command).",
@@ -414,45 +414,45 @@
   },
   "langi": {
     "en": "To deny or refuse to admit something.",
-    "tl": "[MOCK Filipino] To deny or refuse to admit something.",
-    "es": "[MOCK Spanish] To deny or refuse to admit something.",
-    "ja": "[MOCK Japanese] To deny or refuse to admit something.",
-    "zh": "[MOCK Chinese] To deny or refuse to admit something."
+    "tl": "Itanggi o tumangging aminin ang isang bagay.",
+    "es": "Negar o rehusar admitir algo.",
+    "ja": "何かを否定する、または認めるのを拒む。",
+    "zh": "否认或拒绝承认某事。"
   },
   "ilaga": {
     "en": "A small rodent, a mouse or rat.",
-    "tl": "[MOCK Filipino] A small rodent, a mouse or rat.",
-    "es": "[MOCK Spanish] A small rodent, a mouse or rat.",
-    "ja": "[MOCK Japanese] A small rodent, a mouse or rat.",
-    "zh": "[MOCK Chinese] A small rodent, a mouse or rat."
+    "tl": "Isang maliit na daga.",
+    "es": "Un pequeño roedor, un ratón o rata.",
+    "ja": "小さなげっ歯類、ネズミ。",
+    "zh": "一种小型啮齿动物，老鼠。"
   },
   "hilak": {
     "en": "To shed tears, to cry.",
-    "tl": "[MOCK Filipino] To shed tears, to cry.",
-    "es": "[MOCK Spanish] To shed tears, to cry.",
-    "ja": "[MOCK Japanese] To shed tears, to cry.",
-    "zh": "[MOCK Chinese] To shed tears, to cry."
+    "tl": "Umiyak o lumuha.",
+    "es": "Derramar lágrimas, llorar.",
+    "ja": "涙を流す、泣くこと。",
+    "zh": "流泪，哭泣。"
   },
   "hugas": {
     "en": "To clean with water, to wash.",
-    "tl": "[MOCK Filipino] To clean with water, to wash.",
-    "es": "[MOCK Spanish] To clean with water, to wash.",
-    "ja": "[MOCK Japanese] To clean with water, to wash.",
-    "zh": "[MOCK Chinese] To clean with water, to wash."
+    "tl": "Linisin gamit ang tubig, maghugas.",
+    "es": "Limpiar con agua, lavar.",
+    "ja": "水できれいにする、洗うこと。",
+    "zh": "用水清洗，洗。"
   },
   "ilhan": {
     "en": "To recognize or identify someone or something.",
-    "tl": "[MOCK Filipino] To recognize or identify someone or something.",
-    "es": "[MOCK Spanish] To recognize or identify someone or something.",
-    "ja": "[MOCK Japanese] To recognize or identify someone or something.",
-    "zh": "[MOCK Chinese] To recognize or identify someone or something."
+    "tl": "Kilalanin o tukuyin ang isang tao o bagay.",
+    "es": "Reconocer o identificar a alguien o algo.",
+    "ja": "誰かや何かを認識または識別すること。",
+    "zh": "认出或辨认某人或某物。"
   },
   "lipay": {
     "en": "To feel or express joy, to be happy.",
-    "tl": "[MOCK Filipino] To feel or express joy, to be happy.",
-    "es": "[MOCK Spanish] To feel or express joy, to be happy.",
-    "ja": "[MOCK Japanese] To feel or express joy, to be happy.",
-    "zh": "[MOCK Chinese] To feel or express joy, to be happy."
+    "tl": "Makaramdam o magpakita ng saya, maging masaya.",
+    "es": "Sentir o expresar alegría, estar feliz.",
+    "ja": "喜びを感じる、または表す、幸せであること。",
+    "zh": "感到或表达喜悦，开心。"
   },
   "huyop": {
     "en": "To expel air from the mouth, to blow.",
@@ -463,227 +463,227 @@
   },
   "gamay": {
     "en": "Small in size or quantity.",
-    "tl": "[MOCK Filipino] Small in size or quantity.",
-    "es": "[MOCK Spanish] Small in size or quantity.",
-    "ja": "[MOCK Japanese] Small in size or quantity.",
-    "zh": "[MOCK Chinese] Small in size or quantity."
+    "tl": "Maliit sa sukat o kaunti sa dami.",
+    "es": "Pequeño en tamaño o cantidad.",
+    "ja": "大きさや量が小さい、少ない。",
+    "zh": "尺寸小或数量少。"
   },
   "gikan": {
     "en": "To originate or come from a place.",
-    "tl": "[MOCK Filipino] To originate or come from a place.",
-    "es": "[MOCK Spanish] To originate or come from a place.",
-    "ja": "[MOCK Japanese] To originate or come from a place.",
-    "zh": "[MOCK Chinese] To originate or come from a place."
+    "tl": "Magmula o manggaling sa isang lugar.",
+    "es": "Originar o venir de un lugar.",
+    "ja": "ある場所から来る、または由来する。",
+    "zh": "来自或源自某个地方。"
   },
   "ligid": {
     "en": "To move by turning over and over, to roll.",
-    "tl": "[MOCK Filipino] To move by turning over and over, to roll.",
-    "es": "[MOCK Spanish] To move by turning over and over, to roll.",
-    "ja": "[MOCK Japanese] To move by turning over and over, to roll.",
-    "zh": "[MOCK Chinese] To move by turning over and over, to roll."
+    "tl": "Gumulong nang paulit-ulit.",
+    "es": "Moverse dando vueltas, rodar.",
+    "ja": "何度も転がって動く、転がること。",
+    "zh": "翻滚移动，滚动。"
   },
   "ingon": {
     "en": "To utter words, to say.",
-    "tl": "[MOCK Filipino] To utter words, to say.",
-    "es": "[MOCK Spanish] To utter words, to say.",
-    "ja": "[MOCK Japanese] To utter words, to say.",
-    "zh": "[MOCK Chinese] To utter words, to say."
+    "tl": "Magsalita o magsabi ng mga salita.",
+    "es": "Pronunciar palabras, decir.",
+    "ja": "言葉を発する、言うこと。",
+    "zh": "说出话语，说。"
   },
   "lansa": {
     "en": "A strong, unpleasant fishy smell.",
-    "tl": "[MOCK Filipino] A strong, unpleasant fishy smell.",
-    "es": "[MOCK Spanish] A strong, unpleasant fishy smell.",
-    "ja": "[MOCK Japanese] A strong, unpleasant fishy smell.",
-    "zh": "[MOCK Chinese] A strong, unpleasant fishy smell."
+    "tl": "Malansang amoy, tulad ng amoy ng isda.",
+    "es": "Un olor fuerte y desagradable a pescado.",
+    "ja": "強くて不快な魚臭いにおい。",
+    "zh": "浓烈难闻的鱼腥味。"
   },
   "sobra": {
     "en": "More than what is needed, excessive.",
-    "tl": "[MOCK Filipino] More than what is needed, excessive.",
-    "es": "[MOCK Spanish] More than what is needed, excessive.",
-    "ja": "[MOCK Japanese] More than what is needed, excessive.",
-    "zh": "[MOCK Chinese] More than what is needed, excessive."
+    "tl": "Higit sa kailangan, labis.",
+    "es": "Más de lo necesario, excesivo.",
+    "ja": "必要以上の、過剰な。",
+    "zh": "超出所需的，过多的。"
   },
   "hubag": {
     "en": "To become enlarged due to inflammation, to swell.",
-    "tl": "[MOCK Filipino] To become enlarged due to inflammation, to swell.",
-    "es": "[MOCK Spanish] To become enlarged due to inflammation, to swell.",
-    "ja": "[MOCK Japanese] To become enlarged due to inflammation, to swell.",
-    "zh": "[MOCK Chinese] To become enlarged due to inflammation, to swell."
+    "tl": "Mamaga o lumaki dahil sa pamamaga.",
+    "es": "Agrandarse debido a una inflamación, hincharse.",
+    "ja": "炎症によって大きくなる、腫れること。",
+    "zh": "因发炎而变大，肿胀。"
   },
   "lapok": {
     "en": "Soft, wet earth, mud.",
-    "tl": "[MOCK Filipino] Soft, wet earth, mud.",
-    "es": "[MOCK Spanish] Soft, wet earth, mud.",
-    "ja": "[MOCK Japanese] Soft, wet earth, mud.",
-    "zh": "[MOCK Chinese] Soft, wet earth, mud."
+    "tl": "Malambot at basang lupa, putik.",
+    "es": "Tierra blanda y húmeda, barro o lodo.",
+    "ja": "柔らかく湿った土、泥。",
+    "zh": "松软潮湿的泥土，泥巴。"
   },
   "ilaha": {
     "en": "Belonging to them.",
-    "tl": "[MOCK Filipino] Belonging to them.",
-    "es": "[MOCK Spanish] Belonging to them.",
-    "ja": "[MOCK Japanese] Belonging to them.",
-    "zh": "[MOCK Chinese] Belonging to them."
+    "tl": "Pag-aari nila o kanila.",
+    "es": "Perteneciente a ellos, suyo.",
+    "ja": "彼らのもの。",
+    "zh": "属于他们的。"
   },
   "pukaw": {
     "en": "To rouse from sleep, to wake up.",
-    "tl": "[MOCK Filipino] To rouse from sleep, to wake up.",
-    "es": "[MOCK Spanish] To rouse from sleep, to wake up.",
-    "ja": "[MOCK Japanese] To rouse from sleep, to wake up.",
-    "zh": "[MOCK Chinese] To rouse from sleep, to wake up."
+    "tl": "Gisingin mula sa pagtulog.",
+    "es": "Despertar del sueño.",
+    "ja": "眠りから起こすこと。",
+    "zh": "从睡眠中唤醒，叫醒。"
   },
   "sayon": {
     "en": "Not difficult, easy.",
-    "tl": "[MOCK Filipino] Not difficult, easy.",
-    "es": "[MOCK Spanish] Not difficult, easy.",
-    "ja": "[MOCK Japanese] Not difficult, easy.",
-    "zh": "[MOCK Chinese] Not difficult, easy."
+    "tl": "Hindi mahirap, madali.",
+    "es": "No difícil, fácil.",
+    "ja": "難しくない、簡単な。",
+    "zh": "不难的，容易的。"
   },
   "bilar": {
     "en": "To stay awake late into the night.",
-    "tl": "[MOCK Filipino] To stay awake late into the night.",
-    "es": "[MOCK Spanish] To stay awake late into the night.",
-    "ja": "[MOCK Japanese] To stay awake late into the night.",
-    "zh": "[MOCK Chinese] To stay awake late into the night."
+    "tl": "Magpuyat hanggang hatinggabi o madaling-araw.",
+    "es": "Permanecer despierto hasta tarde en la noche.",
+    "ja": "夜遅くまで起きていること、夜更かし。",
+    "zh": "熬夜到深夜。"
   },
   "lisod": {
     "en": "Requiring great effort or skill, difficult.",
-    "tl": "[MOCK Filipino] Requiring great effort or skill, difficult.",
-    "es": "[MOCK Spanish] Requiring great effort or skill, difficult.",
-    "ja": "[MOCK Japanese] Requiring great effort or skill, difficult.",
-    "zh": "[MOCK Chinese] Requiring great effort or skill, difficult."
+    "tl": "Nangangailangan ng matinding pagsisikap o kasanayan, mahirap.",
+    "es": "Que requiere mucho esfuerzo o habilidad, difícil.",
+    "ja": "大きな努力や技術を要する、難しい。",
+    "zh": "需要极大努力或技巧的，困难的。"
   },
   "liwat": {
     "en": "To resemble or take after someone in appearance or character.",
-    "tl": "[MOCK Filipino] To resemble or take after someone in appearance or character.",
-    "es": "[MOCK Spanish] To resemble or take after someone in appearance or character.",
-    "ja": "[MOCK Japanese] To resemble or take after someone in appearance or character.",
-    "zh": "[MOCK Chinese] To resemble or take after someone in appearance or character."
+    "tl": "Magmana o maging kahawig sa anyo o ugali.",
+    "es": "Parecerse o salir a alguien en apariencia o carácter.",
+    "ja": "外見や性格が誰かに似ていること。",
+    "zh": "在外貌或性格上像某人。"
   },
   "ngano": {
     "en": "For what reason or purpose, why.",
-    "tl": "[MOCK Filipino] For what reason or purpose, why.",
-    "es": "[MOCK Spanish] For what reason or purpose, why.",
-    "ja": "[MOCK Japanese] For what reason or purpose, why.",
-    "zh": "[MOCK Chinese] For what reason or purpose, why."
+    "tl": "Para sa anong dahilan o layunin, bakit.",
+    "es": "Por qué razón o propósito, por qué.",
+    "ja": "どのような理由や目的で、なぜ。",
+    "zh": "出于什么原因或目的，为什么。"
   },
   "ngisi": {
     "en": "To form one's features into a pleased, kind, or amused expression, to smile.",
-    "tl": "[MOCK Filipino] To form one's features into a pleased, kind, or amused expression, to smile.",
-    "es": "[MOCK Spanish] To form one's features into a pleased, kind, or amused expression, to smile.",
-    "ja": "[MOCK Japanese] To form one's features into a pleased, kind, or amused expression, to smile.",
-    "zh": "[MOCK Chinese] To form one's features into a pleased, kind, or amused expression, to smile."
+    "tl": "Ngumiti o ngumisi nang may tuwa o aliw.",
+    "es": "Formar una expresión alegre o divertida en el rostro, sonreír.",
+    "ja": "嬉しそう、または楽しそうな表情を作る、微笑むこと。",
+    "zh": "露出高兴、友善或愉悦的表情，微笑。"
   },
   "kalit": {
     "en": "Happening quickly and unexpectedly, sudden.",
-    "tl": "[MOCK Filipino] Happening quickly and unexpectedly, sudden.",
-    "es": "[MOCK Spanish] Happening quickly and unexpectedly, sudden.",
-    "ja": "[MOCK Japanese] Happening quickly and unexpectedly, sudden.",
-    "zh": "[MOCK Chinese] Happening quickly and unexpectedly, sudden."
+    "tl": "Nangyayari nang mabilis at hindi inaasahan, biglaan.",
+    "es": "Que ocurre rápida e inesperadamente, repentino.",
+    "ja": "素早く予期せず起こる、突然の。",
+    "zh": "快速且出乎意料地发生的，突然的。"
   },
   "balos": {
     "en": "To give a response or answer, to reply.",
-    "tl": "[MOCK Filipino] To give a response or answer, to reply.",
-    "es": "[MOCK Spanish] To give a response or answer, to reply.",
-    "ja": "[MOCK Japanese] To give a response or answer, to reply.",
-    "zh": "[MOCK Chinese] To give a response or answer, to reply."
+    "tl": "Magbigay ng tugon o sagot, sumagot.",
+    "es": "Dar una respuesta o contestación, responder.",
+    "ja": "返事や答えを返す、応答すること。",
+    "zh": "给出回应或答复，回复。"
   },
   "samok": {
     "en": "Causing annoyance or disturbance, bothersome.",
-    "tl": "[MOCK Filipino] Causing annoyance or disturbance, bothersome.",
-    "es": "[MOCK Spanish] Causing annoyance or disturbance, bothersome.",
-    "ja": "[MOCK Japanese] Causing annoyance or disturbance, bothersome.",
-    "zh": "[MOCK Chinese] Causing annoyance or disturbance, bothersome."
+    "tl": "Nakakainis o nakakagambala, makulit.",
+    "es": "Que causa molestia o perturbación, molesto.",
+    "ja": "迷惑や邪魔になる、煩わしい。",
+    "zh": "引起烦恼或打扰的，烦人的。"
   },
   "gutom": {
     "en": "Feeling a need or desire to eat, hungry.",
-    "tl": "[MOCK Filipino] Feeling a need or desire to eat, hungry.",
-    "es": "[MOCK Spanish] Feeling a need or desire to eat, hungry.",
-    "ja": "[MOCK Japanese] Feeling a need or desire to eat, hungry.",
-    "zh": "[MOCK Chinese] Feeling a need or desire to eat, hungry."
+    "tl": "Nakakaramdam ng pangangailangang kumain, gutom.",
+    "es": "Sentir necesidad o deseo de comer, hambriento.",
+    "ja": "食べたいという欲求を感じること、空腹。",
+    "zh": "感到需要或想吃东西，饥饿。"
   },
   "tuyom": {
     "en": "A marine invertebrate with a spiny shell, a sea urchin.",
-    "tl": "[MOCK Filipino] A marine invertebrate with a spiny shell, a sea urchin.",
-    "es": "[MOCK Spanish] A marine invertebrate with a spiny shell, a sea urchin.",
-    "ja": "[MOCK Japanese] A marine invertebrate with a spiny shell, a sea urchin.",
-    "zh": "[MOCK Chinese] A marine invertebrate with a spiny shell, a sea urchin."
+    "tl": "Isang lamang-dagat na may matinik na balat, tirik o sea urchin.",
+    "es": "Un invertebrado marino con caparazón espinoso, un erizo de mar.",
+    "ja": "トゲのある殻を持つ海の無脊椎動物、ウニ。",
+    "zh": "一种有刺外壳的海洋无脊椎动物，海胆。"
   },
   "bugok": {
     "en": "Lacking intelligence, stupid.",
-    "tl": "[MOCK Filipino] Lacking intelligence, stupid.",
-    "es": "[MOCK Spanish] Lacking intelligence, stupid.",
-    "ja": "[MOCK Japanese] Lacking intelligence, stupid.",
-    "zh": "[MOCK Chinese] Lacking intelligence, stupid."
+    "tl": "Kulang sa talino, bobo o tanga.",
+    "es": "Falto de inteligencia, estúpido.",
+    "ja": "知性に欠ける、愚かな。",
+    "zh": "缺乏智力的，愚蠢的。"
   },
   "paloy": {
     "en": "To droop or become limp, typically from heat or lack of water, to wilt.",
-    "tl": "[MOCK Filipino] To droop or become limp, typically from heat or lack of water, to wilt.",
-    "es": "[MOCK Spanish] To droop or become limp, typically from heat or lack of water, to wilt.",
-    "ja": "[MOCK Japanese] To droop or become limp, typically from heat or lack of water, to wilt.",
-    "zh": "[MOCK Chinese] To droop or become limp, typically from heat or lack of water, to wilt."
+    "tl": "Malanta o lumaylay, karaniwang dahil sa init o kakulangan ng tubig.",
+    "es": "Caerse o marchitarse, típicamente por calor o falta de agua.",
+    "ja": "暑さや水不足でしおれる、ぐったりすること。",
+    "zh": "通常因炎热或缺水而枯萎或发蔫。"
   },
   "pisot": {
     "en": "Not having undergone circumcision, uncircumcised.",
-    "tl": "[MOCK Filipino] Not having undergone circumcision, uncircumcised.",
-    "es": "[MOCK Spanish] Not having undergone circumcision, uncircumcised.",
-    "ja": "[MOCK Japanese] Not having undergone circumcision, uncircumcised.",
-    "zh": "[MOCK Chinese] Not having undergone circumcision, uncircumcised."
+    "tl": "Hindi pa natutuli, supot.",
+    "es": "Que no ha sido circuncidado, incircunciso.",
+    "ja": "割礼を受けていないこと。",
+    "zh": "未行割礼的。"
   },
   "lubot": {
     "en": "The rear end or buttock of a person or animal.",
-    "tl": "[MOCK Filipino] The rear end or buttock of a person or animal.",
-    "es": "[MOCK Spanish] The rear end or buttock of a person or animal.",
-    "ja": "[MOCK Japanese] The rear end or buttock of a person or animal.",
-    "zh": "[MOCK Chinese] The rear end or buttock of a person or animal."
+    "tl": "Ang puwit o likuran ng isang tao o hayop.",
+    "es": "La parte trasera o nalga de una persona o animal.",
+    "ja": "人や動物の後ろの部分、お尻。",
+    "zh": "人或动物的臀部或屁股。"
   },
   "kilid": {
     "en": "The side or edge of an object or area.",
-    "tl": "[MOCK Filipino] The side or edge of an object or area.",
-    "es": "[MOCK Spanish] The side or edge of an object or area.",
-    "ja": "[MOCK Japanese] The side or edge of an object or area.",
-    "zh": "[MOCK Chinese] The side or edge of an object or area."
+    "tl": "Ang gilid o tabi ng isang bagay o lugar.",
+    "es": "El lado o borde de un objeto o área.",
+    "ja": "物や場所の側面または端。",
+    "zh": "物体或区域的侧面或边缘。"
   },
   "bilin": {
     "en": "To leave something behind or to leave a message.",
-    "tl": "[MOCK Filipino] To leave something behind or to leave a message.",
-    "es": "[MOCK Spanish] To leave something behind or to leave a message.",
-    "ja": "[MOCK Japanese] To leave something behind or to leave a message.",
-    "zh": "[MOCK Chinese] To leave something behind or to leave a message."
+    "tl": "Mag-iwan ng isang bagay o mag-iwan ng mensahe.",
+    "es": "Dejar algo atrás o dejar un recado.",
+    "ja": "何かを後に残す、または伝言を残すこと。",
+    "zh": "留下某物或留下一条信息。"
   },
   "kalag": {
     "en": "The soul or spirit of a person.",
-    "tl": "[MOCK Filipino] The soul or spirit of a person.",
-    "es": "[MOCK Spanish] The soul or spirit of a person.",
-    "ja": "[MOCK Japanese] The soul or spirit of a person.",
-    "zh": "[MOCK Chinese] The soul or spirit of a person."
+    "tl": "Ang kaluluwa o espiritu ng isang tao.",
+    "es": "El alma o espíritu de una persona.",
+    "ja": "人の魂または精神。",
+    "zh": "人的灵魂或精神。"
   },
   "tusok": {
     "en": "To poke, pierce, or stab something with a pointed object.",
-    "tl": "[MOCK Filipino] To poke, pierce, or stab something with a pointed object.",
-    "es": "[MOCK Spanish] To poke, pierce, or stab something with a pointed object.",
-    "ja": "[MOCK Japanese] To poke, pierce, or stab something with a pointed object.",
-    "zh": "[MOCK Chinese] To poke, pierce, or stab something with a pointed object."
+    "tl": "Tusukin o iturok ang isang bagay gamit ang matulis na bagay.",
+    "es": "Picar, perforar o apuñalar algo con un objeto puntiagudo.",
+    "ja": "尖ったもので何かを突く、刺すこと。",
+    "zh": "用尖锐物体戳、穿刺或刺伤某物。"
   },
   "tunaw": {
     "en": "To melt or dissolve something.",
-    "tl": "[MOCK Filipino] To melt or dissolve something.",
-    "es": "[MOCK Spanish] To melt or dissolve something.",
-    "ja": "[MOCK Japanese] To melt or dissolve something.",
-    "zh": "[MOCK Chinese] To melt or dissolve something."
+    "tl": "Tunawin o lusawin ang isang bagay.",
+    "es": "Derretir o disolver algo.",
+    "ja": "何かを溶かす、または溶解させること。",
+    "zh": "融化或溶解某物。"
   },
   "taras": {
     "en": "A person's characteristic behavior or attitude, often implying a negative trait.",
-    "tl": "[MOCK Filipino] A person's characteristic behavior or attitude, often implying a negative trait.",
-    "es": "[MOCK Spanish] A person's characteristic behavior or attitude, often implying a negative trait.",
-    "ja": "[MOCK Japanese] A person's characteristic behavior or attitude, often implying a negative trait.",
-    "zh": "[MOCK Chinese] A person's characteristic behavior or attitude, often implying a negative trait."
+    "tl": "Karaniwang ugali o asal ng isang tao, kadalasang may negatibong pahiwatig.",
+    "es": "El comportamiento o actitud característica de alguien, a menudo con un matiz negativo.",
+    "ja": "ある人の特徴的な振る舞いや態度（しばしば否定的な意味合いを持つ）。",
+    "zh": "某人特有的行为或态度，通常带有负面含义。"
   },
   "gugma": {
     "en": "A deep feeling of affection or love.",
-    "tl": "[MOCK Filipino] A deep feeling of affection or love.",
-    "es": "[MOCK Spanish] A deep feeling of affection or love.",
-    "ja": "[MOCK Japanese] A deep feeling of affection or love.",
-    "zh": "[MOCK Chinese] A deep feeling of affection or love."
+    "tl": "Isang malalim na damdamin ng pagmamahal o pag-ibig.",
+    "es": "Un profundo sentimiento de afecto o amor.",
+    "ja": "深い愛情や愛の感情。",
+    "zh": "深厚的爱慕或爱之情。"
   },
   "gusto": {
     "en": "To like or want something.",
@@ -694,10 +694,10 @@
   },
   "tudlo": {
     "en": "To point at something or to teach someone.",
-    "tl": "[MOCK Filipino] To point at something or to teach someone.",
-    "es": "[MOCK Spanish] To point at something or to teach someone.",
-    "ja": "[MOCK Japanese] To point at something or to teach someone.",
-    "zh": "[MOCK Chinese] To point at something or to teach someone."
+    "tl": "Ituro ang isang bagay o turuan ang isang tao.",
+    "es": "Señalar algo o enseñar a alguien.",
+    "ja": "何かを指さす、または誰かに教えること。",
+    "zh": "指向某物或教导某人。"
   },
   "bulto": {
     "en": "A large quantity or bulk of something.",
@@ -708,555 +708,674 @@
   },
   "tunga": {
     "en": "The middle or half of something.",
-    "tl": "[MOCK Filipino] The middle or half of something.",
-    "es": "[MOCK Spanish] The middle or half of something.",
-    "ja": "[MOCK Japanese] The middle or half of something.",
-    "zh": "[MOCK Chinese] The middle or half of something."
+    "tl": "Ang gitna o kalahati ng isang bagay.",
+    "es": "El medio o la mitad de algo.",
+    "ja": "何かの真ん中または半分。",
+    "zh": "某物的中间或一半。"
   },
   "dagan": {
     "en": "To run or move quickly on foot.",
-    "tl": "[MOCK Filipino] To run or move quickly on foot.",
-    "es": "[MOCK Spanish] To run or move quickly on foot.",
-    "ja": "[MOCK Japanese] To run or move quickly on foot.",
-    "zh": "[MOCK Chinese] To run or move quickly on foot."
+    "tl": "Tumakbo o kumilos nang mabilis gamit ang paa.",
+    "es": "Correr o moverse rápidamente a pie.",
+    "ja": "走る、または足で素早く動くこと。",
+    "zh": "奔跑或用脚快速移动。"
   },
   "baylo": {
     "en": "To exchange or trade one thing for another.",
-    "tl": "[MOCK Filipino] To exchange or trade one thing for another.",
-    "es": "[MOCK Spanish] To exchange or trade one thing for another.",
-    "ja": "[MOCK Japanese] To exchange or trade one thing for another.",
-    "zh": "[MOCK Chinese] To exchange or trade one thing for another."
+    "tl": "Makipagpalit ng isang bagay para sa isa pa.",
+    "es": "Intercambiar o trocar una cosa por otra.",
+    "ja": "あるものを別のものと交換すること。",
+    "zh": "用一物交换或交易另一物。"
   },
   "ligon": {
     "en": "Strong, sturdy, or firm.",
-    "tl": "[MOCK Filipino] Strong, sturdy, or firm.",
-    "es": "[MOCK Spanish] Strong, sturdy, or firm.",
-    "ja": "[MOCK Japanese] Strong, sturdy, or firm.",
-    "zh": "[MOCK Chinese] Strong, sturdy, or firm."
+    "tl": "Matibay, matatag, o malakas.",
+    "es": "Fuerte, resistente o firme.",
+    "ja": "強い、頑丈な、またはしっかりした。",
+    "zh": "坚固的、结实的或稳固的。"
   },
   "tamis": {
     "en": "Having a sweet taste.",
-    "tl": "[MOCK Filipino] Having a sweet taste.",
-    "es": "[MOCK Spanish] Having a sweet taste.",
-    "ja": "[MOCK Japanese] Having a sweet taste.",
-    "zh": "[MOCK Chinese] Having a sweet taste."
+    "tl": "May matamis na lasa.",
+    "es": "Que tiene un sabor dulce.",
+    "ja": "甘い味がすること。",
+    "zh": "具有甜味的。"
   },
   "paita": {
     "en": "Having a bitter taste.",
-    "tl": "[MOCK Filipino] Having a bitter taste.",
-    "es": "[MOCK Spanish] Having a bitter taste.",
-    "ja": "[MOCK Japanese] Having a bitter taste.",
-    "zh": "[MOCK Chinese] Having a bitter taste."
+    "tl": "May mapait na lasa.",
+    "es": "Que tiene un sabor amargo.",
+    "ja": "苦い味がすること。",
+    "zh": "具有苦味的。"
   },
   "aslom": {
     "en": "Having a sour or acidic taste.",
-    "tl": "[MOCK Filipino] Having a sour or acidic taste.",
-    "es": "[MOCK Spanish] Having a sour or acidic taste.",
-    "ja": "[MOCK Japanese] Having a sour or acidic taste.",
-    "zh": "[MOCK Chinese] Having a sour or acidic taste."
+    "tl": "May maasim na lasa.",
+    "es": "Que tiene un sabor agrio o ácido.",
+    "ja": "酸っぱい味がすること。",
+    "zh": "具有酸味的。"
   },
   "parat": {
     "en": "Having a salty taste.",
-    "tl": "[MOCK Filipino] Having a salty taste.",
-    "es": "[MOCK Spanish] Having a salty taste.",
-    "ja": "[MOCK Japanese] Having a salty taste.",
-    "zh": "[MOCK Chinese] Having a salty taste."
+    "tl": "May maalat na lasa.",
+    "es": "Que tiene un sabor salado.",
+    "ja": "塩辛い味がすること。",
+    "zh": "具有咸味的。"
   },
   "pirti": {
     "en": "An intensifier meaning very or extremely.",
-    "tl": "[MOCK Filipino] An intensifier meaning very or extremely.",
-    "es": "[MOCK Spanish] An intensifier meaning very or extremely.",
-    "ja": "[MOCK Japanese] An intensifier meaning very or extremely.",
-    "zh": "[MOCK Chinese] An intensifier meaning very or extremely."
+    "tl": "Isang salitang nagpapalakas na nangangahulugang sobra o napaka.",
+    "es": "Un intensificador que significa muy o extremadamente.",
+    "ja": "「とても」や「非常に」を意味する強調語。",
+    "zh": "表示“非常”或“极其”的程度副词。"
   },
   "tubag": {
     "en": "To answer or reply to a question or statement.",
-    "tl": "[MOCK Filipino] To answer or reply to a question or statement.",
-    "es": "[MOCK Spanish] To answer or reply to a question or statement.",
-    "ja": "[MOCK Japanese] To answer or reply to a question or statement.",
-    "zh": "[MOCK Chinese] To answer or reply to a question or statement."
+    "tl": "Sumagot o tumugon sa isang tanong o pahayag.",
+    "es": "Responder o contestar a una pregunta o afirmación.",
+    "ja": "質問や発言に答える、返答すること。",
+    "zh": "回答或答复问题或陈述。"
   },
   "tapok": {
     "en": "To gather or assemble in a group.",
-    "tl": "[MOCK Filipino] To gather or assemble in a group.",
-    "es": "[MOCK Spanish] To gather or assemble in a group.",
-    "ja": "[MOCK Japanese] To gather or assemble in a group.",
-    "zh": "[MOCK Chinese] To gather or assemble in a group."
+    "tl": "Magtipon o magsama-sama sa isang grupo.",
+    "es": "Reunirse o juntarse en un grupo.",
+    "ja": "グループになって集まる、集合すること。",
+    "zh": "聚在一起或集合成一群。"
   },
   "hinay": {
     "en": "Slow in movement or soft in sound.",
-    "tl": "[MOCK Filipino] Slow in movement or soft in sound.",
-    "es": "[MOCK Spanish] Slow in movement or soft in sound.",
-    "ja": "[MOCK Japanese] Slow in movement or soft in sound.",
-    "zh": "[MOCK Chinese] Slow in movement or soft in sound."
+    "tl": "Mabagal sa paggalaw o mahina sa tunog.",
+    "es": "Lento en el movimiento o suave en el sonido.",
+    "ja": "動きが遅い、または音が小さい。",
+    "zh": "动作缓慢或声音轻柔。"
   },
   "maayo": {
     "en": "Good, well, or fine.",
-    "tl": "[MOCK Filipino] Good, well, or fine.",
-    "es": "[MOCK Spanish] Good, well, or fine.",
-    "ja": "[MOCK Japanese] Good, well, or fine.",
-    "zh": "[MOCK Chinese] Good, well, or fine."
-  },
-  "kanusa": {
-    "en": "An interrogative word asking 'when'.",
-    "tl": "[MOCK Filipino] An interrogative word asking 'when'.",
-    "es": "[MOCK Spanish] An interrogative word asking 'when'.",
-    "ja": "[MOCK Japanese] An interrogative word asking 'when'.",
-    "zh": "[MOCK Chinese] An interrogative word asking 'when'."
+    "tl": "Mabuti, maayos, o magaling.",
+    "es": "Bueno, bien o excelente.",
+    "ja": "良い、順調な、または素晴らしい。",
+    "zh": "好的、良好的或不错的。"
   },
   "tagay": {
     "en": "To pour a drink, especially an alcoholic one, for someone.",
-    "tl": "[MOCK Filipino] To pour a drink, especially an alcoholic one, for someone.",
-    "es": "[MOCK Spanish] To pour a drink, especially an alcoholic one, for someone.",
-    "ja": "[MOCK Japanese] To pour a drink, especially an alcoholic one, for someone.",
-    "zh": "[MOCK Chinese] To pour a drink, especially an alcoholic one, for someone."
+    "tl": "Magsalin ng inumin, lalo na ng alak, para sa isang tao.",
+    "es": "Servir una bebida, especialmente alcohólica, para alguien.",
+    "ja": "誰かのために飲み物（特にお酒）を注ぐこと。",
+    "zh": "为某人倒饮料，尤其是酒。"
   },
   "tugpa": {
     "en": "To land, as a bird or an aircraft.",
-    "tl": "[MOCK Filipino] To land, as a bird or an aircraft.",
-    "es": "[MOCK Spanish] To land, as a bird or an aircraft.",
-    "ja": "[MOCK Japanese] To land, as a bird or an aircraft.",
-    "zh": "[MOCK Chinese] To land, as a bird or an aircraft."
+    "tl": "Lumapag, tulad ng ibon o eroplano.",
+    "es": "Aterrizar o posarse, como un ave o un avión.",
+    "ja": "鳥や飛行機が着陸・着地すること。",
+    "zh": "着陆或降落，如鸟或飞机。"
   },
   "bawod": {
     "en": "A wave, typically of water.",
-    "tl": "[MOCK Filipino] A wave, typically of water.",
-    "es": "[MOCK Spanish] A wave, typically of water.",
-    "ja": "[MOCK Japanese] A wave, typically of water.",
-    "zh": "[MOCK Chinese] A wave, typically of water."
+    "tl": "Isang alon, karaniwang sa tubig.",
+    "es": "Una ola, típicamente de agua.",
+    "ja": "波、通常は水の波。",
+    "zh": "波浪，通常指水浪。"
   },
   "dulom": {
     "en": "Dark or characterized by darkness.",
-    "tl": "[MOCK Filipino] Dark or characterized by darkness.",
-    "es": "[MOCK Spanish] Dark or characterized by darkness.",
-    "ja": "[MOCK Japanese] Dark or characterized by darkness.",
-    "zh": "[MOCK Chinese] Dark or characterized by darkness."
+    "tl": "Madilim o puno ng dilim.",
+    "es": "Oscuro o caracterizado por la oscuridad.",
+    "ja": "暗い、または暗闇に包まれた。",
+    "zh": "黑暗的或昏暗的。"
   },
   "bugal": {
     "en": "To mock, tease, or make fun of someone.",
-    "tl": "[MOCK Filipino] To mock, tease, or make fun of someone.",
-    "es": "[MOCK Spanish] To mock, tease, or make fun of someone.",
-    "ja": "[MOCK Japanese] To mock, tease, or make fun of someone.",
-    "zh": "[MOCK Chinese] To mock, tease, or make fun of someone."
+    "tl": "Manuya, mang-asar, o pagtawanan ang isang tao.",
+    "es": "Burlarse, tomar el pelo o reírse de alguien.",
+    "ja": "誰かをからかう、あざ笑うこと。",
+    "zh": "嘲笑、戏弄或取笑某人。"
   },
   "kural": {
     "en": "A structure, typically made of posts and wire or wood, used to enclose an area.",
-    "tl": "[MOCK Filipino] A structure, typically made of posts and wire or wood, used to enclose an area.",
-    "es": "[MOCK Spanish] A structure, typically made of posts and wire or wood, used to enclose an area.",
-    "ja": "[MOCK Japanese] A structure, typically made of posts and wire or wood, used to enclose an area.",
-    "zh": "[MOCK Chinese] A structure, typically made of posts and wire or wood, used to enclose an area."
+    "tl": "Bakod na karaniwang gawa sa poste, alambre, o kahoy upang ikulong ang isang lugar.",
+    "es": "Una cerca o corral hecho de postes, alambre o madera para cerrar un área.",
+    "ja": "区域を囲むために柱や針金、木で作られた柵。",
+    "zh": "通常由柱子、铁丝或木头制成的围栏，用于圈定区域。"
   },
   "buhat": {
     "en": "An action or activity performed by someone.",
-    "tl": "[MOCK Filipino] An action or activity performed by someone.",
-    "es": "[MOCK Spanish] An action or activity performed by someone.",
-    "ja": "[MOCK Japanese] An action or activity performed by someone.",
-    "zh": "[MOCK Chinese] An action or activity performed by someone."
+    "tl": "Isang gawain o kilos na isinagawa ng isang tao.",
+    "es": "Una acción o actividad realizada por alguien.",
+    "ja": "誰かが行う行動や作業。",
+    "zh": "某人所做的行为或工作。"
   },
   "lukat": {
     "en": "To retrieve something by paying a fee or fulfilling a condition.",
-    "tl": "[MOCK Filipino] To retrieve something by paying a fee or fulfilling a condition.",
-    "es": "[MOCK Spanish] To retrieve something by paying a fee or fulfilling a condition.",
-    "ja": "[MOCK Japanese] To retrieve something by paying a fee or fulfilling a condition.",
-    "zh": "[MOCK Chinese] To retrieve something by paying a fee or fulfilling a condition."
+    "tl": "Tubusin o kunin muli ang isang bagay sa pamamagitan ng pagbabayad.",
+    "es": "Recuperar o rescatar algo pagando una tarifa o cumpliendo una condición.",
+    "ja": "料金を払ったり条件を満たしたりして何かを取り戻す・請け出すこと。",
+    "zh": "通过付费或满足条件取回或赎回某物。"
   },
   "hapit": {
     "en": "To pass by or visit a place briefly.",
-    "tl": "[MOCK Filipino] To pass by or visit a place briefly.",
-    "es": "[MOCK Spanish] To pass by or visit a place briefly.",
-    "ja": "[MOCK Japanese] To pass by or visit a place briefly.",
-    "zh": "[MOCK Chinese] To pass by or visit a place briefly."
+    "tl": "Dumaan o bumisita sandali sa isang lugar.",
+    "es": "Pasar por un lugar o visitarlo brevemente.",
+    "ja": "ある場所にちょっと立ち寄ること。",
+    "zh": "顺道经过或短暂拜访某地。"
   },
   "hikap": {
     "en": "To make physical contact with something.",
-    "tl": "[MOCK Filipino] To make physical contact with something.",
-    "es": "[MOCK Spanish] To make physical contact with something.",
-    "ja": "[MOCK Japanese] To make physical contact with something.",
-    "zh": "[MOCK Chinese] To make physical contact with something."
+    "tl": "Hawakan o hipuin ang isang bagay.",
+    "es": "Hacer contacto físico con algo, tocar.",
+    "ja": "何かに手で触れる、接触すること。",
+    "zh": "触摸或接触某物。"
   },
   "labot": {
     "en": "To be involved or concerned with something.",
-    "tl": "[MOCK Filipino] To be involved or concerned with something.",
-    "es": "[MOCK Spanish] To be involved or concerned with something.",
-    "ja": "[MOCK Japanese] To be involved or concerned with something.",
-    "zh": "[MOCK Chinese] To be involved or concerned with something."
+    "tl": "Maging sangkot o may kinalaman sa isang bagay.",
+    "es": "Estar involucrado o relacionado con algo.",
+    "ja": "何かに関与している、関係があること。",
+    "zh": "参与某事或与某事有关。"
   },
   "likay": {
     "en": "To stay away from or prevent something from happening.",
-    "tl": "[MOCK Filipino] To stay away from or prevent something from happening.",
-    "es": "[MOCK Spanish] To stay away from or prevent something from happening.",
-    "ja": "[MOCK Japanese] To stay away from or prevent something from happening.",
-    "zh": "[MOCK Chinese] To stay away from or prevent something from happening."
+    "tl": "Umiwas o pigilan ang isang bagay na mangyari.",
+    "es": "Mantenerse alejado o evitar que algo suceda.",
+    "ja": "何かから離れる、または避けること。",
+    "zh": "避开或防止某事发生。"
   },
   "tikas": {
     "en": "To act dishonestly to gain an advantage.",
-    "tl": "[MOCK Filipino] To act dishonestly to gain an advantage.",
-    "es": "[MOCK Spanish] To act dishonestly to gain an advantage.",
-    "ja": "[MOCK Japanese] To act dishonestly to gain an advantage.",
-    "zh": "[MOCK Chinese] To act dishonestly to gain an advantage."
+    "tl": "Mandaya o kumilos nang hindi tapat upang makalamang.",
+    "es": "Actuar deshonestamente para obtener ventaja, hacer trampa.",
+    "ja": "優位に立つために不正を働く、ごまかすこと。",
+    "zh": "为谋取优势而不诚实行事，作弊。"
   },
   "labay": {
     "en": "To propel something through the air with force.",
-    "tl": "[MOCK Filipino] To propel something through the air with force.",
-    "es": "[MOCK Spanish] To propel something through the air with force.",
-    "ja": "[MOCK Japanese] To propel something through the air with force.",
-    "zh": "[MOCK Chinese] To propel something through the air with force."
+    "tl": "Ihagis o ipukol ang isang bagay nang malakas.",
+    "es": "Lanzar o arrojar algo por el aire con fuerza.",
+    "ja": "何かを勢いよく空中に投げること。",
+    "zh": "用力将某物抛向空中，扔。"
   },
   "sabay": {
     "en": "To go along with someone or something.",
-    "tl": "[MOCK Filipino] To go along with someone or something.",
-    "es": "[MOCK Spanish] To go along with someone or something.",
-    "ja": "[MOCK Japanese] To go along with someone or something.",
-    "zh": "[MOCK Chinese] To go along with someone or something."
+    "tl": "Sumabay o sumama sa isang tao o bagay.",
+    "es": "Ir junto con alguien o algo al mismo tiempo.",
+    "ja": "誰かや何かと一緒に行く、同行すること。",
+    "zh": "与某人或某事一同前往或同步。"
   },
   "tanaw": {
     "en": "To perceive with the eyes.",
-    "tl": "[MOCK Filipino] To perceive with the eyes.",
-    "es": "[MOCK Spanish] To perceive with the eyes.",
-    "ja": "[MOCK Japanese] To perceive with the eyes.",
-    "zh": "[MOCK Chinese] To perceive with the eyes."
+    "tl": "Tumingin o pagmasdan gamit ang mga mata.",
+    "es": "Percibir con los ojos, mirar.",
+    "ja": "目で見る、眺めること。",
+    "zh": "用眼睛看，注视。"
   },
   "pisik": {
     "en": "To scatter small drops of liquid.",
-    "tl": "[MOCK Filipino] To scatter small drops of liquid.",
-    "es": "[MOCK Spanish] To scatter small drops of liquid.",
-    "ja": "[MOCK Japanese] To scatter small drops of liquid.",
-    "zh": "[MOCK Chinese] To scatter small drops of liquid."
+    "tl": "Magtalsik ng maliliit na patak ng likido.",
+    "es": "Esparcir pequeñas gotas de líquido, salpicar.",
+    "ja": "液体の小さな滴を飛び散らせること。",
+    "zh": "溅出小滴液体，飞溅。"
   },
   "lubog": {
     "en": "Not clear or transparent, often referring to liquid.",
-    "tl": "[MOCK Filipino] Not clear or transparent, often referring to liquid.",
-    "es": "[MOCK Spanish] Not clear or transparent, often referring to liquid.",
-    "ja": "[MOCK Japanese] Not clear or transparent, often referring to liquid.",
-    "zh": "[MOCK Chinese] Not clear or transparent, often referring to liquid."
+    "tl": "Malabo o hindi malinaw, kadalasang tumutukoy sa likido.",
+    "es": "No claro o turbio, a menudo referido a un líquido.",
+    "ja": "透明でない、濁った（主に液体について）。",
+    "zh": "不澄清或浑浊的，常指液体。"
   },
   "tunok": {
     "en": "A sharp, pointed projection on a plant.",
-    "tl": "[MOCK Filipino] A sharp, pointed projection on a plant.",
-    "es": "[MOCK Spanish] A sharp, pointed projection on a plant.",
-    "ja": "[MOCK Japanese] A sharp, pointed projection on a plant.",
-    "zh": "[MOCK Chinese] A sharp, pointed projection on a plant."
+    "tl": "Matulis na tinik sa isang halaman.",
+    "es": "Una espina afilada y puntiaguda en una planta.",
+    "ja": "植物の鋭く尖ったトゲ。",
+    "zh": "植物上尖锐的刺。"
   },
   "kunot": {
     "en": "A small ridge or fold in a smooth surface, especially skin.",
-    "tl": "[MOCK Filipino] A small ridge or fold in a smooth surface, especially skin.",
-    "es": "[MOCK Spanish] A small ridge or fold in a smooth surface, especially skin.",
-    "ja": "[MOCK Japanese] A small ridge or fold in a smooth surface, especially skin.",
-    "zh": "[MOCK Chinese] A small ridge or fold in a smooth surface, especially skin."
+    "tl": "Maliit na kulubot o lukot sa makinis na ibabaw, lalo na sa balat.",
+    "es": "Un pequeño pliegue o arruga en una superficie lisa, especialmente la piel.",
+    "ja": "滑らかな表面（特に皮膚）にできる小さなしわやひだ。",
+    "zh": "光滑表面（尤其是皮肤）上的小褶皱或皱纹。"
   },
   "patay": {
     "en": "No longer living.",
-    "tl": "[MOCK Filipino] No longer living.",
-    "es": "[MOCK Spanish] No longer living.",
-    "ja": "[MOCK Japanese] No longer living.",
-    "zh": "[MOCK Chinese] No longer living."
+    "tl": "Wala nang buhay, patay.",
+    "es": "Sin vida, muerto.",
+    "ja": "もはや生きていない、死んだ。",
+    "zh": "不再活着的，死亡的。"
   },
   "hawid": {
     "en": "To keep or retain something in one's hand or possession.",
-    "tl": "[MOCK Filipino] To keep or retain something in one's hand or possession.",
-    "es": "[MOCK Spanish] To keep or retain something in one's hand or possession.",
-    "ja": "[MOCK Japanese] To keep or retain something in one's hand or possession.",
-    "zh": "[MOCK Chinese] To keep or retain something in one's hand or possession."
+    "tl": "Hawakan o panatilihin ang isang bagay sa kamay.",
+    "es": "Sostener o retener algo en la mano o posesión.",
+    "ja": "何かを手で持つ、または保持すること。",
+    "zh": "用手握住或保留某物。"
   },
   "hawig": {
     "en": "To bear a resemblance or likeness to something or someone.",
-    "tl": "[MOCK Filipino] To bear a resemblance or likeness to something or someone.",
-    "es": "[MOCK Spanish] To bear a resemblance or likeness to something or someone.",
-    "ja": "[MOCK Japanese] To bear a resemblance or likeness to something or someone.",
-    "zh": "[MOCK Chinese] To bear a resemblance or likeness to something or someone."
+    "tl": "May pagkakahawig o pagkakatulad sa isang bagay o tao.",
+    "es": "Guardar parecido o semejanza con algo o alguien.",
+    "ja": "何かや誰かに似ていること、類似していること。",
+    "zh": "与某物或某人有相似之处。"
   },
   "iring": {
     "en": "A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws.",
-    "tl": "[MOCK Filipino] A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws.",
-    "es": "[MOCK Spanish] A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws.",
-    "ja": "[MOCK Japanese] A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws.",
-    "zh": "[MOCK Chinese] A small domesticated carnivorous mammal with soft fur, a short snout, and retractable claws."
+    "tl": "Pusa, isang maliit na hayop na inaalagaan sa bahay.",
+    "es": "Un gato, un pequeño mamífero doméstico.",
+    "ja": "ネコ、柔らかく短い毛と引っ込む爪を持つ小さな家畜。",
+    "zh": "猫，一种小型驯养哺乳动物。"
   },
   "bitin": {
     "en": "A legless reptile with a long, scaly body.",
-    "tl": "[MOCK Filipino] A legless reptile with a long, scaly body.",
-    "es": "[MOCK Spanish] A legless reptile with a long, scaly body.",
-    "ja": "[MOCK Japanese] A legless reptile with a long, scaly body.",
-    "zh": "[MOCK Chinese] A legless reptile with a long, scaly body."
+    "tl": "Ahas, isang reptilyang walang paa at may mahabang katawang may kaliskis.",
+    "es": "Una serpiente, un reptil sin patas con un cuerpo largo y escamoso.",
+    "ja": "ヘビ、脚がなく鱗に覆われた長い体を持つ爬虫類。",
+    "zh": "蛇，一种没有腿、身体细长且有鳞片的爬行动物。"
   },
   "gitik": {
     "en": "To lightly touch or stroke a part of the body in a way that causes a tingling sensation and often laughter.",
-    "tl": "[MOCK Filipino] To lightly touch or stroke a part of the body in a way that causes a tingling sensation and often laughter.",
-    "es": "[MOCK Spanish] To lightly touch or stroke a part of the body in a way that causes a tingling sensation and often laughter.",
-    "ja": "[MOCK Japanese] To lightly touch or stroke a part of the body in a way that causes a tingling sensation and often laughter.",
-    "zh": "[MOCK Chinese] To lightly touch or stroke a part of the body in a way that causes a tingling sensation and often laughter."
+    "tl": "Kilitiin o marahang haplusin ang bahagi ng katawan na nagdudulot ng tawa.",
+    "es": "Hacer cosquillas tocando suavemente una parte del cuerpo.",
+    "ja": "くすぐったい感覚や笑いを引き起こすように体の部分を軽く触ること。",
+    "zh": "轻触身体某部位以引起发痒感并常使人发笑，挠痒。"
   },
   "hagok": {
     "en": "To make a rough, hoarse sound while sleeping.",
-    "tl": "[MOCK Filipino] To make a rough, hoarse sound while sleeping.",
-    "es": "[MOCK Spanish] To make a rough, hoarse sound while sleeping.",
-    "ja": "[MOCK Japanese] To make a rough, hoarse sound while sleeping.",
-    "zh": "[MOCK Chinese] To make a rough, hoarse sound while sleeping."
+    "tl": "Humilik o gumawa ng magaspang na tunog habang natutulog.",
+    "es": "Roncar, hacer un sonido áspero y ronco al dormir.",
+    "ja": "寝ている間に大きないびきをかくこと。",
+    "zh": "睡觉时发出粗糙嘶哑的声音，打鼾。"
   },
   "tagok": {
     "en": "The fluid that circulates in vascular plants, carrying nutrients.",
-    "tl": "[MOCK Filipino] The fluid that circulates in vascular plants, carrying nutrients.",
-    "es": "[MOCK Spanish] The fluid that circulates in vascular plants, carrying nutrients.",
-    "ja": "[MOCK Japanese] The fluid that circulates in vascular plants, carrying nutrients.",
-    "zh": "[MOCK Chinese] The fluid that circulates in vascular plants, carrying nutrients."
+    "tl": "Dagtang dumadaloy sa loob ng mga halaman.",
+    "es": "La savia que circula en las plantas, transportando nutrientes.",
+    "ja": "植物の中を循環し栄養を運ぶ樹液。",
+    "zh": "在维管植物中循环并输送养分的汁液，树液。"
   },
   "bagok": {
     "en": "To strike someone's head with a blunt object.",
-    "tl": "[MOCK Filipino] To strike someone's head with a blunt object.",
-    "es": "[MOCK Spanish] To strike someone's head with a blunt object.",
-    "ja": "[MOCK Japanese] To strike someone's head with a blunt object.",
-    "zh": "[MOCK Chinese] To strike someone's head with a blunt object."
+    "tl": "Paluin o hampasin ang ulo ng isang tao ng matigas na bagay.",
+    "es": "Golpear la cabeza de alguien con un objeto contundente.",
+    "ja": "鈍器で誰かの頭を叩く・ぶつけること。",
+    "zh": "用钝器击打某人的头部。"
   },
   "tunob": {
     "en": "To place one's foot on something.",
-    "tl": "[MOCK Filipino] To place one's foot on something.",
-    "es": "[MOCK Spanish] To place one's foot on something.",
-    "ja": "[MOCK Japanese] To place one's foot on something.",
-    "zh": "[MOCK Chinese] To place one's foot on something."
+    "tl": "Tumapak o ilagay ang paa sa isang bagay.",
+    "es": "Poner el pie sobre algo, pisar.",
+    "ja": "何かのうえに足を置く、踏むこと。",
+    "zh": "将脚踩在某物上，踩踏。"
   },
   "bunot": {
     "en": "To pull something out, often referring to a coconut husk.",
-    "tl": "[MOCK Filipino] To pull something out, often referring to a coconut husk.",
-    "es": "[MOCK Spanish] To pull something out, often referring to a coconut husk.",
-    "ja": "[MOCK Japanese] To pull something out, often referring to a coconut husk.",
-    "zh": "[MOCK Chinese] To pull something out, often referring to a coconut husk."
+    "tl": "Bunutin o hilahin palabas, o kaya ay bunot ng niyog.",
+    "es": "Arrancar o sacar tirando, o la cáscara fibrosa del coco.",
+    "ja": "引き抜くこと、またはヤシの実の殻の繊維を指す。",
+    "zh": "拔出或拉出，常指椰子壳纤维。"
   },
   "butod": {
     "en": "Swollen or distended, often due to gas or fluid.",
-    "tl": "[MOCK Filipino] Swollen or distended, often due to gas or fluid.",
-    "es": "[MOCK Spanish] Swollen or distended, often due to gas or fluid.",
-    "ja": "[MOCK Japanese] Swollen or distended, often due to gas or fluid.",
-    "zh": "[MOCK Chinese] Swollen or distended, often due to gas or fluid."
+    "tl": "Namamaga o lobo, kadalasang dahil sa hangin o likido.",
+    "es": "Hinchado o distendido, a menudo por gas o líquido.",
+    "ja": "ガスや液体によって膨張した、腫れた。",
+    "zh": "因气体或液体而肿胀或膨胀的。"
   },
   "pusit": {
     "en": "A marine cephalopod with a long, tapered body, eight arms, and two longer tentacles.",
-    "tl": "[MOCK Filipino] A marine cephalopod with a long, tapered body, eight arms, and two longer tentacles.",
-    "es": "[MOCK Spanish] A marine cephalopod with a long, tapered body, eight arms, and two longer tentacles.",
-    "ja": "[MOCK Japanese] A marine cephalopod with a long, tapered body, eight arms, and two longer tentacles.",
-    "zh": "[MOCK Chinese] A marine cephalopod with a long, tapered body, eight arms, and two longer tentacles."
+    "tl": "Pusit, isang lamang-dagat na may walong galamay.",
+    "es": "Un calamar, un cefalópodo marino con ocho brazos y dos tentáculos largos.",
+    "ja": "イカ、8本の腕と2本の長い触手を持つ海洋軟体動物。",
+    "zh": "鱿鱼，一种具有八只腕足和两条长触手的海洋头足类动物。"
   },
   "ilong": {
     "en": "The part of the face or head through which an animal or human breathes and smells.",
-    "tl": "[MOCK Filipino] The part of the face or head through which an animal or human breathes and smells.",
-    "es": "[MOCK Spanish] The part of the face or head through which an animal or human breathes and smells.",
-    "ja": "[MOCK Japanese] The part of the face or head through which an animal or human breathes and smells.",
-    "zh": "[MOCK Chinese] The part of the face or head through which an animal or human breathes and smells."
+    "tl": "Ilong, ang bahagi ng mukha na ginagamit sa paghinga at pang-amoy.",
+    "es": "La nariz, la parte del rostro por la que respira y huele un ser.",
+    "ja": "鼻、呼吸やにおいを嗅ぐための顔の部分。",
+    "zh": "鼻子，脸部用于呼吸和嗅觉的器官。"
   },
   "kilay": {
     "en": "The strip of hair growing on the ridge above a person's eye.",
-    "tl": "[MOCK Filipino] The strip of hair growing on the ridge above a person's eye.",
-    "es": "[MOCK Spanish] The strip of hair growing on the ridge above a person's eye.",
-    "ja": "[MOCK Japanese] The strip of hair growing on the ridge above a person's eye.",
-    "zh": "[MOCK Chinese] The strip of hair growing on the ridge above a person's eye."
+    "tl": "Kilay, ang hanay ng buhok sa ibabaw ng mata.",
+    "es": "La ceja, la franja de pelo sobre el ojo.",
+    "ja": "眉、目の上の隆起に生える毛。",
+    "zh": "眉毛，长在眼眶上方的一排毛发。"
   },
   "putol": {
     "en": "To cut off.",
-    "tl": "[MOCK Filipino] To cut off.",
-    "es": "[MOCK Spanish] To cut off.",
-    "ja": "[MOCK Japanese] To cut off.",
-    "zh": "[MOCK Chinese] To cut off."
+    "tl": "Putulin o paghiwalayin.",
+    "es": "Cortar o separar.",
+    "ja": "切り落とす、切断すること。",
+    "zh": "切断或剪断。"
   },
   "sagad": {
     "en": "Common or usual.",
-    "tl": "[MOCK Filipino] Common or usual.",
-    "es": "[MOCK Spanish] Common or usual.",
-    "ja": "[MOCK Japanese] Common or usual.",
-    "zh": "[MOCK Chinese] Common or usual."
+    "tl": "Karaniwan o madalas mangyari.",
+    "es": "Común o habitual.",
+    "ja": "一般的な、またはいつもの。",
+    "zh": "常见的或平常的。"
   },
   "kumot": {
     "en": "A blanket.",
-    "tl": "[MOCK Filipino] A blanket.",
-    "es": "[MOCK Spanish] A blanket.",
-    "ja": "[MOCK Japanese] A blanket.",
-    "zh": "[MOCK Chinese] A blanket."
+    "tl": "Isang kumot.",
+    "es": "Una manta o cobija.",
+    "ja": "毛布。",
+    "zh": "一条毯子或被子。"
   },
   "sakay": {
     "en": "To ride a vehicle.",
-    "tl": "[MOCK Filipino] To ride a vehicle.",
-    "es": "[MOCK Spanish] To ride a vehicle.",
-    "ja": "[MOCK Japanese] To ride a vehicle.",
-    "zh": "[MOCK Chinese] To ride a vehicle."
+    "tl": "Sumakay sa isang sasakyan.",
+    "es": "Subir a un vehículo o viajar en él.",
+    "ja": "乗り物に乗ること。",
+    "zh": "乘坐交通工具。"
   },
   "tinaw": {
     "en": "To clarify.",
-    "tl": "[MOCK Filipino] To clarify.",
-    "es": "[MOCK Spanish] To clarify.",
-    "ja": "[MOCK Japanese] To clarify.",
-    "zh": "[MOCK Chinese] To clarify."
+    "tl": "Linawin o gawing malinaw.",
+    "es": "Aclarar o clarificar.",
+    "ja": "明確にする、澄ませること。",
+    "zh": "澄清或使清楚。"
   },
   "kusog": {
     "en": "Strong or fast.",
-    "tl": "[MOCK Filipino] Strong or fast.",
-    "es": "[MOCK Spanish] Strong or fast.",
-    "ja": "[MOCK Japanese] Strong or fast.",
-    "zh": "[MOCK Chinese] Strong or fast."
+    "tl": "Malakas o mabilis.",
+    "es": "Fuerte o rápido.",
+    "ja": "強い、または速い。",
+    "zh": "强壮的或快速的。"
   },
   "layoa": {
     "en": "Far or distant.",
-    "tl": "[MOCK Filipino] Far or distant.",
-    "es": "[MOCK Spanish] Far or distant.",
-    "ja": "[MOCK Japanese] Far or distant.",
-    "zh": "[MOCK Chinese] Far or distant."
+    "tl": "Malayo.",
+    "es": "Lejano o distante.",
+    "ja": "遠い、または離れた。",
+    "zh": "遥远的或距离远的。"
   },
   "hamis": {
     "en": "Smooth.",
-    "tl": "[MOCK Filipino] Smooth.",
-    "es": "[MOCK Spanish] Smooth.",
-    "ja": "[MOCK Japanese] Smooth.",
-    "zh": "[MOCK Chinese] Smooth."
+    "tl": "Makinis.",
+    "es": "Suave o liso.",
+    "ja": "滑らかな。",
+    "zh": "光滑的或平滑的。"
   },
   "pahid": {
     "en": "To wipe.",
-    "tl": "[MOCK Filipino] To wipe.",
-    "es": "[MOCK Spanish] To wipe.",
-    "ja": "[MOCK Japanese] To wipe.",
-    "zh": "[MOCK Chinese] To wipe."
+    "tl": "Punasan o pahiran.",
+    "es": "Limpiar pasando un paño, frotar o untar.",
+    "ja": "拭く、または塗りつけること。",
+    "zh": "擦拭或涂抹。"
   },
   "buaka": {
     "en": "To break something.",
-    "tl": "[MOCK Filipino] To break something.",
-    "es": "[MOCK Spanish] To break something.",
-    "ja": "[MOCK Japanese] To break something.",
-    "zh": "[MOCK Chinese] To break something."
+    "tl": "Basagin o sirain ang isang bagay.",
+    "es": "Romper o quebrar algo.",
+    "ja": "何かを割る、壊すこと。",
+    "zh": "打破或弄碎某物。"
   },
   "burak": {
     "en": "A flower.",
-    "tl": "[MOCK Filipino] A flower.",
-    "es": "[MOCK Spanish] A flower.",
-    "ja": "[MOCK Japanese] A flower.",
-    "zh": "[MOCK Chinese] A flower."
+    "tl": "Isang bulaklak.",
+    "es": "Una flor.",
+    "ja": "花。",
+    "zh": "一朵花。"
   },
   "ambak": {
     "en": "To jump.",
-    "tl": "[MOCK Filipino] To jump.",
-    "es": "[MOCK Spanish] To jump.",
-    "ja": "[MOCK Japanese] To jump.",
-    "zh": "[MOCK Chinese] To jump."
+    "tl": "Tumalon.",
+    "es": "Saltar o brincar.",
+    "ja": "跳ぶ、ジャンプすること。",
+    "zh": "跳跃。"
   },
   "lukso": {
     "en": "To leap.",
-    "tl": "[MOCK Filipino] To leap.",
-    "es": "[MOCK Spanish] To leap.",
-    "ja": "[MOCK Japanese] To leap.",
-    "zh": "[MOCK Chinese] To leap."
+    "tl": "Lumundag o tumalon nang mataas.",
+    "es": "Dar un salto o brinco.",
+    "ja": "跳躍する、飛び跳ねること。",
+    "zh": "腾跃或大步跳跃。"
   },
   "burot": {
     "en": "Bloated or swollen.",
-    "tl": "[MOCK Filipino] Bloated or swollen.",
-    "es": "[MOCK Spanish] Bloated or swollen.",
-    "ja": "[MOCK Japanese] Bloated or swollen.",
-    "zh": "[MOCK Chinese] Bloated or swollen."
+    "tl": "Namamaga, umbok, o puno ng hangin.",
+    "es": "Hinchado o inflado.",
+    "ja": "膨れ上がった、または腫れた。",
+    "zh": "膨胀的或鼓起的。"
   },
   "kuyos": {
     "en": "To shrink or shrivel.",
-    "tl": "[MOCK Filipino] To shrink or shrivel.",
-    "es": "[MOCK Spanish] To shrink or shrivel.",
-    "ja": "[MOCK Japanese] To shrink or shrivel.",
-    "zh": "[MOCK Chinese] To shrink or shrivel."
+    "tl": "Umurong, lumiit, o manguluntoy.",
+    "es": "Encogerse o arrugarse.",
+    "ja": "縮む、またはしぼむこと。",
+    "zh": "缩小或萎缩。"
   },
   "huyos": {
     "en": "To deflate or subside.",
-    "tl": "[MOCK Filipino] To deflate or subside.",
-    "es": "[MOCK Spanish] To deflate or subside.",
-    "ja": "[MOCK Japanese] To deflate or subside.",
-    "zh": "[MOCK Chinese] To deflate or subside."
+    "tl": "Mawalan ng hangin o humupa.",
+    "es": "Desinflarse o disminuir.",
+    "ja": "しぼむ、または収まること。",
+    "zh": "泄气或消退。"
   },
   "tubos": {
     "en": "To redeem or pay off.",
-    "tl": "[MOCK Filipino] To redeem or pay off.",
-    "es": "[MOCK Spanish] To redeem or pay off.",
-    "ja": "[MOCK Japanese] To redeem or pay off.",
-    "zh": "[MOCK Chinese] To redeem or pay off."
+    "tl": "Tubusin o bayaran ang pagkakautang.",
+    "es": "Redimir o pagar por completo.",
+    "ja": "買い戻す、または返済すること。",
+    "zh": "赎回或还清。"
   },
   "tubig": {
     "en": "Water.",
-    "tl": "[MOCK Filipino] Water.",
-    "es": "[MOCK Spanish] Water.",
-    "ja": "[MOCK Japanese] Water.",
-    "zh": "[MOCK Chinese] Water."
+    "tl": "Tubig.",
+    "es": "Agua.",
+    "ja": "水。",
+    "zh": "水。"
   },
   "putos": {
     "en": "To wrap.",
-    "tl": "[MOCK Filipino] To wrap.",
-    "es": "[MOCK Spanish] To wrap.",
-    "ja": "[MOCK Japanese] To wrap.",
-    "zh": "[MOCK Chinese] To wrap."
+    "tl": "Balutin.",
+    "es": "Envolver o empaquetar.",
+    "ja": "包むこと。",
+    "zh": "包裹。"
   },
   "sabak": {
     "en": "A lap, as in a person's lap.",
-    "tl": "[MOCK Filipino] A lap, as in a person's lap.",
-    "es": "[MOCK Spanish] A lap, as in a person's lap.",
-    "ja": "[MOCK Japanese] A lap, as in a person's lap.",
-    "zh": "[MOCK Chinese] A lap, as in a person's lap."
+    "tl": "Kandungan, tulad ng kandungan ng isang tao.",
+    "es": "El regazo de una persona.",
+    "ja": "膝の上（人の膝）。",
+    "zh": "膝上，指人的大腿面。"
   },
   "balik": {
     "en": "To return or go back.",
-    "tl": "[MOCK Filipino] To return or go back.",
-    "es": "[MOCK Spanish] To return or go back.",
-    "ja": "[MOCK Japanese] To return or go back.",
-    "zh": "[MOCK Chinese] To return or go back."
+    "tl": "Bumalik.",
+    "es": "Volver o regresar.",
+    "ja": "戻る、または帰ること。",
+    "zh": "返回或回去。"
   },
   "tabok": {
     "en": "To cross a path or street.",
-    "tl": "[MOCK Filipino] To cross a path or street.",
-    "es": "[MOCK Spanish] To cross a path or street.",
-    "ja": "[MOCK Japanese] To cross a path or street.",
-    "zh": "[MOCK Chinese] To cross a path or street."
+    "tl": "Tumawid sa daan o kalye.",
+    "es": "Cruzar un camino o una calle.",
+    "ja": "道や通りを横切ること。",
+    "zh": "横穿小路或街道。"
   },
   "kulto": {
     "en": "A cult.",
-    "tl": "[MOCK Filipino] A cult.",
-    "es": "[MOCK Spanish] A cult.",
-    "ja": "[MOCK Japanese] A cult.",
-    "zh": "[MOCK Chinese] A cult."
+    "tl": "Isang kulto.",
+    "es": "Una secta o culto.",
+    "ja": "カルト（新興・熱狂的集団）。",
+    "zh": "邪教或崇拜团体。"
   },
   "hatag": {
     "en": "To give.",
-    "tl": "[MOCK Filipino] To give.",
-    "es": "[MOCK Spanish] To give.",
-    "ja": "[MOCK Japanese] To give.",
-    "zh": "[MOCK Chinese] To give."
+    "tl": "Magbigay.",
+    "es": "Dar o entregar.",
+    "ja": "与えること。",
+    "zh": "给予。"
   },
   "panos": {
     "en": "Stale or spoiled, usually referring to food.",
-    "tl": "[MOCK Filipino] Stale or spoiled, usually referring to food.",
-    "es": "[MOCK Spanish] Stale or spoiled, usually referring to food.",
-    "ja": "[MOCK Japanese] Stale or spoiled, usually referring to food.",
-    "zh": "[MOCK Chinese] Stale or spoiled, usually referring to food."
+    "tl": "Panis o sira na, karaniwang tumutukoy sa pagkain.",
+    "es": "Rancio o echado a perder, generalmente referido a la comida.",
+    "ja": "傷んだ、または腐った（通常は食べ物について）。",
+    "zh": "变质的或馊了的，通常指食物。"
   },
   "banga": {
     "en": "A jar or pot.",
-    "tl": "[MOCK Filipino] A jar or pot.",
-    "es": "[MOCK Spanish] A jar or pot.",
-    "ja": "[MOCK Japanese] A jar or pot.",
-    "zh": "[MOCK Chinese] A jar or pot."
+    "tl": "Isang banga o palayok.",
+    "es": "Una jarra o vasija de barro.",
+    "ja": "つぼ、またはかめ。",
+    "zh": "坛子或罐子。"
   },
   "tuyok": {
     "en": "To turn or spin.",
-    "tl": "[MOCK Filipino] To turn or spin.",
-    "es": "[MOCK Spanish] To turn or spin.",
-    "ja": "[MOCK Japanese] To turn or spin.",
-    "zh": "[MOCK Chinese] To turn or spin."
+    "tl": "Umikot o paikutin.",
+    "es": "Girar o dar vueltas.",
+    "ja": "回る、または回転すること。",
+    "zh": "转动或旋转。"
   },
   "kugos": {
     "en": "To carry a child in one's arms.",
-    "tl": "[MOCK Filipino] To carry a child in one's arms.",
-    "es": "[MOCK Spanish] To carry a child in one's arms.",
-    "ja": "[MOCK Japanese] To carry a child in one's arms.",
-    "zh": "[MOCK Chinese] To carry a child in one's arms."
+    "tl": "Kargahin ang bata sa bisig.",
+    "es": "Cargar a un niño en brazos.",
+    "ja": "子どもを腕に抱くこと。",
+    "zh": "将孩子抱在怀里。"
   },
   "supot": {
     "en": "A bag, often a plastic bag.",
-    "tl": "[MOCK Filipino] A bag, often a plastic bag.",
-    "es": "[MOCK Spanish] A bag, often a plastic bag.",
-    "ja": "[MOCK Japanese] A bag, often a plastic bag.",
-    "zh": "[MOCK Chinese] A bag, often a plastic bag."
+    "tl": "Isang supot o plastik na bag.",
+    "es": "Una bolsa, a menudo de plástico.",
+    "ja": "袋、特にビニール袋。",
+    "zh": "袋子，常指塑料袋。"
   },
   "dumog": {
     "en": "To wrestle.",
-    "tl": "[MOCK Filipino] To wrestle.",
-    "es": "[MOCK Spanish] To wrestle.",
-    "ja": "[MOCK Japanese] To wrestle.",
-    "zh": "[MOCK Chinese] To wrestle."
+    "tl": "Makipagbuno.",
+    "es": "Luchar cuerpo a cuerpo.",
+    "ja": "取っ組み合いをする、レスリングすること。",
+    "zh": "摔跤或扭打。"
+  },
+  "dagom": {
+    "en": "A needle, typically used for sewing.",
+    "tl": "Karayom, karaniwang ginagamit sa pananahi.",
+    "es": "Una aguja, utilizada normalmente para coser.",
+    "ja": "針、通常は裁縫に使われるもの。",
+    "zh": "针，通常用于缝纫。"
+  },
+  "lagom": {
+    "en": "Dark-colored, dark-skinned, or bruised.",
+    "tl": "Maitim, kayumangging madilim, o may pasa.",
+    "es": "De color oscuro, de piel oscura o amoratado.",
+    "ja": "暗い色の、肌が浅黒い、またはあざができた。",
+    "zh": "深色的、肤色较深的或淤青的。"
+  },
+  "halok": {
+    "en": "A kiss, or the act of kissing.",
+    "tl": "Halik, o ang paghalik.",
+    "es": "Un beso, o el acto de besar.",
+    "ja": "キス、またはキスをすること。",
+    "zh": "吻，或亲吻的动作。"
+  },
+  "lakaw": {
+    "en": "To walk, or to leave for somewhere.",
+    "tl": "Maglakad, o umalis patungo sa isang lugar.",
+    "es": "Caminar, o salir hacia algún lugar.",
+    "ja": "歩くこと、またはどこかへ出かけること。",
+    "zh": "走路，或动身去某地。"
+  },
+  "humok": {
+    "en": "Soft, tender, or easy to press.",
+    "tl": "Malambot.",
+    "es": "Suave o blando.",
+    "ja": "柔らかい、またはしなやかな。",
+    "zh": "柔软的或松软的。"
+  },
+  "hubog": {
+    "en": "Drunk or intoxicated.",
+    "tl": "Lasing o lango sa alak.",
+    "es": "Borracho o ebrio.",
+    "ja": "酔っている、または酩酊状態の。",
+    "zh": "喝醉的或醉酒的。"
+  },
+  "inoma": {
+    "en": "Drink it (an imperative command).",
+    "tl": "Inumin mo.",
+    "es": "Bébelo. (Una orden imperativa)",
+    "ja": "それを飲め。（命令形）",
+    "zh": "把它喝掉。（祈使命令）"
+  },
+  "inomi": {
+    "en": "Drink from it or take a sip (an imperative command).",
+    "tl": "Inuman mo o uminom ka nito.",
+    "es": "Bebe de ello. (Una orden imperativa)",
+    "ja": "それから飲め。（命令形）",
+    "zh": "喝一点这个。（祈使命令）"
+  },
+  "butoy": {
+    "en": "A blister, welt, or small swelling on the skin.",
+    "tl": "Paltos o maliit na bukol sa balat.",
+    "es": "Una ampolla o pequeña hinchazón en la piel.",
+    "ja": "皮膚にできた水ぶくれや小さな腫れ。",
+    "zh": "皮肤上的水泡或小肿块。"
+  },
+  "katag": {
+    "en": "Scattered, spread out, or dispersed.",
+    "tl": "Kalat o nakakalat.",
+    "es": "Esparcido o disperso.",
+    "ja": "散らばった、または分散した。",
+    "zh": "分散的或四散的。"
+  },
+  "kabag": {
+    "en": "Bloating or trapped gas in the stomach.",
+    "tl": "Kabag o hangin sa tiyan.",
+    "es": "Hinchazón o gases en el estómago.",
+    "ja": "お腹の張りやガスだまり。",
+    "zh": "胃胀气或腹胀。"
+  },
+  "busok": {
+    "en": "Plump, firm, or full-bodied.",
+    "tl": "Matipuno, siksik, o malusog ang pangangatawan.",
+    "es": "Rollizo, firme o robusto.",
+    "ja": "ふっくらとした、引き締まった、または丈夫な。",
+    "zh": "饱满的、结实的或丰满的。"
+  },
+  "batak": {
+    "en": "To pull up, hoist, or draw upward.",
+    "tl": "Hilahin pataas o itaas.",
+    "es": "Tirar hacia arriba o izar.",
+    "ja": "引き上げること、または巻き上げること。",
+    "zh": "向上拉、吊起或挽起。"
+  },
+  "lakra": {
+    "en": "A mark, trace, imprint, or stain left behind.",
+    "tl": "Bakas, marka, o mantsang naiwan.",
+    "es": "Una marca, huella o mancha dejada atrás.",
+    "ja": "残された跡、痕跡、またはしみ。",
+    "zh": "留下的痕迹、印记或污渍。"
+  },
+  "gupit": {
+    "en": "To cut with scissors, or a haircut.",
+    "tl": "Gupit, o paggupit gamit ang gunting.",
+    "es": "Cortar con tijeras, o un corte de pelo.",
+    "ja": "はさみで切ること、または散髪。",
+    "zh": "用剪刀剪，或理发。"
+  },
+  "patag": {
+    "en": "Flat, level, or an open plain.",
+    "tl": "Patag o pantay na lupa.",
+    "es": "Plano, nivelado o una llanura.",
+    "ja": "平らな、水平な、または平野。",
+    "zh": "平坦的、平整的或平原。"
+  },
+  "bakho": {
+    "en": "To sob or weep loudly.",
+    "tl": "Humagulgol o umiyak nang malakas.",
+    "es": "Sollozar o llorar desconsoladamente.",
+    "ja": "すすり泣くこと、または声を上げて泣くこと。",
+    "zh": "抽泣或放声哭泣。"
+  },
+  "kanusa": {
+    "en": "An interrogative word asking 'when'.",
+    "tl": "Salitang pananong na nangangahulugang 'kailan'.",
+    "es": "Una palabra interrogativa que pregunta 'cuándo'.",
+    "ja": "「いつ」を尋ねる疑問詞。",
+    "zh": "表示“什么时候”的疑问词。"
   }
 }

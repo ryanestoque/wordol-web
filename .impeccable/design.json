@@ -49,14 +49,14 @@
       "ash-neutral": {
         "role": "neutral",
         "displayName": "Ash Neutral",
-        "canonical": "oklch(0.556 0 0)",
-        "tonalRamp": ["oklch(0.18 0 0)", "oklch(0.28 0 0)", "oklch(0.40 0 0)", "oklch(0.556 0 0)", "oklch(0.68 0 0)", "oklch(0.79 0 0)", "oklch(0.89 0 0)", "oklch(0.96 0 0)"]
+        "canonical": "oklch(0.51 0 0)",
+        "tonalRamp": ["oklch(0.18 0 0)", "oklch(0.28 0 0)", "oklch(0.40 0 0)", "oklch(0.51 0 0)", "oklch(0.65 0 0)", "oklch(0.77 0 0)", "oklch(0.88 0 0)", "oklch(0.96 0 0)"]
       },
       "grid-hairline": {
         "role": "neutral",
         "displayName": "Grid Hairline",
-        "canonical": "#d4d4d4",
-        "tonalRamp": ["#262626", "#404040", "#595959", "#787878", "#999999", "#b8b8b8", "#d4d4d4", "#f0f0f0"]
+        "canonical": "oklch(0.64 0 0)",
+        "tonalRamp": ["oklch(0.22 0 0)", "oklch(0.35 0 0)", "oklch(0.51 0 0)", "oklch(0.64 0 0)", "oklch(0.74 0 0)", "oklch(0.83 0 0)", "oklch(0.91 0 0)", "oklch(0.97 0 0)"]
       },
       "dark-canvas": {
         "role": "neutral",
@@ -91,14 +91,14 @@
       "dark-grid-hairline": {
         "role": "neutral",
         "displayName": "Dark Grid Hairline",
-        "canonical": "#404040",
-        "tonalRamp": ["#1f1f1f", "#404040", "#5c5c5c", "#787878", "#949494", "#b3b3b3", "#d4d4d4", "#ededed"]
+        "canonical": "oklch(0.51 0 0)",
+        "tonalRamp": ["oklch(0.19 0 0)", "oklch(0.31 0 0)", "oklch(0.41 0 0)", "oklch(0.51 0 0)", "oklch(0.64 0 0)", "oklch(0.76 0 0)", "oklch(0.87 0 0)", "oklch(0.95 0 0)"]
       },
       "destructive-red": {
         "role": "tertiary",
         "displayName": "Destructive Red",
-        "canonical": "oklch(0.577 0.245 27.325)",
-        "tonalRamp": ["oklch(0.24 0.11 27)", "oklch(0.36 0.16 27)", "oklch(0.48 0.21 27)", "oklch(0.577 0.245 27.325)", "oklch(0.68 0.20 27)", "oklch(0.78 0.14 27)", "oklch(0.88 0.07 27)", "oklch(0.95 0.03 27)"]
+        "canonical": "oklch(0.505 0.213 27.518)",
+        "tonalRamp": ["oklch(0.24 0.11 27)", "oklch(0.36 0.16 27)", "oklch(0.44 0.19 27)", "oklch(0.505 0.213 27.518)", "oklch(0.64 0.20 27)", "oklch(0.76 0.165 22)", "oklch(0.88 0.07 27)", "oklch(0.95 0.03 27)"]
       }
     },
     "typographyMeta": {
@@ -216,15 +216,15 @@
       "refersTo": "search-input",
       "description": "Outlined search bar with leading magnifying glass for filtering Bisaya words.",
       "html": "<div class=\"ds-search-wrap\"><svg class=\"ds-search-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input type=\"text\" class=\"ds-search-input\" placeholder=\"Search words...\" aria-label=\"Search Bisaya words\" /></div>",
-      "css": ".ds-search-wrap { position: relative; width: 100%; max-width: 360px; } .ds-search-icon { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--muted-foreground, oklch(0.556 0 0)); pointer-events: none; } .ds-search-input { width: 100%; height: 48px; padding: 0 40px 0 44px; border: 1px solid var(--border, oklch(0.145 0 0)); border-radius: 12px; background: transparent; color: var(--foreground, oklch(0.145 0 0)); font-family: \"Inter-Regular\", sans-serif; font-size: 16px; outline: none; transition: box-shadow 150ms ease; } .ds-search-input::placeholder { color: var(--muted-foreground, oklch(0.556 0 0)); } .ds-search-input:focus-visible { box-shadow: 0 0 0 3px oklch(0.708 0 0 / 0.35); }"
+      "css": ".ds-search-wrap { position: relative; width: 100%; max-width: 360px; } .ds-search-icon { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--muted-foreground, oklch(0.51 0 0)); pointer-events: none; } .ds-search-input { width: 100%; height: 48px; padding: 0 40px 0 44px; border: 1px solid var(--border, oklch(0.145 0 0)); border-radius: 12px; background: transparent; color: var(--foreground, oklch(0.145 0 0)); font-family: \"Inter-Regular\", sans-serif; font-size: 16px; outline: none; transition: box-shadow 150ms ease; } .ds-search-input::placeholder { color: var(--muted-foreground, oklch(0.51 0 0)); } .ds-search-input:focus-visible { box-shadow: 0 0 0 3px oklch(0.708 0 0 / 0.35); }"
     },
     {
-      "name": "Dictionary Word Chip",
-      "kind": "chip",
-      "refersTo": "button-ghost",
-      "description": "Scannable lexicon entry button inside alphabetical dictionary groups.",
-      "html": "<button type=\"button\" class=\"ds-word-chip\">ADLAW</button>",
-      "css": ".ds-word-chip { display: inline-flex; align-items: center; padding: 10px 12px; border: none; border-radius: 12px; background: transparent; color: var(--foreground, oklch(0.145 0 0)); font-family: \"Martires-Semibold\", sans-serif; font-size: 16px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; cursor: pointer; transition: background-color 150ms ease; } .ds-word-chip:hover { background: var(--muted, oklch(0.97 0 0)); } .ds-word-chip:focus-visible { outline: none; box-shadow: 0 0 0 3px oklch(0.708 0 0 / 0.35); }"
+      "name": "Dictionary Entry Card",
+      "kind": "card",
+      "refersTo": "dictionary-card",
+      "description": "Multi-language lexicon entry card showing the Bisaya headword and 2-line definition preview in the selected language.",
+      "html": "<button type=\"button\" class=\"ds-entry-card\"><span class=\"ds-entry-head\"><span class=\"ds-entry-word\">ADLAW</span><svg class=\"ds-entry-chevron\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"/></svg></span><span class=\"ds-entry-def\">The sun or a day.</span></button>",
+      "css": ".ds-entry-card { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; width: 100%; padding: 12px 16px; border: 1px solid var(--tile-border, oklch(0.64 0 0)); border-radius: 12px; background: transparent; color: var(--foreground, oklch(0.145 0 0)); text-align: left; cursor: pointer; transition: border-color 150ms ease, background-color 150ms ease; } .ds-entry-card:hover { border-color: var(--foreground, oklch(0.145 0 0)); background: var(--muted, oklch(0.97 0 0)); } .ds-entry-card:focus-visible { outline: 2px solid var(--ring, oklch(0.205 0 0)); outline-offset: 2px; } .ds-entry-head { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 8px; } .ds-entry-word { font-family: \"Martires-Black\", sans-serif; font-size: 20px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; line-height: 1; } .ds-entry-chevron { width: 16px; height: 16px; color: var(--muted-foreground, oklch(0.51 0 0)); flex-shrink: 0; } .ds-entry-def { font-family: \"Inter-Regular\", sans-serif; font-size: 14px; line-height: 1.375; color: var(--muted-foreground, oklch(0.51 0 0)); }"
     },
     {
       "name": "Modal Dialog",

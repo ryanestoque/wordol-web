@@ -106,6 +106,14 @@ export function describeLetterStatus(status: LetterStatus): string {
   }
 }
 
+function cleanDefinitionValue(value: string | undefined): string | null {
+  const trimmed = value?.trim();
+  if (!trimmed || /^\[MOCK\b/i.test(trimmed)) {
+    return null;
+  }
+  return trimmed;
+}
+
 function lookupDefinition(
   definitions: Record<string, DefinitionEntry>,
   word: string,
@@ -113,8 +121,8 @@ function lookupDefinition(
 ): string | null {
   const entry = definitions[word.toLowerCase()];
   if (!entry) return null;
-  if (typeof entry === "string") return entry;
-  return entry[lang] || entry.en || null;
+  if (typeof entry === "string") return cleanDefinitionValue(entry);
+  return cleanDefinitionValue(entry[lang]) || cleanDefinitionValue(entry.en) || null;
 }
 
 /**
