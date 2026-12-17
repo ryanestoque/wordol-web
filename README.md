@@ -9,8 +9,6 @@
   [![Firebase](https://img.shields.io/badge/Firebase-12.15.0-FFCA28?style=flat-square&logo=firebase)](https://firebase.google.com)
   [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.3.1-38B2AC?style=flat-square&logo=tailwind-css)](https://tailwindcss.com)
 
-  ⭐ If you like this project, star it on GitHub!
-
   [About](#about) • [Features](#features) • [Installation](#installation) • [Usage](#usage)
 
 </div>
@@ -19,15 +17,12 @@ Wordol is an engaging web-based word puzzle game specifically tailored for the C
 
 ## Features
 
-- 🎯 **Daily Cebuano Puzzles** - Guess the hidden five-letter Cebuano word with six attempts.
-- ✨ **Real-Time Feedback** - Real-time letter position feedback and validation.
-- 📊 **Player Statistics** - Player statistics and win streak tracking with Firebase.
-- 💡 **Suggest a Word** - Authenticated users can suggest new Bisaya words to be added to the dictionary.
-- 📖 **Cebuano Dictionary** - Browse the complete dictionary of accepted five-letter Cebuano words.
-- 🎨 **Responsive & Dark Mode** - Responsive design with seamless dark mode support.
-
-> [!NOTE]
-> This application uses Firebase for its backend. You will need to provide your own Firebase configuration to run the project locally.
+- **Daily Cebuano Puzzles** - Guess the hidden five-letter Cebuano word with six attempts.
+- **Real-Time Feedback** - Real-time letter position feedback and validation.
+- **Player Statistics** - Player statistics and win streak tracking with Firebase.
+- **Suggest a Word** - Authenticated users can suggest new Bisaya words to be added to the dictionary.
+- **Cebuano Dictionary** - Browse the complete dictionary of accepted five-letter Cebuano words.
+- **Responsive & Dark Mode** - Responsive design with seamless dark mode support.
 
 ## Installation
 
