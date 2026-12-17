@@ -145,7 +145,7 @@ const HowToPlay = observer(function HowToPlay({
 
           <DialogClose asChild>
             <ActionButton className="w-full font-inter-medium">
-              Got It — Start Playing
+              Start Playing
             </ActionButton>
           </DialogClose>
         </div>
