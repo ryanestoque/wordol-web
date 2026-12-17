@@ -46,7 +46,7 @@ export default function PageLayout({ children, headerLeft, headerRight, footer, 
         </div>
         <div className="flex shrink-0 items-center gap-0 md:gap-1">
           {headerRight}
-          <GameSettings showThemeToggle />
+          <GameSettings />
         </div>
       </motion.header>
       <main id="main-content" tabIndex={-1} className="flex-1 flex flex-col items-center w-full min-h-0 outline-none">
