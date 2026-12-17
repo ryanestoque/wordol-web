@@ -53,6 +53,7 @@ export default function SuggestWord({ context }: { context?: string }) {
         <DialogTrigger asChild>
           <IconButton
             aria-label="Suggest a word"
+            title="Suggest a word"
             onPointerEnter={preloadForm}
             onFocus={preloadForm}
           >
