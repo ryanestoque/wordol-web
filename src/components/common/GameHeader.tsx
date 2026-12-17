@@ -4,9 +4,14 @@ import GameStats from "./GameStats";
 import HowToPlay from "./HowToPlay";
 import SuggestWord from "./SuggestWord";
 
-export default function GameHeader() {
+interface GameHeaderProps {
+  howToOpen?: boolean;
+  onHowToOpenChange?: (open: boolean) => void;
+}
+
+export default function GameHeader({ howToOpen, onHowToOpenChange }: GameHeaderProps) {
   return (
-    <header className="flex justify-between items-center border-b border-border pb-2 sm:pb-3">
+    <header className="flex justify-between items-center border-b border-border px-2 pb-2 sm:px-4 sm:pb-3">
       <Link
         to="/home"
         aria-label="Wordol — Back to Home"
@@ -22,7 +27,11 @@ export default function GameHeader() {
         <h1 className="text-3xl font-martires-black leading-none">Wordol</h1>
       </Link>
       <div className="flex items-center gap-1">
-        <HowToPlay context="header" />
+        <HowToPlay
+          context="header"
+          open={howToOpen}
+          onOpenChange={onHowToOpenChange}
+        />
         <GameStats context="header" />
         <SuggestWord context="header" />
         <GameSettings />

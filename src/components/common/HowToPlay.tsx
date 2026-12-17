@@ -1,5 +1,6 @@
 import {
   Dialog,
+  DialogClose,
   DialogTrigger,
   DialogContent,
   DialogDescription,
@@ -12,9 +13,15 @@ import { LetterTile } from "@/components/common/LetterTile";
 import { Separator } from "@/components/ui/separator";
 import { HelpCircle } from "lucide-react";
 
-export default function HowToPlay({ context }: { context?: "header" | "secondary" }) {
+interface HowToPlayProps {
+  context?: "header" | "secondary";
+  open?: boolean;
+  onOpenChange?: (open: boolean) => void;
+}
+
+export default function HowToPlay({ context, open, onOpenChange }: HowToPlayProps) {
   return (
-    <Dialog>
+    <Dialog open={open} onOpenChange={onOpenChange}>
       {context === "header" ? (
         <DialogTrigger asChild>
           <IconButton aria-label="How to play">
@@ -36,7 +43,7 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
       )}
       <DialogContent className="sm:max-w-md">
         <DialogHeader>
-          <DialogTitle className="text-3xl font-martires-black uppercase tracking-wider text-left pr-8">
+          <DialogTitle className="text-3xl font-martires-black uppercase tracking-wide text-left pr-8">
             HOW TO PLAY
           </DialogTitle>
           <DialogDescription className="text-2xl font-martires-semibold uppercase text-left text-foreground">
@@ -117,6 +124,12 @@ export default function HowToPlay({ context }: { context?: "header" | "secondary
           <p>
             A new Bisaya word is released daily at midnight (local time). You can only play the game once a day. Kayahon ba nimo, dol?
           </p>
+
+          <DialogClose asChild>
+            <ActionButton className="w-full font-inter-medium">
+              Got It — Start Playing
+            </ActionButton>
+          </DialogClose>
         </div>
       </DialogContent>
     </Dialog>

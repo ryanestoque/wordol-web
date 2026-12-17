@@ -1,13 +1,19 @@
 import useWindowDimensions from "@/hooks/useWindowDimensions";
 import { observer } from "mobx-react-lite";
 import { Button } from "@/components/ui/button";
-import { KEY_STATUS_CLASSES, type LetterStatus } from "@/lib/letterStatus";
+import {
+  HIGH_CONTRAST_BORDER_CLASSES,
+  KEY_STATUS_CLASSES,
+  type LetterStatus,
+} from "@/lib/letterStatus";
 import { describeLetterStatus } from "@/lib/wordle";
 import { cn } from "@/lib/utils";
-import { Delete } from "lucide-react";
+import { Check, Delete, X } from "lucide-react";
 
 interface KeyboardStore {
   keyboardStatuses: Record<string, LetterStatus>;
+  highContrast: boolean;
+  canSubmit: boolean;
   handleKeyPress: (char: string) => void;
 }
 
@@ -47,12 +53,13 @@ const Keyboard = observer(function Keyboard({
           <div
             key={rowIndex}
             className={cn(
-              "flex justify-center items-center gap-1 sm:gap-1.5",
+              "flex justify-center items-center gap-[3px] sm:gap-1.5",
               rowIndex === 1 ? "w-[90%]" : "w-full"
             )}
           >
             {keys.map((char) => {
               const isAction = char === "enter" || char === "backspace";
+              const isReadyEnter = char === "enter" && store.canSubmit;
               const status: LetterStatus = isAction
                 ? "idle"
                 : (store.keyboardStatuses[char] ?? "idle");
@@ -66,14 +73,37 @@ const Keyboard = observer(function Keyboard({
                   onMouseDown={(e) => e.preventDefault()}
                   onClick={() => store.handleKeyPress(char)}
                   className={cn(
-                    "min-w-0 border-2 font-martires-bold rounded-xs flex items-center justify-center uppercase cursor-pointer",
+                    "relative min-w-0 border-2 font-martires-bold rounded-xs flex items-center justify-center uppercase cursor-pointer",
                     keyHeightClass,
                     isAction
-                      ? "flex-[1.5] px-0.5 text-xs tracking-wide"
+                      ? "flex-[1.6] px-0.5 text-xs tracking-normal sm:tracking-wide"
                       : "flex-1 px-0 text-base sm:text-xl",
-                    KEY_STATUS_CLASSES[status]
+                    isReadyEnter
+                      ? "bg-primary text-primary-foreground border-primary hover:bg-primary/90"
+                      : KEY_STATUS_CLASSES[status],
+                    !isAction && store.highContrast && HIGH_CONTRAST_BORDER_CLASSES[status]
                   )}
                 >
+                  {!isAction && status === "correct" && (
+                    <Check
+                      aria-hidden="true"
+                      strokeWidth={3}
+                      className="absolute top-0.5 right-0.5 size-2 sm:size-2.5 opacity-85 pointer-events-none"
+                    />
+                  )}
+                  {!isAction && status === "present" && (
+                    <span
+                      aria-hidden="true"
+                      className="absolute top-0.5 right-0.5 size-1.5 sm:size-2 rounded-full border-[1.5px] border-current opacity-85 pointer-events-none"
+                    />
+                  )}
+                  {!isAction && status === "absent" && (
+                    <X
+                      aria-hidden="true"
+                      strokeWidth={3}
+                      className="absolute top-0.5 right-0.5 size-2 sm:size-2.5 opacity-85 pointer-events-none"
+                    />
+                  )}
                   {char === "backspace" ? (
                     <Delete className="size-4 sm:size-5" aria-hidden="true" />
                   ) : (

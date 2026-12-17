@@ -59,6 +59,31 @@ function isEditableOrModalTarget(target: EventTarget | null): boolean {
   return Boolean(target.closest("[role='dialog'], [role='alertdialog']"));
 }
 
+const HIGH_CONTRAST_STORAGE_KEY = "wordol_high_contrast";
+
+function readHighContrastPreference(): boolean {
+  try {
+    const enabled = localStorage.getItem(HIGH_CONTRAST_STORAGE_KEY) === "true";
+    if (typeof document !== "undefined") {
+      document.documentElement.dataset.highContrast = enabled ? "true" : "false";
+    }
+    return enabled;
+  } catch {
+    return false;
+  }
+}
+
+function writeHighContrastPreference(enabled: boolean): void {
+  try {
+    localStorage.setItem(HIGH_CONTRAST_STORAGE_KEY, String(enabled));
+    if (typeof document !== "undefined") {
+      document.documentElement.dataset.highContrast = enabled ? "true" : "false";
+    }
+  } catch {
+    // Ignore storage quota or private-browsing failures
+  }
+}
+
 class PuzzleStore {
   word = "";
   dateString = getTodayString();
@@ -68,9 +93,25 @@ class PuzzleStore {
   syncError = false;
   lastAnnouncement = "";
   invalidShakeNonce = 0;
+  lastSubmittedRow: number | null = null;
+  justCompletedSession = false;
+  highContrast = readHighContrastPreference();
 
   constructor() {
     makeAutoObservable(this, {}, { autoBind: true });
+  }
+
+  get canSubmit(): boolean {
+    return (
+      !this.loading &&
+      !this.isCompleted &&
+      (this.guesses[this.currentGuess]?.length ?? 0) === 5
+    );
+  }
+
+  setHighContrast(enabled: boolean) {
+    this.highContrast = enabled;
+    writeHighContrastPreference(enabled);
   }
 
   get won(): boolean {
@@ -128,6 +169,8 @@ class PuzzleStore {
       this.dateString = dateString;
       this.syncError = Boolean(shouldRecoverBackup);
       this.lastAnnouncement = "";
+      this.lastSubmittedRow = null;
+      this.justCompletedSession = false;
 
       for (let i = 0; i < effectiveGuesses.length; i++) {
         this.guesses[i] = effectiveGuesses[i].toLowerCase();
@@ -264,7 +307,11 @@ class PuzzleStore {
       .join(", ");
 
     runInAction(() => {
+      this.lastSubmittedRow = this.currentGuess;
       this.currentGuess += 1;
+      if (this.isCompleted) {
+        this.justCompletedSession = true;
+      }
       if (this.won) {
         this.lastAnnouncement = `Row ${rowNumber}: ${evalSummary}. Daog ka! You solved today's word in ${this.currentGuess} of 6 tries.`;
       } else if (this.lost) {

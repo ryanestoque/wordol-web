@@ -12,6 +12,7 @@ interface GridProps {
   word: string;
   cellSize: number;
   invalidShakeNonce?: number;
+  animateReveal?: boolean;
 }
 
 export default function Grid({
@@ -22,6 +23,7 @@ export default function Grid({
   word,
   cellSize,
   invalidShakeNonce = 0,
+  animateReveal = false,
 }: GridProps) {
   const controls = useAnimationControls();
 
@@ -62,6 +64,8 @@ export default function Grid({
             status={status}
             isActiveCell={isActiveCell}
             cellSize={cellSize}
+            animateReveal={animateReveal}
+            revealDelayIndex={colIndex}
             style={{ width: cellSize, height: cellSize }}
           />
         );

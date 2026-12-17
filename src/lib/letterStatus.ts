@@ -17,3 +17,9 @@ export const KEY_STATUS_CLASSES: Record<LetterStatus, string> = {
   present: "bg-tile-present text-tile-present-foreground border-tile-present hover:bg-tile-present/90",
   absent: "bg-tile-absent text-tile-absent-foreground border-tile-absent hover:bg-tile-absent/90",
 };
+
+/** Distinct border patterns used in High Contrast mode for non-color parity */
+export const HIGH_CONTRAST_BORDER_CLASSES: Partial<Record<LetterStatus, string>> = {
+  present: "border-dashed",
+  absent: "border-dotted",
+};

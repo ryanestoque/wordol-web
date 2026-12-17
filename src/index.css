@@ -194,6 +194,24 @@
   --tile-border: #404040;
 }
 
+[data-high-contrast="true"] {
+  --tile-correct: #005fcc;
+  --tile-correct-foreground: oklch(1 0 0);
+  --tile-present: #f59e0b;
+  --tile-present-foreground: oklch(0.145 0 0);
+  --tile-absent: #52525b;
+  --tile-absent-foreground: oklch(1 0 0);
+}
+
+.dark[data-high-contrast="true"] {
+  --tile-correct: #1d4ed8;
+  --tile-correct-foreground: oklch(1 0 0);
+  --tile-present: #facc15;
+  --tile-present-foreground: oklch(0.145 0 0);
+  --tile-absent: #3f3f46;
+  --tile-absent-foreground: oklch(1 0 0);
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;

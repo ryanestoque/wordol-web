@@ -1,4 +1,5 @@
-import { LogOut, Moon } from "lucide-react";
+import { Eye, LogOut, Moon } from "lucide-react";
+import { observer } from "mobx-react-lite";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import {
@@ -26,6 +27,7 @@ import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
 import { useRef, useState, type RefObject } from "react";
 import { useTheme } from "next-themes";
+import puzzleStore from "@/stores/PuzzleStore";
 
 interface AuthenticatedGameSettingsProps {
   user: User;
@@ -34,7 +36,7 @@ interface AuthenticatedGameSettingsProps {
   triggerRef: RefObject<HTMLButtonElement | null>;
 }
 
-export default function AuthenticatedGameSettings({
+const AuthenticatedGameSettings = observer(function AuthenticatedGameSettings({
   user,
   open,
   onOpenChange,
@@ -115,6 +117,26 @@ export default function AuthenticatedGameSettings({
               />
             </div>
 
+            {/* High Contrast Mode row */}
+            <div className="flex items-center justify-between gap-3 py-1.5 px-1">
+              <div className="flex items-center gap-3 min-w-0">
+                <Eye className="size-4 text-muted-foreground shrink-0" aria-hidden="true" />
+                <div className="flex flex-col">
+                  <Label htmlFor="high-contrast" className="font-inter-medium text-sm cursor-pointer">
+                    High Contrast
+                  </Label>
+                  <span className="font-inter-regular text-xs text-muted-foreground">
+                    Sharper colors and tile patterns
+                  </span>
+                </div>
+              </div>
+              <Switch
+                id="high-contrast"
+                checked={puzzleStore.highContrast}
+                onCheckedChange={puzzleStore.setHighContrast}
+              />
+            </div>
+
             {/* Logout */}
             <Button
               type="button"
@@ -170,4 +192,6 @@ export default function AuthenticatedGameSettings({
       </AlertDialog>
     </>
   );
-}
+});
+
+export default AuthenticatedGameSettings;
