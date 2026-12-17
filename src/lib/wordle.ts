@@ -2,6 +2,22 @@ import type { LetterStatus } from "@/lib/letterStatus";
 
 export type DefinitionEntry = string | Record<string, string>;
 
+export type GuessDistribution = Record<"1" | "2" | "3" | "4" | "5" | "6", number>;
+
+export interface UserStats {
+  gamesPlayed: number;
+  wins: number;
+  currentStreak: number;
+  maxStreak: number;
+  lastCompletedDate?: string;
+  lastWonDate?: string;
+  guessDistribution?: Partial<Record<string, number>>;
+}
+
+export function createEmptyGuessDistribution(): GuessDistribution {
+  return { "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0 };
+}
+
 let definitionsCache: Record<string, DefinitionEntry> | null = null;
 let definitionsPromise: Promise<Record<string, DefinitionEntry>> | null = null;
 
@@ -135,15 +151,17 @@ export function buildShareText(
   submittedCount: number,
   target: string,
   won: boolean,
-  dateString: string
+  dateString: string,
+  highContrast = false
 ): string {
   const score = won ? `${submittedCount}/6` : "X/6";
+  const absentSquare = highContrast ? "⬛" : "🟥";
   const rows = guesses.slice(0, submittedCount).map((guess) =>
     evaluateGuess(guess, target)
       .map((status) => {
         if (status === "correct") return "🟦";
         if (status === "present") return "🟨";
-        return "🟥";
+        return absentSquare;
       })
       .join("")
   );

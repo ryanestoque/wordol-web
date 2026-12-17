@@ -1,16 +1,65 @@
-import { useCallback } from "react";
+import { useCallback, useEffect, useState } from "react";
 import useSWR from "swr";
 import { doc, getDoc } from "firebase/firestore";
 import { db } from "@/lib/firestore";
 import { useAuth } from "@/hooks/useAuth";
 import words from "../../words.json";
 
-export function getTodayString(): string {
-  const today = new Date();
-  const yyyy = today.getFullYear();
-  const mm = String(today.getMonth() + 1).padStart(2, "0");
-  const dd = String(today.getDate()).padStart(2, "0");
+const VALID_FIVE_LETTER_WORDS = (words as string[]).filter((w) =>
+  /^[a-zA-Z]{5}$/.test(w)
+);
+
+export function formatLocalDate(date: Date): string {
+  const yyyy = date.getFullYear();
+  const mm = String(date.getMonth() + 1).padStart(2, "0");
+  const dd = String(date.getDate()).padStart(2, "0");
   return `${yyyy}-${mm}-${dd}`;
+}
+
+export function getTodayString(): string {
+  return formatLocalDate(new Date());
+}
+
+export function getPreviousDateString(dateString: string): string {
+  const [year, month, day] = dateString.split("-").map(Number);
+  const date = new Date(year, month - 1, day);
+  date.setDate(date.getDate() - 1);
+  return formatLocalDate(date);
+}
+
+/** Reactive local date string that rolls over at local midnight or tab wake */
+export function useTodayString(): string {
+  const [today, setToday] = useState(getTodayString);
+
+  useEffect(() => {
+    const syncDate = () => {
+      const next = getTodayString();
+      setToday((prev) => (prev === next ? prev : next));
+    };
+
+    const now = new Date();
+    const nextMidnight = new Date(now);
+    nextMidnight.setHours(24, 0, 0, 250);
+    const msUntilMidnight = Math.max(1000, nextMidnight.getTime() - now.getTime());
+
+    const timer = window.setTimeout(syncDate, msUntilMidnight);
+    const handleVisibility = () => {
+      if (document.visibilityState === "visible") {
+        syncDate();
+      }
+    };
+
+    window.addEventListener("focus", syncDate);
+    document.addEventListener("visibilitychange", handleVisibility);
+
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("focus", syncDate);
+      document.removeEventListener("visibilitychange", handleVisibility);
+    };
+  }, [today]);
+
+  return today;
 }
 
 /** Deterministic daily fallback if Firestore lacks today's document */
@@ -19,7 +68,7 @@ function getFallbackWord(dateString: string): string {
   for (let i = 0; i < dateString.length; i++) {
     hash = (hash * 31 + dateString.charCodeAt(i)) >>> 0;
   }
-  return words[hash % words.length];
+  return VALID_FIVE_LETTER_WORDS[hash % VALID_FIVE_LETTER_WORDS.length];
 }
 
 export interface SavedGame {
@@ -44,7 +93,7 @@ const SWR_PUZZLE_OPTIONS = {
 
 export function usePuzzleData({ fetchWord = true }: { fetchWord?: boolean } = {}): PuzzleData {
   const { user } = useAuth();
-  const dateString = getTodayString();
+  const dateString = useTodayString();
 
   const {
     data: word,

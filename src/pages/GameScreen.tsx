@@ -40,8 +40,14 @@ const GameScreen = observer(function GameScreen() {
     window.addEventListener("keydown", puzzleStore.handleKeydown);
     return () => {
       window.removeEventListener("keydown", puzzleStore.handleKeydown);
+      puzzleStore.clearSessionAnimationFlags();
     };
   }, []);
+
+  // Close yesterday's result modal if the local day rolls over while open
+  useEffect(() => {
+    setResultOpen(false);
+  }, [dateString]);
 
   // Present post-game reveal after tile animation settles on live completion, or promptly on revisit
   useEffect(() => {
@@ -183,6 +189,7 @@ const GameScreen = observer(function GameScreen() {
                       i === puzzleStore.currentGuess ? puzzleStore.invalidShakeNonce : 0
                     }
                     animateReveal={i === puzzleStore.lastSubmittedRow}
+                    isWinningRow={puzzleStore.won && i === puzzleStore.currentGuess - 1}
                     highContrast={puzzleStore.highContrast}
                     prefersReducedMotion={Boolean(prefersReducedMotion)}
                   />
@@ -231,6 +238,7 @@ const GameScreen = observer(function GameScreen() {
           guesses={puzzleStore.guesses}
           guessCount={puzzleStore.currentGuess}
           dateString={puzzleStore.dateString}
+          highContrast={puzzleStore.highContrast}
           syncError={puzzleStore.syncError}
           onRetrySync={() => void puzzleStore.syncProgress()}
         />

@@ -25,6 +25,7 @@ interface GameResultDialogProps {
   guesses: string[];
   guessCount: number;
   dateString: string;
+  highContrast?: boolean;
   syncError: boolean;
   onRetrySync: () => void;
 }
@@ -55,6 +56,7 @@ export default function GameResultDialog({
   guesses,
   guessCount,
   dateString,
+  highContrast = false,
   syncError,
   onRetrySync,
 }: GameResultDialogProps) {
@@ -67,7 +69,14 @@ export default function GameResultDialog({
   const definition = providedDefinition ?? lazyDefinition;
 
   async function handleShare() {
-    const text = buildShareText(guesses, guessCount, word, won, dateString);
+    const text = buildShareText(
+      guesses,
+      guessCount,
+      word,
+      won,
+      dateString,
+      highContrast
+    );
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);

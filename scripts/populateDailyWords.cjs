@@ -19,13 +19,15 @@ initializeApp({
 
 const db = getFirestore();
 
+const validWords = words.filter((w) => typeof w === 'string' && /^[a-zA-Z]{5}$/.test(w));
+
 async function populateWords() {
   const startDate = new Date();
   startDate.setHours(0, 0, 0, 0); // Start today at midnight local time
 
   console.log(`Starting to populate words from ${startDate.toISOString()}...`);
 
-  const daysToPopulate = Math.min(365, words.length);
+  const daysToPopulate = Math.min(365, validWords.length);
   
   let batch = db.batch();
   let count = 0;
@@ -42,7 +44,7 @@ async function populateWords() {
 
     const docRef = db.collection('daily_words').doc(dateString);
     batch.set(docRef, {
-      word: words[i],
+      word: validWords[i],
       date: Timestamp.fromDate(wordDate)
     });
 

@@ -13,6 +13,7 @@ interface GridProps {
   cellSize: number;
   invalidShakeNonce?: number;
   animateReveal?: boolean;
+  isWinningRow?: boolean;
   highContrast?: boolean;
   prefersReducedMotion?: boolean;
 }
@@ -26,6 +27,7 @@ const Grid = memo(function Grid({
   cellSize,
   invalidShakeNonce = 0,
   animateReveal = false,
+  isWinningRow = false,
   highContrast = false,
   prefersReducedMotion = false,
 }: GridProps) {
@@ -61,6 +63,7 @@ const Grid = memo(function Grid({
       role="group"
       aria-label={`Row ${rowIndex + 1}`}
       animate={controls}
+      style={{ perspective: 800 }}
       className="flex gap-1"
     >
       {rowStatuses.map((status, colIndex) => {
@@ -82,6 +85,7 @@ const Grid = memo(function Grid({
             isInvalid={invalidFlash}
             cellSize={cellSize}
             animateReveal={animateReveal}
+            isWinningRow={isWinningRow}
             revealDelayIndex={colIndex}
             highContrast={highContrast}
             prefersReducedMotion={prefersReducedMotion}
