@@ -18,7 +18,7 @@ import { doc, getDoc } from "firebase/firestore";
 import { cn } from "@/lib/utils";
 import { db } from "@/lib/firestore";
 
-export default function GameStats({ context }: { context?: string }) {
+export default function GameStats({ context, className }: { context?: string; className?: string }) {
   const { user } = useAuth();
   const [open, setOpen] = useState(false);
 
@@ -59,7 +59,7 @@ export default function GameStats({ context }: { context?: string }) {
         </DialogTrigger>
       ) : (
         <DialogTrigger asChild>
-          <ActionButton variant="outline">
+          <ActionButton variant="outline" className={className}>
             My Stats
           </ActionButton>
         </DialogTrigger>

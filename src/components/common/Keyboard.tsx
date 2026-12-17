@@ -71,7 +71,7 @@ const Keyboard = observer(function Keyboard({
                   className={cn(
                     "relative min-w-0 h-11 tall:h-12 sm:tall:h-14 border-2 font-martires-bold rounded-xs flex items-center justify-center uppercase cursor-pointer touch-manipulation",
                     isAction
-                      ? "flex-[1.6] px-0.5 text-xs tracking-normal sm:tracking-wide"
+                      ? "flex-[1.6] px-0.5 sm:px-1 text-xs tracking-normal sm:tracking-wide"
                       : "flex-1 px-0 text-base sm:text-xl",
                     isReadyEnter
                       ? "bg-primary text-primary-foreground border-primary hover:bg-primary/90"
@@ -103,8 +103,8 @@ const Keyboard = observer(function Keyboard({
                     <Delete className="size-4 sm:size-5" aria-hidden="true" />
                   ) : char === "enter" ? (
                     <>
-                      <CornerDownLeft className="size-4 min-[360px]:hidden" aria-hidden="true" />
-                      <span className="hidden min-[360px]:inline">enter</span>
+                      <CornerDownLeft className="size-4 sm:hidden" aria-hidden="true" />
+                      <span className="hidden sm:inline">enter</span>
                     </>
                   ) : (
                     char

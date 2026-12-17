@@ -48,6 +48,26 @@ function getTimeUntilMidnight(): string {
   return `${minutes}m`;
 }
 
+function QuotaDots({ usedToday }: { usedToday: number }) {
+  return (
+    <div className="flex gap-1.5">
+      {Array.from({ length: DAILY_LIMIT }).map((_, i) => (
+        <div
+          key={i}
+          className={cn(
+            "h-2 flex-1 rounded-full transition-colors duration-300",
+            i < usedToday
+              ? usedToday >= DAILY_LIMIT
+                ? "bg-destructive"
+                : "bg-foreground"
+              : "bg-muted"
+          )}
+        />
+      ))}
+    </div>
+  );
+}
+
 interface SuggestWordFormProps {
   mode: "inline" | "dialog";
   /** Called when the user finishes in dialog mode */
@@ -183,27 +203,6 @@ export default function SuggestWordForm({ mode, onClose }: SuggestWordFormProps)
     }
   }
 
-  // Dot indicators for the quota bar
-  function QuotaDots() {
-    return (
-      <div className="flex gap-1.5">
-        {Array.from({ length: DAILY_LIMIT }).map((_, i) => (
-          <div
-            key={i}
-            className={cn(
-              "h-2 flex-1 rounded-full transition-all duration-300",
-              i < usedToday
-                ? usedToday >= DAILY_LIMIT
-                  ? "bg-destructive"
-                  : "bg-foreground"
-                : "bg-muted"
-            )}
-          />
-        ))}
-      </div>
-    );
-  }
-
   if (submitted) {
     return (
       <div className="flex flex-col items-center gap-4 py-4">
@@ -247,7 +246,8 @@ export default function SuggestWordForm({ mode, onClose }: SuggestWordFormProps)
       {/* Daily Quota Card */}
       <div className="rounded-2xl py-4 bg-transparent">
         {loadingQuota ? (
-          <div className="flex flex-col gap-2" aria-label="Checking your quota">
+          <div className="flex flex-col gap-2" role="status" aria-busy="true">
+            <span className="sr-only">Checking your daily suggestion quota...</span>
             <div className="flex items-center justify-between">
               <Skeleton className="h-4 w-40" />
               <Skeleton className="h-3.5 w-14" />
@@ -292,7 +292,7 @@ export default function SuggestWordForm({ mode, onClose }: SuggestWordFormProps)
                 {usedToday}/{DAILY_LIMIT} used
               </span>
             </div>
-            <QuotaDots />
+            <QuotaDots usedToday={usedToday} />
             {isLimitReached && (
               <p className="font-inter-regular text-xs text-destructive flex items-center gap-1 mt-0.5">
                 Resets in {timeUntilReset}

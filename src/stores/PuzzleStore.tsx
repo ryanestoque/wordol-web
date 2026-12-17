@@ -330,9 +330,10 @@ class PuzzleStore {
     await this.syncProgress();
   }
 
-  handleKeyup = (e: KeyboardEvent) => {
+  handleKeydown = (e: KeyboardEvent) => {
     if (this.isCompleted || this.loading) return;
     if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+    if (e.repeat && e.key !== "Backspace") return;
     if (isEditableOrModalTarget(e.target)) return;
     if (document.querySelector("[role='dialog'], [role='alertdialog']")) return;
 

@@ -120,7 +120,7 @@ export function LetterTile({
 
   const computedFontSize =
     size === "lg" && cellSize !== undefined
-      ? `${Math.round(cellSize * 0.54)}px`
+      ? `min(${Math.round(cellSize * 0.78)}px, ${((cellSize * 0.54) / 16).toFixed(3)}rem)`
       : undefined;
 
   return (

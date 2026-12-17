@@ -29,6 +29,23 @@ interface GameResultDialogProps {
   onRetrySync: () => void;
 }
 
+function MidnightCountdown() {
+  const [countdown, setCountdown] = useState(getCountdownToMidnight);
+
+  useEffect(() => {
+    const interval = window.setInterval(() => {
+      setCountdown(getCountdownToMidnight());
+    }, 1000);
+    return () => window.clearInterval(interval);
+  }, []);
+
+  return (
+    <span className="text-xs font-inter-medium text-muted-foreground tabular-nums">
+      Next word in {countdown}
+    </span>
+  );
+}
+
 export default function GameResultDialog({
   open,
   onOpenChange,
@@ -42,21 +59,12 @@ export default function GameResultDialog({
   onRetrySync,
 }: GameResultDialogProps) {
   const [copied, setCopied] = useState(false);
-  const [countdown, setCountdown] = useState(getCountdownToMidnight);
 
   const lazyDefinition = useWordDefinition(
     word,
     open && providedDefinition === undefined
   );
   const definition = providedDefinition ?? lazyDefinition;
-
-  useEffect(() => {
-    if (!open) return;
-    const interval = window.setInterval(() => {
-      setCountdown(getCountdownToMidnight());
-    }, 1000);
-    return () => window.clearInterval(interval);
-  }, [open]);
 
   async function handleShare() {
     const text = buildShareText(guesses, guessCount, word, won, dateString);
@@ -90,9 +98,7 @@ export default function GameResultDialog({
             <span className="text-xs font-inter-semibold uppercase tracking-wider text-muted-foreground">
               Today&apos;s Word
             </span>
-            <span className="text-xs font-inter-medium text-muted-foreground tabular-nums">
-              Next word in {countdown}
-            </span>
+            <MidnightCountdown />
           </div>
 
           <p className="text-3xl font-martires-black uppercase tracking-wider text-foreground leading-none">
@@ -141,9 +147,9 @@ export default function GameResultDialog({
             )}
           </ActionButton>
 
-          <div className="grid grid-cols-2 gap-2.5">
-            <GameStats />
-            <ActionButton asChild variant="outline">
+          <div className="grid grid-cols-1 min-[360px]:grid-cols-2 gap-2.5">
+            <GameStats className="px-3" />
+            <ActionButton asChild variant="outline" className="px-3">
               <Link to="/dictionary">Dictionary</Link>
             </ActionButton>
           </div>

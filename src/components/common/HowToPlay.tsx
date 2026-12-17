@@ -27,6 +27,12 @@ const HowToPlay = observer(function HowToPlay({
   onOpenChange,
 }: HowToPlayProps) {
   const highContrast = puzzleStore.highContrast;
+  const correctAriaLabel = highContrast
+    ? "Example word B U K O G: U is highlighted blue with a check mark, meaning it is in the word and in the correct spot"
+    : "Example word B U K O G: U is highlighted blue, meaning it is in the word and in the correct spot";
+  const presentAriaLabel = highContrast
+    ? "Example word K A L A G: L is highlighted gold with a dashed border and circle mark, meaning it is in the word but in the wrong spot"
+    : "Example word K A L A G: L is highlighted gold, meaning it is in the word but in the wrong spot";
   const absentColorName = highContrast ? "Gray" : "Red";
   const absentAriaLabel = highContrast
     ? "Example word A D U N A: N is highlighted gray with a dotted border and X mark, meaning it is not in the word in any spot"
@@ -75,7 +81,7 @@ const HowToPlay = observer(function HowToPlay({
           <div className="flex flex-col gap-2">
             <div
               role="img"
-              aria-label="Example word B U K O G: U is highlighted blue, meaning it is in the word and in the correct spot"
+              aria-label={correctAriaLabel}
               className="flex gap-1.5"
             >
               <div className="contents" aria-hidden="true">
@@ -95,7 +101,7 @@ const HowToPlay = observer(function HowToPlay({
           <div className="flex flex-col gap-2">
             <div
               role="img"
-              aria-label="Example word K A L A G: L is highlighted gold, meaning it is in the word but in the wrong spot"
+              aria-label={presentAriaLabel}
               className="flex gap-1.5"
             >
               <div className="contents" aria-hidden="true">

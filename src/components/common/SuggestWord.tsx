@@ -9,23 +9,63 @@ import {
 import { MessageSquarePlus } from "lucide-react";
 import { ActionButton } from "@/components/common/ActionButton";
 import { IconButton } from "@/components/common/IconButton";
-import { useState } from "react";
-import SuggestWordForm from "./SuggestWordForm";
+import { Skeleton } from "@/components/ui/skeleton";
+import { lazy, Suspense, useState } from "react";
+
+const loadSuggestWordForm = () => import("@/components/common/SuggestWordForm");
+const SuggestWordForm = lazy(loadSuggestWordForm);
+
+function SuggestWordFormFallback() {
+  return (
+    <div className="flex flex-col gap-4 py-4" role="status" aria-busy="true">
+      <span className="sr-only">Loading word suggestion form...</span>
+      <div className="flex flex-col gap-2">
+        <div className="flex items-center justify-between">
+          <Skeleton className="h-4 w-40" />
+          <Skeleton className="h-3.5 w-14" />
+        </div>
+        <Skeleton className="h-2 w-full rounded-full" />
+      </div>
+      <Skeleton className="h-14 w-full rounded-xl" />
+      <Skeleton className="h-12 w-full rounded-2xl" />
+    </div>
+  );
+}
 
 export default function SuggestWord({ context }: { context?: string }) {
   const [open, setOpen] = useState(false);
+  const [hasOpened, setHasOpened] = useState(false);
+
+  const preloadForm = () => {
+    void loadSuggestWordForm();
+  };
+
+  function handleOpenChange(nextOpen: boolean) {
+    if (nextOpen) {
+      setHasOpened(true);
+    }
+    setOpen(nextOpen);
+  }
 
   return (
-    <Dialog open={open} onOpenChange={setOpen}>
+    <Dialog open={open} onOpenChange={handleOpenChange}>
       {context === "header" ? (
         <DialogTrigger asChild>
-          <IconButton aria-label="Suggest a word">
+          <IconButton
+            aria-label="Suggest a word"
+            onPointerEnter={preloadForm}
+            onFocus={preloadForm}
+          >
             <MessageSquarePlus aria-hidden="true" />
           </IconButton>
         </DialogTrigger>
       ) : (
         <DialogTrigger asChild>
-          <ActionButton variant="outline">
+          <ActionButton
+            variant="outline"
+            onPointerEnter={preloadForm}
+            onFocus={preloadForm}
+          >
             Suggest a Word
           </ActionButton>
         </DialogTrigger>
@@ -41,7 +81,11 @@ export default function SuggestWord({ context }: { context?: string }) {
           </DialogDescription>
         </DialogHeader>
 
-        <SuggestWordForm mode="dialog" onClose={() => setOpen(false)} />
+        {hasOpened && (
+          <Suspense fallback={<SuggestWordFormFallback />}>
+            <SuggestWordForm mode="dialog" onClose={() => setOpen(false)} />
+          </Suspense>
+        )}
       </DialogContent>
     </Dialog>
   );

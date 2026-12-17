@@ -37,9 +37,9 @@ const GameScreen = observer(function GameScreen() {
   }, [isLoading, error, word, savedGame, dateString]);
 
   useEffect(() => {
-    window.addEventListener("keyup", puzzleStore.handleKeyup);
+    window.addEventListener("keydown", puzzleStore.handleKeydown);
     return () => {
-      window.removeEventListener("keyup", puzzleStore.handleKeyup);
+      window.removeEventListener("keydown", puzzleStore.handleKeydown);
     };
   }, []);
 
@@ -145,7 +145,6 @@ const GameScreen = observer(function GameScreen() {
           <>
             <div
               aria-busy="true"
-              aria-label="Loading puzzle board"
               className="flex-1 min-h-0 flex flex-col gap-1 justify-center items-center"
             >
               {Array.from({ length: 6 }).map((_, rowIdx) => (
