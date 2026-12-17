@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { memo, useEffect, useState } from "react";
 import { motion, useAnimationControls } from "framer-motion";
 import { LetterTile } from "@/components/common/LetterTile";
 import type { LetterStatus } from "@/lib/letterStatus";
@@ -13,9 +13,11 @@ interface GridProps {
   cellSize: number;
   invalidShakeNonce?: number;
   animateReveal?: boolean;
+  highContrast?: boolean;
+  prefersReducedMotion?: boolean;
 }
 
-export default function Grid({
+const Grid = memo(function Grid({
   rowIndex,
   isCurrentRow,
   isGuessed,
@@ -24,16 +26,31 @@ export default function Grid({
   cellSize,
   invalidShakeNonce = 0,
   animateReveal = false,
+  highContrast = false,
+  prefersReducedMotion = false,
 }: GridProps) {
   const controls = useAnimationControls();
+  const [clearedNonce, setClearedNonce] = useState(0);
+
+  const invalidFlash =
+    prefersReducedMotion &&
+    isCurrentRow &&
+    invalidShakeNonce > 0 &&
+    clearedNonce !== invalidShakeNonce;
 
   useEffect(() => {
     if (!isCurrentRow || invalidShakeNonce === 0) return;
+
+    if (prefersReducedMotion) {
+      const timer = window.setTimeout(() => setClearedNonce(invalidShakeNonce), 450);
+      return () => window.clearTimeout(timer);
+    }
+
     void controls.start({
       x: [0, -6, 6, -4, 4, 0],
       transition: { duration: 0.28, ease: "easeOut" },
     });
-  }, [isCurrentRow, invalidShakeNonce, controls]);
+  }, [isCurrentRow, invalidShakeNonce, prefersReducedMotion, controls]);
 
   const rowStatuses: LetterStatus[] = isGuessed
     ? evaluateGuess(guess, word)
@@ -41,8 +58,8 @@ export default function Grid({
 
   return (
     <motion.div
-      role="row"
-      aria-rowindex={rowIndex + 1}
+      role="group"
+      aria-label={`Row ${rowIndex + 1}`}
       animate={controls}
       className="flex gap-1"
     >
@@ -58,18 +75,22 @@ export default function Grid({
         return (
           <LetterTile
             key={colIndex}
-            role="gridcell"
             aria-label={label}
             letter={letter}
             status={status}
             isActiveCell={isActiveCell}
+            isInvalid={invalidFlash}
             cellSize={cellSize}
             animateReveal={animateReveal}
             revealDelayIndex={colIndex}
+            highContrast={highContrast}
+            prefersReducedMotion={prefersReducedMotion}
             style={{ width: cellSize, height: cellSize }}
           />
         );
       })}
     </motion.div>
   );
-}
+});
+
+export default Grid;

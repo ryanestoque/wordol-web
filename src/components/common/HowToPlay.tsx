@@ -1,3 +1,4 @@
+import { observer } from "mobx-react-lite";
 import {
   Dialog,
   DialogClose,
@@ -12,6 +13,7 @@ import { IconButton } from "@/components/common/IconButton";
 import { LetterTile } from "@/components/common/LetterTile";
 import { Separator } from "@/components/ui/separator";
 import { HelpCircle } from "lucide-react";
+import puzzleStore from "@/stores/PuzzleStore";
 
 interface HowToPlayProps {
   context?: "header" | "secondary";
@@ -19,7 +21,17 @@ interface HowToPlayProps {
   onOpenChange?: (open: boolean) => void;
 }
 
-export default function HowToPlay({ context, open, onOpenChange }: HowToPlayProps) {
+const HowToPlay = observer(function HowToPlay({
+  context,
+  open,
+  onOpenChange,
+}: HowToPlayProps) {
+  const highContrast = puzzleStore.highContrast;
+  const absentColorName = highContrast ? "Gray" : "Red";
+  const absentAriaLabel = highContrast
+    ? "Example word A D U N A: N is highlighted gray with a dotted border and X mark, meaning it is not in the word in any spot"
+    : "Example word A D U N A: N is highlighted red, meaning it is not in the word in any spot";
+
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       {context === "header" ? (
@@ -67,11 +79,11 @@ export default function HowToPlay({ context, open, onOpenChange }: HowToPlayProp
               className="flex gap-1.5"
             >
               <div className="contents" aria-hidden="true">
-                <LetterTile size="sm" letter="b" />
-                <LetterTile size="sm" letter="u" status="correct" />
-                <LetterTile size="sm" letter="k" />
-                <LetterTile size="sm" letter="o" />
-                <LetterTile size="sm" letter="g" />
+                <LetterTile size="sm" letter="b" highContrast={highContrast} />
+                <LetterTile size="sm" letter="u" status="correct" highContrast={highContrast} />
+                <LetterTile size="sm" letter="k" highContrast={highContrast} />
+                <LetterTile size="sm" letter="o" highContrast={highContrast} />
+                <LetterTile size="sm" letter="g" highContrast={highContrast} />
               </div>
             </div>
             <p>
@@ -87,11 +99,11 @@ export default function HowToPlay({ context, open, onOpenChange }: HowToPlayProp
               className="flex gap-1.5"
             >
               <div className="contents" aria-hidden="true">
-                <LetterTile size="sm" letter="k" />
-                <LetterTile size="sm" letter="a" />
-                <LetterTile size="sm" letter="l" status="present" />
-                <LetterTile size="sm" letter="a" />
-                <LetterTile size="sm" letter="g" />
+                <LetterTile size="sm" letter="k" highContrast={highContrast} />
+                <LetterTile size="sm" letter="a" highContrast={highContrast} />
+                <LetterTile size="sm" letter="l" status="present" highContrast={highContrast} />
+                <LetterTile size="sm" letter="a" highContrast={highContrast} />
+                <LetterTile size="sm" letter="g" highContrast={highContrast} />
               </div>
             </div>
             <p>
@@ -103,19 +115,19 @@ export default function HowToPlay({ context, open, onOpenChange }: HowToPlayProp
           <div className="flex flex-col gap-2">
             <div
               role="img"
-              aria-label="Example word A D U N A: N is highlighted red, meaning it is not in the word in any spot"
+              aria-label={absentAriaLabel}
               className="flex gap-1.5"
             >
               <div className="contents" aria-hidden="true">
-                <LetterTile size="sm" letter="a" />
-                <LetterTile size="sm" letter="d" />
-                <LetterTile size="sm" letter="u" />
-                <LetterTile size="sm" letter="n" status="absent" />
-                <LetterTile size="sm" letter="a" />
+                <LetterTile size="sm" letter="a" highContrast={highContrast} />
+                <LetterTile size="sm" letter="d" highContrast={highContrast} />
+                <LetterTile size="sm" letter="u" highContrast={highContrast} />
+                <LetterTile size="sm" letter="n" status="absent" highContrast={highContrast} />
+                <LetterTile size="sm" letter="a" highContrast={highContrast} />
               </div>
             </div>
             <p>
-              <strong>N</strong> (Red) is not in the word in any spot.
+              <strong>N</strong> ({absentColorName}) is not in the word in any spot.
             </p>
           </div>
 
@@ -134,4 +146,6 @@ export default function HowToPlay({ context, open, onOpenChange }: HowToPlayProp
       </DialogContent>
     </Dialog>
   );
-}
+});
+
+export default HowToPlay;

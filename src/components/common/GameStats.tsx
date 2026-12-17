@@ -15,6 +15,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { useAuth } from "@/hooks/useAuth";
 import useSWR from "swr";
 import { doc, getDoc } from "firebase/firestore";
+import { cn } from "@/lib/utils";
 import { db } from "@/lib/firestore";
 
 export default function GameStats({ context }: { context?: string }) {
@@ -96,16 +97,24 @@ export default function GameStats({ context }: { context?: string }) {
         ) : (
           <dl
             aria-busy={isLoading || undefined}
-            className="flex flex-row mt-2 justify-evenly items-center flex-wrap gap-4"
+            className="grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-6 mt-2 justify-items-center"
           >
             <StatMetric label="Games" value={safeStats.gamesPlayed} isLoading={isLoading} />
             <StatMetric label="Wins" value={safeStats.wins} isLoading={isLoading} />
             <StatMetric label="Losses" value={losses} isLoading={isLoading} />
             <StatMetric label="Winrate" value={`${winrate}%`} isLoading={isLoading} skeletonWidth="w-16" />
-            <div className="flex flex-wrap flex-row items-center justify-center w-full mt-4 gap-x-8 gap-y-4 sm:gap-x-12">
-              <StatMetric label="Current Streak" value={safeStats.currentStreak} isLoading={isLoading} />
-              <StatMetric label="Max Streak" value={safeStats.maxStreak} isLoading={isLoading} />
-            </div>
+            <StatMetric
+              label="Current Streak"
+              value={safeStats.currentStreak}
+              isLoading={isLoading}
+              className="sm:col-span-2"
+            />
+            <StatMetric
+              label="Max Streak"
+              value={safeStats.maxStreak}
+              isLoading={isLoading}
+              className="sm:col-span-2"
+            />
           </dl>
         )}
       </DialogContent>
@@ -118,14 +127,16 @@ function StatMetric({
   value,
   isLoading,
   skeletonWidth = "w-12",
+  className,
 }: {
   label: string;
   value: number | string;
   isLoading: boolean;
   skeletonWidth?: string;
+  className?: string;
 }) {
   return (
-    <div className="flex flex-col-reverse items-center gap-1 text-center min-w-0">
+    <div className={cn("flex flex-col-reverse items-center gap-1 text-center min-w-0", className)}>
       <dt className="font-inter-medium text-sm text-muted-foreground">{label}</dt>
       <dd className="m-0">
         {isLoading ? (

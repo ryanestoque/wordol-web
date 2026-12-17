@@ -13,17 +13,15 @@ import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { ActionButton } from "@/components/common/ActionButton";
 import GameStats from "@/components/common/GameStats";
-import {
-  buildShareText,
-  getCountdownToMidnight,
-  getWordDefinition,
-} from "@/lib/wordle";
+import { buildShareText, getCountdownToMidnight } from "@/lib/wordle";
+import { useWordDefinition } from "@/hooks/useWordDefinition";
 
 interface GameResultDialogProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   won: boolean;
   word: string;
+  definition?: string | null;
   guesses: string[];
   guessCount: number;
   dateString: string;
@@ -36,6 +34,7 @@ export default function GameResultDialog({
   onOpenChange,
   won,
   word,
+  definition: providedDefinition,
   guesses,
   guessCount,
   dateString,
@@ -45,7 +44,11 @@ export default function GameResultDialog({
   const [copied, setCopied] = useState(false);
   const [countdown, setCountdown] = useState(getCountdownToMidnight);
 
-  const definition = getWordDefinition(word);
+  const lazyDefinition = useWordDefinition(
+    word,
+    open && providedDefinition === undefined
+  );
+  const definition = providedDefinition ?? lazyDefinition;
 
   useEffect(() => {
     if (!open) return;
@@ -114,9 +117,8 @@ export default function GameResultDialog({
             <Button
               type="button"
               variant="outline"
-              size="sm"
               onClick={onRetrySync}
-              className="cursor-pointer shrink-0"
+              className="min-h-11 px-3 cursor-pointer shrink-0"
             >
               <RefreshCw className="size-3.5" data-icon="inline-start" aria-hidden="true" />
               Retry

@@ -1,4 +1,3 @@
-import useWindowDimensions from "@/hooks/useWindowDimensions";
 import { observer } from "mobx-react-lite";
 import { Button } from "@/components/ui/button";
 import {
@@ -8,7 +7,7 @@ import {
 } from "@/lib/letterStatus";
 import { describeLetterStatus } from "@/lib/wordle";
 import { cn } from "@/lib/utils";
-import { Check, Delete, X } from "lucide-react";
+import { Check, CornerDownLeft, Delete, X } from "lucide-react";
 
 interface KeyboardStore {
   keyboardStatuses: Record<string, LetterStatus>;
@@ -37,9 +36,6 @@ const Keyboard = observer(function Keyboard({
   store: KeyboardStore;
   disabled?: boolean;
 }) {
-  const { height } = useWindowDimensions();
-  const keyHeightClass = height <= 680 ? "h-11" : "h-12 sm:h-14";
-
   return (
     <div
       role="group"
@@ -53,8 +49,8 @@ const Keyboard = observer(function Keyboard({
           <div
             key={rowIndex}
             className={cn(
-              "flex justify-center items-center gap-[3px] sm:gap-1.5",
-              rowIndex === 1 ? "w-[90%]" : "w-full"
+              "flex justify-center items-center gap-[2px] min-[360px]:gap-[3px] sm:gap-1.5",
+              rowIndex === 1 ? "w-[92%] min-[360px]:w-[90%]" : "w-full"
             )}
           >
             {keys.map((char) => {
@@ -73,8 +69,7 @@ const Keyboard = observer(function Keyboard({
                   onMouseDown={(e) => e.preventDefault()}
                   onClick={() => store.handleKeyPress(char)}
                   className={cn(
-                    "relative min-w-0 border-2 font-martires-bold rounded-xs flex items-center justify-center uppercase cursor-pointer",
-                    keyHeightClass,
+                    "relative min-w-0 h-11 tall:h-12 sm:tall:h-14 border-2 font-martires-bold rounded-xs flex items-center justify-center uppercase cursor-pointer touch-manipulation",
                     isAction
                       ? "flex-[1.6] px-0.5 text-xs tracking-normal sm:tracking-wide"
                       : "flex-1 px-0 text-base sm:text-xl",
@@ -106,6 +101,11 @@ const Keyboard = observer(function Keyboard({
                   )}
                   {char === "backspace" ? (
                     <Delete className="size-4 sm:size-5" aria-hidden="true" />
+                  ) : char === "enter" ? (
+                    <>
+                      <CornerDownLeft className="size-4 min-[360px]:hidden" aria-hidden="true" />
+                      <span className="hidden min-[360px]:inline">enter</span>
+                    </>
                   ) : (
                     char
                   )}

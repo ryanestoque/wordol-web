@@ -1,9 +1,9 @@
-import definitionsData from "../../word_definitions.json";
 import type { LetterStatus } from "@/lib/letterStatus";
 
 export type DefinitionEntry = string | Record<string, string>;
 
-const definitions = definitionsData as Record<string, DefinitionEntry>;
+let definitionsCache: Record<string, DefinitionEntry> | null = null;
+let definitionsPromise: Promise<Record<string, DefinitionEntry>> | null = null;
 
 const STATUS_PRIORITY: Record<LetterStatus, number> = {
   idle: 0,
@@ -90,14 +90,41 @@ export function describeLetterStatus(status: LetterStatus): string {
   }
 }
 
-/**
- * Looks up the Cebuano word definition from `word_definitions.json`.
- */
-export function getWordDefinition(word: string, lang = "en"): string | null {
+function lookupDefinition(
+  definitions: Record<string, DefinitionEntry>,
+  word: string,
+  lang = "en"
+): string | null {
   const entry = definitions[word.toLowerCase()];
   if (!entry) return null;
   if (typeof entry === "string") return entry;
   return entry[lang] || entry.en || null;
+}
+
+/**
+ * Returns a cached Cebuano word definition if `word_definitions.json` has already loaded.
+ */
+export function getCachedWordDefinition(word: string, lang = "en"): string | null {
+  if (!definitionsCache || !word) return null;
+  return lookupDefinition(definitionsCache, word, lang);
+}
+
+/**
+ * Lazily loads `word_definitions.json` on demand and resolves the Cebuano word definition.
+ */
+export async function loadWordDefinition(word: string, lang = "en"): Promise<string | null> {
+  if (!word) return null;
+  if (definitionsCache) {
+    return lookupDefinition(definitionsCache, word, lang);
+  }
+  if (!definitionsPromise) {
+    definitionsPromise = import("../../word_definitions.json").then((mod) => {
+      definitionsCache = (mod.default ?? mod) as Record<string, DefinitionEntry>;
+      return definitionsCache;
+    });
+  }
+  const definitions = await definitionsPromise;
+  return lookupDefinition(definitions, word, lang);
 }
 
 /**

@@ -262,8 +262,7 @@ export default function SuggestWordForm({ mode, onClose }: SuggestWordFormProps)
             <Button
               type="button"
               variant="outline"
-              size="sm"
-              className="cursor-pointer shrink-0"
+              className="min-h-11 px-3 cursor-pointer shrink-0"
               onClick={() => void fetchQuota()}
             >
               Try Again
@@ -325,10 +324,11 @@ export default function SuggestWordForm({ mode, onClose }: SuggestWordFormProps)
                 autoCapitalize="characters"
                 disabled={isLimitReached}
                 aria-invalid={!!errors.word}
+                aria-describedby={errors.word?.message ? "suggest-word-error" : undefined}
                 className="text-center font-martires-black text-2xl uppercase tracking-[0.3em] h-14 rounded-xl bg-transparent border-border"
               />
               {errors.word?.message && (
-                <FieldError className="font-inter-medium">
+                <FieldError id="suggest-word-error" className="font-inter-medium">
                   {errors.word.message}
                 </FieldError>
               )}

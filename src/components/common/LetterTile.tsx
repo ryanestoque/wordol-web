@@ -1,6 +1,5 @@
 import * as React from "react";
-import { motion, useReducedMotion } from "framer-motion";
-import { observer } from "mobx-react-lite";
+import { motion } from "framer-motion";
 import { Check, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import {
@@ -8,7 +7,6 @@ import {
   LETTER_STATUS_CLASSES,
   type LetterStatus,
 } from "@/lib/letterStatus";
-import puzzleStore from "@/stores/PuzzleStore";
 
 interface LetterTileProps {
   letter?: string;
@@ -17,13 +15,18 @@ interface LetterTileProps {
   size?: "sm" | "lg";
   /** Highlights the next empty slot on the active guess row */
   isActiveCell?: boolean;
-  /** Scales display font size when tile dimensions shrink on compact viewports */
+  /** Highlights the row when an invalid guess is submitted (reduced-motion fallback) */
+  isInvalid?: boolean;
+  /** Scales display font size when tile dimensions shrink or browser text scales */
   cellSize?: number;
   /** Enables staggered letterpress reveal on newly submitted rows */
   animateReveal?: boolean;
   /** Column index (0-4) used to stagger the reveal sequence */
   revealDelayIndex?: number;
-  role?: React.AriaRole;
+  /** High-contrast mode flag passed from parent to avoid per-tile MobX subscriptions */
+  highContrast?: boolean;
+  /** Reduced-motion preference passed from parent to avoid 30 matchMedia listeners */
+  prefersReducedMotion?: boolean;
   "aria-label"?: string;
   style?: React.CSSProperties;
   className?: string;
@@ -93,39 +96,35 @@ function StatusMark({
 /**
  * Square letterpress puzzle tile carrying Wordol's Heritage Tricolor feedback.
  */
-export const LetterTile = observer(function LetterTile({
+export function LetterTile({
   letter,
   status = "idle",
   size = "lg",
   isActiveCell = false,
+  isInvalid = false,
   cellSize,
   animateReveal = false,
   revealDelayIndex = 0,
-  role,
+  highContrast = false,
+  prefersReducedMotion = false,
   "aria-label": ariaLabel,
   style,
   className,
 }: LetterTileProps) {
-  const prefersReducedMotion = useReducedMotion();
-  const highContrast = puzzleStore.highContrast;
   const delaySeconds = animateReveal && !prefersReducedMotion ? revealDelayIndex * 0.085 : 0;
 
   const responsiveTileText =
     size === "sm"
       ? "size-10 sm:size-12 aspect-square shrink-0 border text-2xl sm:text-3xl"
-      : cn(
-          "border-2 transition-colors duration-150",
-          cellSize !== undefined && cellSize < 48
-            ? "text-2xl"
-            : cellSize !== undefined && cellSize < 58
-              ? "text-3xl"
-              : "text-4xl"
-        );
+      : "border-2 transition-colors duration-150 leading-none";
+
+  const computedFontSize =
+    size === "lg" && cellSize !== undefined
+      ? `${Math.round(cellSize * 0.54)}px`
+      : undefined;
 
   return (
     <motion.div
-      role={role}
-      aria-label={ariaLabel}
       initial={
         animateReveal && !prefersReducedMotion
           ? { scale: 0.92, y: 3, opacity: 0.78 }
@@ -143,6 +142,7 @@ export const LetterTile = observer(function LetterTile({
       }}
       style={{
         ...style,
+        fontSize: computedFontSize,
         transitionDelay: delaySeconds > 0 ? `${Math.round(delaySeconds * 1000)}ms` : undefined,
       }}
       className={cn(
@@ -151,11 +151,19 @@ export const LetterTile = observer(function LetterTile({
         LETTER_STATUS_CLASSES[status],
         highContrast && HIGH_CONTRAST_BORDER_CLASSES[status],
         isActiveCell && status === "idle" && "border-foreground/75",
+        isInvalid && (status === "idle" || status === "filled") && "border-destructive bg-destructive/10",
         className
       )}
     >
       <StatusMark status={status} size={size} highContrast={highContrast} />
-      {letter}
+      {ariaLabel ? (
+        <>
+          <span className="sr-only">{ariaLabel}</span>
+          <span aria-hidden="true">{letter}</span>
+        </>
+      ) : (
+        letter
+      )}
     </motion.div>
   );
-});
+}

@@ -11,8 +11,8 @@ import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { useAuth } from "@/hooks/useAuth";
 import { usePuzzleData } from "@/hooks/usePuzzleData";
+import { useWordDefinition } from "@/hooks/useWordDefinition";
 import useWindowDimensions from "@/hooks/useWindowDimensions";
-import { getWordDefinition } from "@/lib/wordle";
 import puzzleStore from "@/stores/PuzzleStore";
 
 const HOWTO_SEEN_KEY_PREFIX = "wordol_howto_seen:v1:";
@@ -97,7 +97,10 @@ const GameScreen = observer(function GameScreen() {
 
   const showError = Boolean(error);
   const showLoading = !showError && (isLoading || puzzleStore.loading);
-  const wordDefinition = puzzleStore.word ? getWordDefinition(puzzleStore.word) : null;
+  const wordDefinition = useWordDefinition(
+    puzzleStore.word,
+    puzzleStore.isCompleted && Boolean(puzzleStore.word)
+  );
 
   return (
     <motion.div
@@ -164,10 +167,8 @@ const GameScreen = observer(function GameScreen() {
           <>
             <div className="flex-1 min-h-0 flex flex-col justify-center items-center gap-2">
               <div
-                role="grid"
+                role="region"
                 aria-label="Wordol puzzle board"
-                aria-rowcount={6}
-                aria-colcount={5}
                 className="flex flex-col gap-1 justify-center items-center"
               >
                 {puzzleStore.guesses.map((guess, i) => (
@@ -179,8 +180,12 @@ const GameScreen = observer(function GameScreen() {
                     guess={guess}
                     word={puzzleStore.word}
                     cellSize={cellSize}
-                    invalidShakeNonce={puzzleStore.invalidShakeNonce}
+                    invalidShakeNonce={
+                      i === puzzleStore.currentGuess ? puzzleStore.invalidShakeNonce : 0
+                    }
                     animateReveal={i === puzzleStore.lastSubmittedRow}
+                    highContrast={puzzleStore.highContrast}
+                    prefersReducedMotion={Boolean(prefersReducedMotion)}
                   />
                 ))}
               </div>
@@ -223,6 +228,7 @@ const GameScreen = observer(function GameScreen() {
           onOpenChange={setResultOpen}
           won={puzzleStore.won}
           word={puzzleStore.word}
+          definition={wordDefinition}
           guesses={puzzleStore.guesses}
           guessCount={puzzleStore.currentGuess}
           dateString={puzzleStore.dateString}

@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/images/wordol_logo.svg" />
     <link rel="preload" href="/fonts/martires_black.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/martires_bold.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/martires_semibold.woff2" as="font" type="font/woff2" crossorigin />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Wordol — The Cebuano Wordle</title>
@@ -13,6 +14,8 @@
           var t = localStorage.getItem("theme");
           var d = t === "dark" || ((t === "system" || !t) && window.matchMedia("(prefers-color-scheme: dark)").matches);
           if (d) document.documentElement.classList.add("dark");
+          var hc = localStorage.getItem("wordol_high_contrast") === "true";
+          document.documentElement.dataset.highContrast = hc ? "true" : "false";
         } catch (e) {}
       })();
     </script>
