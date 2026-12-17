@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { collection, addDoc, query, where, getDocs, serverTimestamp } from "firebase/firestore";
 import { auth } from "@/lib/firebase";
 import { db } from "@/lib/firestore";
@@ -50,15 +50,16 @@ function getTimeUntilMidnight(): string {
 
 interface SuggestWordFormProps {
   mode: "inline" | "dialog";
-  /** Called after the dialog should close (only relevant for dialog mode) */
-  onReset?: () => void;
+  /** Called when the user finishes in dialog mode */
+  onClose?: () => void;
 }
 
-export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps) {
+export default function SuggestWordForm({ mode, onClose }: SuggestWordFormProps) {
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [usedToday, setUsedToday] = useState(0);
   const [loadingQuota, setLoadingQuota] = useState(true);
+  const [quotaError, setQuotaError] = useState(false);
   const [timeUntilReset, setTimeUntilReset] = useState(getTimeUntilMidnight());
 
   const remaining = DAILY_LIMIT - usedToday;
@@ -83,8 +84,7 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
     return () => clearInterval(interval);
   }, []);
 
-  // Fetch today's usage count on mount
-  useEffect(() => {
+  const fetchQuota = useCallback(async () => {
     const user = auth.currentUser;
     if (!user) {
       setLoadingQuota(false);
@@ -92,10 +92,11 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
     }
 
     setLoadingQuota(true);
-    const suggestionsRef = collection(db, "word_suggestions");
-    const userQuery = query(suggestionsRef, where("suggestedBy", "==", user.uid));
-
-    getDocs(userQuery).then((snapshot) => {
+    setQuotaError(false);
+    try {
+      const suggestionsRef = collection(db, "word_suggestions");
+      const userQuery = query(suggestionsRef, where("suggestedBy", "==", user.uid));
+      const snapshot = await getDocs(userQuery);
       const today = new Date();
       today.setHours(0, 0, 0, 0);
       let count = 0;
@@ -106,14 +107,21 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
         }
       });
       setUsedToday(count);
+    } catch {
+      setQuotaError(true);
+    } finally {
       setLoadingQuota(false);
-    });
+    }
   }, []);
+
+  // Fetch today's usage count on mount
+  useEffect(() => {
+    void fetchQuota();
+  }, [fetchQuota]);
 
   function handleFormReset() {
     reset();
     setSubmitted(false);
-    onReset?.();
   }
 
   async function onSubmit(data: SuggestWordFormValues) {
@@ -208,16 +216,28 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
             Our team will review your suggestion and add it to the word list if it&apos;s a valid Bisaya word. Daghang salamat sa imong tabang!
           </p>
         </div>
-        {!isLimitReached && (
-          <Button
-            type="button"
-            variant="outline"
-            className="cursor-pointer mt-1 rounded-2xl"
-            onClick={handleFormReset}
-          >
-            Suggest Another Word
-          </Button>
-        )}
+        <div className="flex flex-wrap items-center justify-center gap-2 mt-1">
+          {!isLimitReached && (
+            <Button
+              type="button"
+              variant="outline"
+              className="cursor-pointer rounded-2xl min-h-11 px-4"
+              onClick={handleFormReset}
+            >
+              Suggest Another Word
+            </Button>
+          )}
+          {mode === "dialog" && onClose && (
+            <Button
+              type="button"
+              variant={isLimitReached ? "default" : "ghost"}
+              className="cursor-pointer rounded-2xl min-h-11 px-4"
+              onClick={onClose}
+            >
+              Done
+            </Button>
+          )}
+        </div>
       </div>
     );
   }
@@ -233,6 +253,21 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
               <Skeleton className="h-3.5 w-14" />
             </div>
             <Skeleton className="h-2 w-full rounded-full" />
+          </div>
+        ) : quotaError ? (
+          <div role="alert" className="flex items-center justify-between gap-3 rounded-xl border border-border px-3 py-2.5">
+            <p className="font-inter-regular text-xs text-muted-foreground">
+              Couldn&apos;t check your daily quota.
+            </p>
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              className="cursor-pointer shrink-0"
+              onClick={() => void fetchQuota()}
+            >
+              Try Again
+            </Button>
           </div>
         ) : (
           <div className="flex flex-col gap-2">
@@ -305,7 +340,7 @@ export default function SuggestWordForm({ mode, onReset }: SuggestWordFormProps)
           type="submit"
           loading={submitting}
           loadingText="Submitting..."
-          disabled={isLimitReached || loadingQuota}
+          disabled={isLimitReached || loadingQuota || quotaError}
         >
           {isLimitReached ? `Come back in ${timeUntilReset}` : "Submit Suggestion"}
         </ActionButton>

@@ -33,7 +33,7 @@ export default function SuggestWord({ context }: { context?: string }) {
 
       <DialogContent className="sm:max-w-md max-h-[90dvh] overflow-y-auto">
         <DialogHeader>
-          <DialogTitle className="text-3xl font-martires-black uppercase tracking-wide text-left">
+          <DialogTitle className="text-3xl font-martires-black uppercase tracking-wide text-left pr-8">
             SUGGEST A WORD
           </DialogTitle>
           <DialogDescription className="text-base text-foreground font-inter-regular text-left">
@@ -41,7 +41,7 @@ export default function SuggestWord({ context }: { context?: string }) {
           </DialogDescription>
         </DialogHeader>
 
-        <SuggestWordForm mode="dialog" onReset={() => setOpen(false)} />
+        <SuggestWordForm mode="dialog" onClose={() => setOpen(false)} />
       </DialogContent>
     </Dialog>
   );

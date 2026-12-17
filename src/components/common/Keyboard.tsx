@@ -2,63 +2,91 @@ import useWindowDimensions from "@/hooks/useWindowDimensions";
 import { observer } from "mobx-react-lite";
 import { Button } from "@/components/ui/button";
 import { KEY_STATUS_CLASSES, type LetterStatus } from "@/lib/letterStatus";
+import { describeLetterStatus } from "@/lib/wordle";
 import { cn } from "@/lib/utils";
 import { Delete } from "lucide-react";
 
 interface KeyboardStore {
-  exactGuesses: string[];
-  inexactGuesses: string[];
-  allGuesses: string[];
+  keyboardStatuses: Record<string, LetterStatus>;
   handleKeyPress: (char: string) => void;
 }
 
-export default observer(function Keyboard({ store }: { store: KeyboardStore }) {
-  const { width } = useWindowDimensions();
-  const keySize1 = Math.min(width / 11.2, 44);
-  const keySize2 = Math.min(width / 7.5, 65);
+const QWERTY_ROWS: (string | string[])[] = [
+  "qwertyuiop",
+  "asdfghjkl",
+  ["enter", ..."zxcvbnm", "backspace"],
+];
 
-  const qwerty = [
-    "qwertyuiop",
-    "asdfghjkl",
-    ["enter", ..."zxcvbnm", "backspace"],
-  ];
+function getKeyAriaLabel(char: string, status: LetterStatus): string {
+  if (char === "enter") return "Submit guess";
+  if (char === "backspace") return "Backspace";
+  if (status === "idle" || status === "filled") return char.toUpperCase();
+  return `${char.toUpperCase()}, ${describeLetterStatus(status)}`;
+}
+
+const Keyboard = observer(function Keyboard({
+  store,
+  disabled = false,
+}: {
+  store: KeyboardStore;
+  disabled?: boolean;
+}) {
+  const { height } = useWindowDimensions();
+  const keyHeightClass = height <= 680 ? "h-11" : "h-12 sm:h-14";
 
   return (
-    <div className="flex flex-col justify-center items-center gap-0.5">
-      {qwerty.map((row, rowIndex) => (
-        <div key={rowIndex} className="flex justify-center items-center gap-0.5">
-          {(typeof row === "string" ? row.split("") : row).map((char) => {
-            const status: LetterStatus = store.exactGuesses.includes(char)
-              ? "correct"
-              : store.inexactGuesses.includes(char)
-                ? "present"
-                : store.allGuesses.includes(char)
-                  ? "absent"
-                  : "idle";
+    <div
+      role="group"
+      aria-label="On-screen keyboard"
+      className="w-full max-w-[500px] flex flex-col items-center gap-1 sm:gap-1.5 select-none"
+    >
+      {QWERTY_ROWS.map((row, rowIndex) => {
+        const keys = typeof row === "string" ? row.split("") : row;
 
-            return (
-              <Button
-                key={char}
-                type="button"
-                aria-label={char === "backspace" ? "Backspace" : undefined}
-                onClick={() => store.handleKeyPress(char)}
-                style={{
-                  width: char === "enter" || char === "backspace" ? keySize2 : keySize1,
-                  fontSize: char === "enter" || char === "backspace" ? 16 : 24,
-                  height: 56,
-                  maxWidth: char === "enter" || char === "backspace" ? 75 : 50,
-                }}
-                className={cn(
-                  "cursor-pointer border-2 font-martires-bold rounded-xs m-px flex items-center justify-center uppercase",
-                  KEY_STATUS_CLASSES[status]
-                )}
-              >
-                {char === "backspace" ? <Delete className="scale-135" aria-hidden="true" /> : char}
-              </Button>
-            );
-          })}
-        </div>
-      ))}
+        return (
+          <div
+            key={rowIndex}
+            className={cn(
+              "flex justify-center items-center gap-1 sm:gap-1.5",
+              rowIndex === 1 ? "w-[90%]" : "w-full"
+            )}
+          >
+            {keys.map((char) => {
+              const isAction = char === "enter" || char === "backspace";
+              const status: LetterStatus = isAction
+                ? "idle"
+                : (store.keyboardStatuses[char] ?? "idle");
+
+              return (
+                <Button
+                  key={char}
+                  type="button"
+                  disabled={disabled}
+                  aria-label={getKeyAriaLabel(char, status)}
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => store.handleKeyPress(char)}
+                  className={cn(
+                    "min-w-0 border-2 font-martires-bold rounded-xs flex items-center justify-center uppercase cursor-pointer",
+                    keyHeightClass,
+                    isAction
+                      ? "flex-[1.5] px-0.5 text-xs tracking-wide"
+                      : "flex-1 px-0 text-base sm:text-xl",
+                    KEY_STATUS_CLASSES[status]
+                  )}
+                >
+                  {char === "backspace" ? (
+                    <Delete className="size-4 sm:size-5" aria-hidden="true" />
+                  ) : (
+                    char
+                  )}
+                </Button>
+              );
+            })}
+          </div>
+        );
+      })}
     </div>
   );
 });
+
+export default Keyboard;
