@@ -9,7 +9,7 @@
   [![Firebase](https://img.shields.io/badge/Firebase-12.15.0-FFCA28?style=flat-square&logo=firebase)](https://firebase.google.com)
   [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.3.1-38B2AC?style=flat-square&logo=tailwind-css)](https://tailwindcss.com)
 
-  [About](#about) • [Features](#features) • [Installation](#installation) • [Usage](#usage)
+  [About](#about) • [Features](#features) • [Installation](#installation) • [Usage](#usage) • [Contributing](#contributing)
 
 </div>
 
@@ -68,3 +68,12 @@ The application will be available at `http://localhost:5173`.
 
 > [!TIP]
 > Use `npm run build` to create a production-ready optimized build in the `dist` folder.
+
+## Contributing
+
+Contributions are welcome — especially helping expand Wordol's 5-letter Cebuano (Bisaya) vocabulary.
+
+- **Suggest a word in-app:** Sign in and use the **Suggest a Word** button in the game header or on the `/dictionary` page.
+- **Contribute via pull request:** Add 5-letter Bisaya words to `words.json` (and definitions to `word_definitions.json`) or submit code improvements.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for word guidelines, JSON formats, and pull request instructions.
