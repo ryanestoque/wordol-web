@@ -1,14 +1,12 @@
-import { Settings, LogOut, Moon } from "lucide-react";
+import { LogOut, Moon } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
-import { IconButton } from "@/components/common/IconButton";
 import {
   Dialog,
   DialogContent,
   DialogDescription,
   DialogHeader,
   DialogTitle,
-  DialogTrigger,
 } from "@/components/ui/dialog";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
@@ -26,20 +24,24 @@ import { auth } from "@/lib/firebase";
 import { signOut, type User } from "firebase/auth";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
-import { useRef, useState } from "react";
+import { useRef, useState, type RefObject } from "react";
 import { useTheme } from "next-themes";
 
 interface AuthenticatedGameSettingsProps {
   user: User;
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  triggerRef: RefObject<HTMLButtonElement | null>;
 }
 
 export default function AuthenticatedGameSettings({
   user,
+  open,
+  onOpenChange,
+  triggerRef,
 }: AuthenticatedGameSettingsProps) {
   const navigate = useNavigate();
-  const [open, setOpen] = useState(false);
   const [showLogoutAlert, setShowLogoutAlert] = useState(false);
-  const settingsTriggerRef = useRef<HTMLButtonElement>(null);
   const openingLogoutRef = useRef(false);
   const { resolvedTheme, setTheme } = useTheme();
   const darkMode = resolvedTheme === "dark";
@@ -57,18 +59,13 @@ export default function AuthenticatedGameSettings({
 
   return (
     <>
-      <Dialog open={open} onOpenChange={setOpen}>
-        <DialogTrigger asChild>
-          <IconButton ref={settingsTriggerRef} aria-label="Open settings">
-            <Settings aria-hidden="true" />
-          </IconButton>
-        </DialogTrigger>
-
+      <Dialog open={open} onOpenChange={onOpenChange}>
         <DialogContent
           className="sm:max-w-sm"
           onCloseAutoFocus={(e) => {
-            if (openingLogoutRef.current) {
-              e.preventDefault();
+            e.preventDefault();
+            if (!openingLogoutRef.current) {
+              triggerRef.current?.focus();
             }
           }}
         >
@@ -124,7 +121,7 @@ export default function AuthenticatedGameSettings({
               variant="ghost"
               onClick={() => {
                 openingLogoutRef.current = true;
-                setOpen(false);
+                onOpenChange(false);
                 setShowLogoutAlert(true);
               }}
               className="w-full justify-start gap-3 py-3 px-2 h-auto min-h-11 rounded-lg text-destructive hover:text-destructive hover:bg-destructive/10 cursor-pointer mt-1 font-inter-medium text-sm"
@@ -150,7 +147,7 @@ export default function AuthenticatedGameSettings({
           onCloseAutoFocus={(e) => {
             e.preventDefault();
             openingLogoutRef.current = false;
-            settingsTriggerRef.current?.focus();
+            triggerRef.current?.focus();
           }}
         >
           <AlertDialogHeader>
@@ -165,7 +162,7 @@ export default function AuthenticatedGameSettings({
             <AlertDialogCancel className="min-h-11 font-inter-medium cursor-pointer rounded-xl">
               Cancel
             </AlertDialogCancel>
-            <AlertDialogAction onClick={handleLogout} className="min-h-11 font-inter-medium cursor-pointer rounded-xl">
+            <AlertDialogAction variant="destructive" onClick={handleLogout} className="min-h-11 font-inter-medium cursor-pointer rounded-xl">
               Log Out
             </AlertDialogAction>
           </AlertDialogFooter>

@@ -228,3 +228,17 @@
     scrollbar-color: var(--muted-foreground) transparent;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse {
+    animation: none;
+  }
+
+  [data-slot="button"] {
+    transition-property: color, background-color, border-color, opacity;
+  }
+
+  [data-slot="button"]:active {
+    translate: none;
+  }
+}

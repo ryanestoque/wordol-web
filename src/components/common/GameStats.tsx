@@ -34,6 +34,10 @@ export default function GameStats({ context }: { context?: string }) {
         };
       }
       return { gamesPlayed: 0, wins: 0, currentStreak: 0, maxStreak: 0 };
+    },
+    {
+      revalidateOnFocus: false,
+      dedupingInterval: 30000,
     }
   );
 
@@ -68,6 +72,10 @@ export default function GameStats({ context }: { context?: string }) {
           </DialogDescription>
         </DialogHeader>
 
+        <div role="status" aria-live="polite" className="sr-only">
+          {isLoading ? "Loading your statistics..." : ""}
+        </div>
+
         {error && !isLoading ? (
           <div role="alert" className="flex flex-col items-center gap-3 py-4 text-center">
             <p className="text-sm font-inter-medium text-foreground">
@@ -86,16 +94,19 @@ export default function GameStats({ context }: { context?: string }) {
             </Button>
           </div>
         ) : (
-          <div className="flex flex-row mt-2 justify-evenly items-center flex-wrap gap-4">
+          <dl
+            aria-busy={isLoading || undefined}
+            className="flex flex-row mt-2 justify-evenly items-center flex-wrap gap-4"
+          >
             <StatMetric label="Games" value={safeStats.gamesPlayed} isLoading={isLoading} />
             <StatMetric label="Wins" value={safeStats.wins} isLoading={isLoading} />
             <StatMetric label="Losses" value={losses} isLoading={isLoading} />
             <StatMetric label="Winrate" value={`${winrate}%`} isLoading={isLoading} skeletonWidth="w-16" />
-            <div className="flex flex-row items-center justify-center w-full mt-4 gap-12">
+            <div className="flex flex-wrap flex-row items-center justify-center w-full mt-4 gap-x-8 gap-y-4 sm:gap-x-12">
               <StatMetric label="Current Streak" value={safeStats.currentStreak} isLoading={isLoading} />
               <StatMetric label="Max Streak" value={safeStats.maxStreak} isLoading={isLoading} />
             </div>
-          </div>
+          </dl>
         )}
       </DialogContent>
     </Dialog>
@@ -114,13 +125,15 @@ function StatMetric({
   skeletonWidth?: string;
 }) {
   return (
-    <div className="flex flex-col items-center gap-1">
-      {isLoading ? (
-        <Skeleton className={`h-10 ${skeletonWidth}`} />
-      ) : (
-        <p className="font-inter-semibold text-4xl tabular-nums">{value}</p>
-      )}
-      <p className="font-inter-medium text-sm text-muted-foreground">{label}</p>
+    <div className="flex flex-col-reverse items-center gap-1 text-center min-w-0">
+      <dt className="font-inter-medium text-sm text-muted-foreground">{label}</dt>
+      <dd className="m-0">
+        {isLoading ? (
+          <Skeleton aria-hidden="true" className={`h-10 ${skeletonWidth}`} />
+        ) : (
+          <span className="font-inter-semibold text-4xl tabular-nums">{value}</span>
+        )}
+      </dd>
     </div>
   );
 }

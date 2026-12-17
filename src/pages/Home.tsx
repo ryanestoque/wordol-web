@@ -14,8 +14,10 @@ const itemVariants: Variants = {
 };
 
 export default function Home() {
-  const { savedGame } = usePuzzleData({ fetchWord: false });
+  const { savedGame, isLoading, error } = usePuzzleData({ fetchWord: false });
 
+  const isInitialLoading = isLoading && savedGame === undefined;
+  const hasLoadError = Boolean(error) && savedGame === undefined;
   const guessesCount = savedGame?.guesses?.length ?? 0;
   const isCompleted = Boolean(savedGame?.completed || guessesCount >= 6);
   const isInProgress = !isCompleted && guessesCount > 0;
@@ -23,14 +25,18 @@ export default function Home() {
   let playLabel = "Play";
   let statusText: string | null = null;
 
-  if (isCompleted) {
-    playLabel = "View Today's Result";
-    statusText = savedGame?.won
-      ? `Solved today in ${guessesCount}/6`
-      : "Today's puzzle completed (6/6)";
-  } else if (isInProgress) {
-    playLabel = `Continue (${guessesCount}/6)`;
-    statusText = `In progress · ${guessesCount} of 6 tries used`;
+  if (!isInitialLoading) {
+    if (hasLoadError) {
+      statusText = "Couldn't load today's progress. Tap Play to continue.";
+    } else if (isCompleted) {
+      playLabel = "View Today's Result";
+      statusText = savedGame?.won
+        ? `Solved today in ${guessesCount}/6`
+        : "Today's puzzle completed (6/6)";
+    } else if (isInProgress) {
+      playLabel = `Continue (${guessesCount}/6)`;
+      statusText = `In progress · ${guessesCount} of 6 tries used`;
+    }
   }
 
   return (
@@ -46,11 +52,17 @@ export default function Home() {
             {statusText ?? ""}
           </p>
 
-          <ActionButton asChild>
-            <Link to="/game">
-              {playLabel}
-            </Link>
-          </ActionButton>
+          {isInitialLoading ? (
+            <ActionButton loading loadingText="Checking progress...">
+              Play
+            </ActionButton>
+          ) : (
+            <ActionButton asChild>
+              <Link to="/game">
+                {playLabel}
+              </Link>
+            </ActionButton>
+          )}
 
           <GameStats />
           <HowToPlay />

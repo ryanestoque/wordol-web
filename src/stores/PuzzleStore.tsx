@@ -1,5 +1,6 @@
 import words from '../../words.json'
 import { toast } from "sonner"
+import { mutate } from "swr";
 import { auth } from "@/lib/firebase";
 import { db } from "@/lib/firestore";
 import { doc, setDoc, updateDoc, getDoc } from "firebase/firestore";
@@ -67,15 +68,24 @@ export default {
     
     const currentGuesses = this.guesses.slice(0, this.currentGuess);
     
+    const won = this.won;
+    const completed = this.won || this.lost;
+
     await setDoc(gameDocRef, {
       guesses: currentGuesses,
-      won: this.won,
-      completed: this.won || this.lost,
+      won,
+      completed,
       lastPlayed: new Date()
     }, { merge: true });
 
-    if (this.won || this.lost) {
-      await this.updateUserStats(user.uid, this.won);
+    void mutate(
+      `users/${user.uid}/games/${dateString}`,
+      { guesses: currentGuesses, won, completed },
+      { revalidate: false }
+    );
+
+    if (completed) {
+      await this.updateUserStats(user.uid, won);
     }
   },
 
@@ -98,6 +108,7 @@ export default {
       }
 
       await updateDoc(userDocRef, { stats });
+      void mutate(`users/${uid}`, stats, { revalidate: false });
     }
   },
 

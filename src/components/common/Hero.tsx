@@ -15,7 +15,7 @@ export default function Hero() {
         height={80}
         fetchPriority="high"
         decoding="sync"
-        className="h-20 w-20 mb-4"
+        className="h-20 w-20 mb-4 rounded-[10px] dark:ring-1 dark:ring-border"
       />
       <h1 className="text-5xl md:text-6xl font-martires-black tracking-tight mb-3">
         Wordol
