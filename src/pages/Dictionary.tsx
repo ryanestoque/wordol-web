@@ -196,7 +196,7 @@ export default function Dictionary() {
 
   useEffect(() => {
     const previousTitle = document.title;
-    document.title = "Diksyonaryo — Wordol";
+    document.title = "Diksyonaryo - Wordol";
     return () => {
       document.title = previousTitle;
     };
@@ -388,7 +388,7 @@ export default function Dictionary() {
                   ref={searchInputRef}
                   type="search"
                   aria-label="Search Bisaya dictionary"
-                  placeholder={`Search ${allWords.length} Bisaya words or ${LANG_NAMES[lang]} meanings...`}
+                  placeholder={`Search ${allWords.length} Bisaya words...`}
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
                   onKeyDown={(e) => {

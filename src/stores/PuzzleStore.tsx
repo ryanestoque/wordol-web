@@ -411,7 +411,7 @@ class PuzzleStore {
     const currentAttempt = this.guesses[this.currentGuess] ?? "";
 
     if (currentAttempt.length < 5) {
-      const msg = "Kulangan pa — 5 letters needed!";
+      const msg = "Kulangan pa: 5 letters needed!";
       toast.error(msg);
       this.triggerInvalidShake(msg);
       return;
@@ -419,7 +419,7 @@ class PuzzleStore {
 
     const normalizedAttempt = currentAttempt.toLowerCase();
     if (!LOWERCASED_WORDS.has(normalizedAttempt) && normalizedAttempt !== this.word) {
-      const msg = "Wala sa listahan — not in the Bisaya word list!";
+      const msg = "Wala sa listahan: not in the Bisaya word list!";
       toast.error(msg);
       this.triggerInvalidShake(msg);
       return;

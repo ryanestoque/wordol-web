@@ -237,7 +237,7 @@
   ],
   "narrative": {
     "northStar": "The Bisaya Broadsheet",
-    "overview": "Wordol looks and reads like a sharp, ink-on-paper Cebuano puzzle page brought to the browser. Monochrome paper and deep ink carry all structural chrome, typography, and navigation so that when a player submits a guess, Wordol's Philippine-flag tricolor feedback—Flag Blue, Sun Gold, and Crimson Red—lands with immediate graphic authority.\n\nThe interface rejects the familiar green-and-yellow NYT Wordle palette and strips away cluttered gamification chrome such as decorative badges, noisy leaderboards, or gratuitous celebration bloat. Every surface pairs the chiseled, condensed character of Martires for brand voice, tiles, and headlines with the quiet clarity of Inter for controls, definitions, and stats.",
+    "overview": "Wordol looks and reads like a sharp, ink-on-paper Cebuano puzzle page brought to the browser. Monochrome paper and deep ink carry all structural chrome, typography, and navigation so that when a player submits a guess, Wordol's Philippine-flag tricolor feedback (Flag Blue, Sun Gold, and Crimson Red) lands with immediate graphic authority.\n\nThe interface rejects the familiar green-and-yellow NYT Wordle palette and strips away cluttered gamification chrome such as decorative badges, noisy leaderboards, or gratuitous celebration bloat. Every surface pairs the chiseled, condensed character of Martires for brand voice, tiles, and headlines with the quiet clarity of Inter for controls, definitions, and stats.",
     "keyCharacteristics": [
       "High-contrast ink-on-paper monochrome shell (`Paper White` / `Ink Black`, inverted cleanly in dark mode) that keeps the focus on the 5-letter Bisaya word.",
       "Heritage Tricolor puzzle feedback (`Flag Blue`, `Sun Gold`, `Crimson Red`) echoing the 3×3 Wordol emblem instead of generic green/yellow clones.",
@@ -262,7 +262,7 @@
       },
       {
         "name": "The shadcn/ui-First Rule",
-        "body": "All non-gameplay interface chrome—buttons, inputs, search bars, selects, form fields, switches, avatars, separators, dialogs, skeletons, spinners, and empty states—must be composed from `src/components/ui/` primitives (`radix-rhea` style in `components.json`; add missing primitives via `npx shadcn@latest add <component>`). Only bespoke gameplay and editorial brand elements (`Grid`, `Keyboard`, `Hero`, `Footer`) use custom markup.",
+        "body": "All non-gameplay interface chrome (buttons, inputs, search bars, selects, form fields, switches, avatars, separators, dialogs, skeletons, spinners, and empty states) must be composed from `src/components/ui/` primitives (`radix-rhea` style in `components.json`; add missing primitives via `npx shadcn@latest add <component>`). Only bespoke gameplay and editorial brand elements (`Grid`, `Keyboard`, `Hero`, `Footer`) use custom markup.",
         "section": "components"
       }
     ],
@@ -280,7 +280,8 @@
       "Don't add drop shadows, decorative gradients, or gamification clutter (badges, streaks banners, confetti) to flat broadsheet pages.",
       "Don't hardcode `text-black` or `bg-white` on theme-aware text or surfaces where dark mode will break contrast.",
       "Don't wrap a single unauthenticated control (such as Dark Mode on `/login`) inside a modal dialog when a direct header toggle works in one tap.",
-      "Don't return `null` from route guards while authentication resolves; always render the centered loading indicator with `role=\"status\"`."
+      "Don't return `null` from route guards while authentication resolves; always render the centered loading indicator with `role=\"status\"`.",
+      "Don't use em dashes (U+2014) in UI copy, page titles, labels, or error messages; use colons, commas, periods, or hyphens instead."
     ]
   }
 }

@@ -147,7 +147,7 @@ components:
 
 **Creative North Star: "The Bisaya Broadsheet"**
 
-Wordol looks and reads like a sharp, ink-on-paper Cebuano puzzle page brought to the browser. Monochrome paper and deep ink carry all structural chrome, typography, and navigation so that when a player submits a guess, Wordol's Philippine-flag tricolor feedback—Flag Blue, Sun Gold, and Crimson Red—lands with immediate graphic authority.
+Wordol looks and reads like a sharp, ink-on-paper Cebuano puzzle page brought to the browser. Monochrome paper and deep ink carry all structural chrome, typography, and navigation so that when a player submits a guess, Wordol's Philippine-flag tricolor feedback (Flag Blue, Sun Gold, and Crimson Red) lands with immediate graphic authority.
 
 The interface rejects the familiar green-and-yellow NYT Wordle palette and strips away cluttered gamification chrome such as decorative badges, noisy leaderboards, or gratuitous celebration bloat. Every surface pairs the chiseled, condensed character of Martires for brand voice, tiles, and headlines with the quiet clarity of Inter for controls, definitions, and stats.
 
@@ -232,7 +232,7 @@ Wordol deliberately contrasts two geometric languages to separate **gameplay** f
 
 ## Components
 
-**The shadcn/ui-First Rule.** All non-gameplay interface chrome—buttons, inputs, search bars, selects, form fields, switches, avatars, separators, dialogs, skeletons, spinners, and empty states—must be composed from `src/components/ui/` primitives (`radix-rhea` style in `components.json`; add missing primitives via `npx shadcn@latest add <component>`). Only bespoke gameplay and editorial brand elements (`Grid`, `Keyboard`, `Hero`, `Footer`) use custom markup.
+**The shadcn/ui-First Rule.** All non-gameplay interface chrome (buttons, inputs, search bars, selects, form fields, switches, avatars, separators, dialogs, skeletons, spinners, and empty states) must be composed from `src/components/ui/` primitives (`radix-rhea` style in `components.json`; add missing primitives via `npx shadcn@latest add <component>`). Only bespoke gameplay and editorial brand elements (`Grid`, `Keyboard`, `Hero`, `Footer`) use custom markup.
 
 ### Primary Button (`ActionButton`)
 Bold, unmistakable entry point for the single main action on a screen (`Sign in with Google`, `Play`, `Submit Suggestion`). Composed via `src/components/common/ActionButton.tsx` (wrapping shadcn `Button`).
@@ -296,3 +296,4 @@ Lifted broadsheet card for `How to Play`, `My Stats`, `Settings`, `Suggest a Wor
 - **Don't** hardcode `text-black` or `bg-white` on theme-aware text or surfaces where dark mode will break contrast.
 - **Don't** wrap a single unauthenticated control (such as Dark Mode on `/login`) inside a modal dialog when a direct header toggle works in one tap.
 - **Don't** return `null` from route guards while authentication resolves; always render the centered loading indicator with `role="status"`.
+- **Don't** use em dashes (U+2014) in UI copy, page titles, labels, or error messages; use colons, commas, periods, or hyphens instead.

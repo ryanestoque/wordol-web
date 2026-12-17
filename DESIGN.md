@@ -165,6 +165,7 @@ Don't:
 - Don't hardcode `text-black` or `bg-white` on theme-aware text or surfaces where dark mode will break contrast.
 - Don't wrap a single unauthenticated control (such as Dark Mode on `/login`) inside a modal dialog when a direct header toggle works in one tap.
 - Don't return `null` from route guards while authentication resolves; always render the centered loading indicator with `role="status"`.
+- Don't use em dashes (U+2014) in UI copy, page titles, labels, or error messages; use colons, commas, periods, or hyphens instead.
 Components (9): Primary Button (`ActionButton`), Search Input (`Dictionary`), Primary Button, Secondary Outline Button, Puzzle Tile Row, Keyboard Key, Dictionary Search Input, Dictionary Entry Card, Modal Dialog
 Map: src/components/ui/
 Map: components.json

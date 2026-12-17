@@ -14,7 +14,7 @@ export default function GameHeader({ howToOpen, onHowToOpenChange }: GameHeaderP
     <header className="flex justify-between items-center gap-1 border-b border-border px-2 pb-2 sm:px-4 sm:pb-3">
       <Link
         to="/home"
-        aria-label="Wordol — Back to Home"
+        aria-label="Wordol, back to Home"
         className="flex items-center gap-1.5 min-[360px]:gap-2 min-h-11 min-w-0 shrink rounded-sm outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
       >
         <img

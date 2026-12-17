@@ -28,7 +28,7 @@ const suggestWordSchema = z.object({
         .string()
         .min(5, "Must be exactly 5 letters")
         .max(5, "Must be exactly 5 letters")
-        .regex(/^[a-z]+$/, "Letters only — no numbers or symbols")
+        .regex(/^[a-z]+$/, "Letters only, no numbers or symbols")
     )
     .refine((val) => !lowercasedWords.includes(val), {
       message: "This word already exists in the word list!",

@@ -31,7 +31,7 @@ function App() {
               </ProtectedRoute>
             }/>
 
-            {/* "/login" → Login (public only — redirect if already signed in) */}
+            {/* "/login" -> Login (public only, redirect if already signed in) */}
             <Route path="/login" element={
               <PublicRoute>
                 <Login />
